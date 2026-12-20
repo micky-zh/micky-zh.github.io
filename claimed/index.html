@@ -32,6 +32,12 @@ article h2{margin:6px 0}article p{margin:6px 0;color:var(--mut)}.warn{color:var(
 <p>怎么领：①在 instabox.sh 用 GitHub 账号注册登录；②选 Free Plan，不要绑卡、不要升级付费；③创建机器（Linux standard 模板）；④本地装 CLI：<code>npx instabox@latest</code> 引导登录，之后 <code>instabox exec 机器名 -- 命令</code> / <code>instabox ssh 机器名</code>；⑤给 Agent 用可建受限 API key（只给 machines 读写、不给删除），key 最长一年到期、到期重发，机器本身无一年到期。</p>
 <p class="warn">注意：闲置 30 分钟自动暂停（访问自动唤醒）；单轮运行有上限、超限进冷却，不能当 24 小时服务器；禁止跑代理/VPN、禁止保活绕限、禁止多开账号，违者封号；只有 /data 是持久盘，重要数据别只放这一份。</p>
 <p><a href="https://instabox.sh">官网 instabox.sh →</a> · <a href="https://instabox.sh/docs/account/pricing">官方定价与免费档 →</a> · 无 X 原帖（非 X 渠道发现）</p></article>
+<article><span class="tag">搜索 MCP · 已实测免 Key</span>
+<h2>Parallel MCP 免费搜索</h2>
+<p>托管 MCP <code>https://mcp.parallel.ai/mcp</code>，无账号、无 API Key、无需绑卡，直接给 AI 工具加网页搜索（web_search）和抓取（web_fetch）。免费档限速未公布数字，个人使用够。</p>
+<p>怎么用：在支持 MCP 的客户端里添加远程服务器地址 <code>https://mcp.parallel.ai/mcp</code> 即可，不填 key。已接入 Hana 作为备用搜索（默认仍用内置搜索，不双查）。</p>
+<p class="warn">评测结论（2026-12-20 实测）：英文查官方文档居首；中文查北京普惠健康保，医保局、市政府官网排前，比内置搜索的新闻转载更干净。质量好，值得留作备用。注意免费档有匿名限速，查询内容会发给 Parallel，敏感问题不要用。</p>
+<p><a href="https://parallel.ai/mcp">官网 parallel.ai/mcp →</a> · <a href="https://docs.parallel.ai/integrations/mcp/quickstart">官方文档 →</a> · <a href="https://x.com/HYhongyu8/status/2134270077755097525">X 原帖 →</a></p></article>
 <p class="sub">只放公开攻略，不放账号与领取状态细节。</p>
 </main>
 <script>const b=document.body,t=document.getElementById('t');const s=localStorage.getItem('theme');if(s)b.dataset.theme=s;t.onclick=()=>{const n=b.dataset.theme==='dark'?'light':'dark';b.dataset.theme=n;localStorage.setItem('theme',n)};</script>
