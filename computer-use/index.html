@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>电脑操控Agent · micky-zh</title>
+<style>
+:root{--bg:#f7f5f0;--card:#fff;--ink:#1c2430;--mut:#68707c;--line:#e5e0d5;--acc:#2563eb}
+@media(prefers-color-scheme:dark){:root{--bg:#11151c;--card:#1a2029;--ink:#eef1f5;--mut:#9aa4b2;--line:#2a323e;--acc:#7aa7ff}}
+body[data-theme=dark]{--bg:#11151c;--card:#1a2029;--ink:#eef1f5;--mut:#9aa4b2;--line:#2a323e;--acc:#7aa7ff}
+body[data-theme=light]{--bg:#f7f5f0;--card:#fff;--ink:#1c2430;--mut:#68707c;--line:#e5e0d5;--acc:#2563eb}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+main{max-width:820px;margin:0 auto;padding:36px 20px 64px}header{display:flex;justify-content:space-between;align-items:center}
+a{color:var(--acc)}h1{font-size:clamp(30px,6vw,44px);margin:26px 0 6px}.sub{color:var(--mut);margin:0 0 28px}
+button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:7px 14px;cursor:pointer}
+article{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;margin:16px 0}
+.tag{font:600 12px ui-monospace,monospace;color:var(--acc);text-transform:uppercase;letter-spacing:.06em}
+article h2{margin:6px 0}article p{margin:6px 0;color:var(--mut)}.warn{color:var(--ink)}
+</style></head>
+<body><main>
+<header><a href="../">← micky-zh</a><button id="t">◐ 日 / 夜</button></header>
+<h1>电脑操控Agent</h1>
+<p class="sub">说话或打字，让 AI 看屏幕、点鼠标、切应用。追踪 OpenAI Skydive 与开源替代（不限于 DeepSeek 驱动），只收有仓库、有实测的新项目与重要版本。最后更新：2026-12-20。</p>
+
+<article><span class="tag">背景 · 闭源参照</span>
+<h2>OpenAI Skydive 是什么</h2>
+<p>ChatGPT Mac 版里的实时电脑使用界面：对 Mac 说话或打字，它看屏幕、点鼠标、输入文字、切换应用，可随时插话纠正。开源社区这几天跟进很快，下面两个是先核实过的。</p>
+<p><a href="https://mp.weixin.qq.com/s/zD8qdMBPwJ2-9uCl8FEEOw">来源文章（PaperAgent，2026-12-20）→</a></p></article>
+
+<article><span class="tag">开源 · MIT · 先试这个</span>
+<h2>Freefall</h2>
+<p>Mac 菜单栏语音 + 屏幕 Agent，四种模式：演练（只规划、显示会点哪、不真点）、后台、真接管、只指路。带 MCP，可给本地 Claude Code 当手用。要求 macOS 14+、Apple 芯片；安装包未签名。</p>
+<p class="warn"><b>免费策略（2026-12-20 核）：</b>软件开源免费（MIT），免费多久：开源软件无到期一说；不绑卡、无自动续费、无续费价。但要填模型厂商的 Key，模型调用按用量收费（填谁的 Key 就调用谁、扣谁的账）；本地模型可免费跑，要自己部署。模型具体单价以厂商官网为准：不知道就不写数字。</p>
+<p class="warn">建议顺序：先只开演练模式，拿备忘录、计算器这类无害 App 试，确认它指得准再考虑放开真动手。</p>
+<p><a href="https://github.com/walidboulanouar/freefall">GitHub 仓库 →</a></p></article>
+
+<article><span class="tag">开源 · Apache-2.0 · 排第二</span>
+<h2>MiniSkydive</h2>
+<p>同样是 macOS 14+ / Apple 芯片，语音识别本地跑，带跨 App 的屏幕记忆——会记浏览器、文件、聊天、终端内容，隐私面比 Freefall 大，所以排第二。需要能看图的规划模型。</p>
+<p class="warn"><b>免费策略（2026-12-20 核）：</b>软件开源免费（Apache-2.0），不绑卡、无自动续费、无续费价；模型 Key 按用量收费，同上。免费期限/到期日：开源软件无到期一说，模型服务期限以厂商为准，不知道。</p>
+<p><a href="https://github.com/MiG-NJU/MiniSkydive">GitHub 仓库 →</a></p></article>
+
+<article><span class="tag">模型 · DeepSeek</span>
+<h2>用 DeepSeek 驱动要注意选哪一档</h2>
+<p>这类工具要的是能看图的规划模型。DeepSeek 能看图的是 deepseek-flash 这一档，deepseek-v4-pro 不能看图，选错跑不起来。软件免费、Key 收费，两件事分开算。</p></article>
+
+<article><span class="tag">安全 · 先看再装</span>
+<h2>权限等于能看屏又能动手</h2>
+<p class="warn">这类工具要屏幕录制 + 辅助功能 + 麦克风三项权限，屏幕画面会发给模型厂商。工作电脑上试的时候别开公司敏感页面；先演练、后放开。项目都才几天大，迭代快也意味着不稳定，重要文件先备份。</p></article>
+
+<p class="sub">只放公开信息，不放账号、Key 与个人使用记录。新条目经核实后追加，每条写清免费策略，不知道就写不知道。</p>
+</main>
+<script>const b=document.body,t=document.getElementById('t');const s=localStorage.getItem('theme');if(s)b.dataset.theme=s;t.onclick=()=>{const n=b.dataset.theme==='dark'?'light':'dark';b.dataset.theme=n;localStorage.setItem('theme',n)};</script>
+</body></html>
