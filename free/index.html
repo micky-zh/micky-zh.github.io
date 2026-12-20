@@ -26,6 +26,13 @@ article h2{margin:6px 0}article p{margin:6px 0;color:var(--mut)}.warn{color:var(
 <p class="warn">注意：优惠码官网未公布、可能随时失效，Total 不是 0 就别付。绑 GitHub Pages：DNS 加 4 条 A 记录 @ → 185.199.108.153 / 109.153 / 110.153 / 111.153，www CNAME → 你的用户名.github.io，再到仓库 Settings → Pages 填自定义域名；之后 github.io 地址会自动跳转到自定义域名，属正常。</p>
 <p><a href="https://ola.cv">ola.cv →</a></p></article>
 
+<article><span class="tag">沙箱 · 已实测免费</span>
+<h2>InstaBox 免费沙箱注册攻略</h2>
+<p>Free Plan 未绑卡，1 台 Linux 机器：4 vCPU / 8 GiB 内存 / 20 GiB 持久盘，预装 Docker、Node、Python、Claude Code / Codex，带网页桌面。适合云端开发、跑测试、让编码 Agent 在隔离环境干活。</p>
+<p>怎么领：①在 instabox.sh 用 GitHub 账号注册登录；②选 Free Plan，不要绑卡、不要升级付费；③创建机器（Linux standard 模板）；④本地装 CLI：<code>npx instabox@latest</code> 引导登录，之后 <code>instabox exec 机器名 -- 命令</code> / <code>instabox ssh 机器名</code>；⑤给 Agent 用可建受限 API key（只给 machines 读写、不给删除），key 最长一年到期、到期重发，机器本身无一年到期。</p>
+<p class="warn">注意：闲置 30 分钟自动暂停（访问自动唤醒）；单轮运行有上限、超限进冷却，不能当 24 小时服务器；禁止跑代理/VPN、禁止保活绕限、禁止多开账号，违者封号；只有 /data 是持久盘，重要数据别只放这一份。</p>
+<p><a href="https://instabox.sh">instabox.sh →</a> · <a href="https://instabox.sh/docs/account/pricing">官方定价与免费档 →</a></p></article>
+
 <article><span class="tag">容器沙箱 · 免绑卡</span>
 <h2>Altare Always Free</h2>
 <p>4GB 内存 / 1.25 共享核 / 15GB 盘 / 1 台，免绑卡、无到期、可 SSH。</p>
