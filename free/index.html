@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>免费资源日报 · micky-zh</title>
+<style>
+:root{--bg:#f7f5f0;--card:#fff;--ink:#1c2430;--mut:#68707c;--line:#e5e0d5;--acc:#2563eb}
+@media(prefers-color-scheme:dark){:root{--bg:#11151c;--card:#1a2029;--ink:#eef1f5;--mut:#9aa4b2;--line:#2a323e;--acc:#7aa7ff}}
+body[data-theme=dark]{--bg:#11151c;--card:#1a2029;--ink:#eef1f5;--mut:#9aa4b2;--line:#2a323e;--acc:#7aa7ff}
+body[data-theme=light]{--bg:#f7f5f0;--card:#fff;--ink:#1c2430;--mut:#68707c;--line:#e5e0d5;--acc:#2563eb}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+main{max-width:820px;margin:0 auto;padding:36px 20px 64px}header{display:flex;justify-content:space-between;align-items:center}
+a{color:var(--acc)}h1{font-size:clamp(30px,6vw,44px);margin:26px 0 6px}.sub{color:var(--mut);margin:0 0 28px}
+button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:7px 14px;cursor:pointer}
+article{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;margin:16px 0}
+.tag{font:600 12px ui-monospace,monospace;color:var(--acc);text-transform:uppercase;letter-spacing:.06em}
+article h2{margin:6px 0}article p{margin:6px 0;color:var(--mut)}.warn{color:var(--ink)}
+</style></head>
+<body><main>
+<header><a href="../">← micky-zh</a><button id="t">◐ 日 / 夜</button></header>
+<h1>免费资源日报</h1>
+<p class="sub">2026-12-20 · 第一批试跑：信息流 3 轮 71 条，核实后留 3 条。排除游戏、收费、绑卡验金与引流。</p>
+
+<article><span class="tag">容器沙箱 · 免绑卡</span>
+<h2>Altare Always Free</h2>
+<p>4GB 内存 / 1.25 共享核 / 15GB 盘 / 1 台，免绑卡、无到期、可 SSH。</p>
+<p class="warn">注意：是容器沙箱，不是 VPS——共享内核、无 systemd，不能跑 Docker / 内核模块。适合 bot、轻服务与开发环境；容量以控制台当时为准。</p>
+<p><a href="https://altare.gg/en/help/getting-started/free-package">官方免费套餐说明 →</a></p></article>
+
+<article><span class="tag">MCP · 免注册免 Key</span>
+<h2>Parallel MCP</h2>
+<p><code>https://mcp.parallel.ai/mcp</code> 可直接用 web_search / web_fetch，单次至多 20 个 URL。</p>
+<p class="warn">注意：匿名限流更低且数字未公布；查询会发给 Parallel，只适合公开信息，不要塞私人或敏感内容。</p>
+<p><a href="https://docs.parallel.ai/integrations/mcp/quickstart">官方快速开始 →</a></p></article>
+
+<article><span class="tag">开源 · 编码 Agent</span>
+<h2>impeccable</h2>
+<p>给编码 Agent 的前端设计技能：24 个设计命令 + 62 条规则，专查 AI 模板味，Apache 2.0。</p>
+<p class="warn">注意：hook / live mode 会改本地源码，且有匿名遥测设置；真试前先审安装与遥测，不要直接全局装。</p>
+<p><a href="https://impeccable.style/docs">官方文档 →</a></p></article>
+
+<p class="sub">没有截止时间的条目不催领。后续日报按日期归档，旧条目保留核实结论与注意事项。</p>
+</main>
+<script>const b=document.body,t=document.getElementById('t');const s=localStorage.getItem('theme');if(s)b.dataset.theme=s;t.onclick=()=>{const n=b.dataset.theme==='dark'?'light':'dark';b.dataset.theme=n;localStorage.setItem('theme',n)};</script>
+</body></html>
