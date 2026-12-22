@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>今日情报简报 · 2026-12-10</title>
+<style>
+  :root{
+    color-scheme:light;
+    --ink:#14171a; --ink2:#3d454e; --ink3:#6b7683;
+    --line:#e3e6ea; --bg:#fbfaf8; --card:#fff;
+    --accent:#b3341f; --accent2:#0f5c4a;
+    --ok:#0f6b45; --okbg:#e7f3ec;
+    --one:#8a5a00; --onebg:#fbf1dc;
+    --unk:#5b6472; --unkbg:#eceff3;
+    --media-bg:#f7f5f0;
+    --link-bg:#f3f8f6; --link-line:#d7e5e0; --link-hover:#e7f3ec;
+    --th-bg:#f5f3ef;
+    --warn-bg:#fff8f5; --warn-line:#f0d6cd;
+    --underline:#cfdad6;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{
+      color-scheme:dark;
+      --ink:#e8eaed; --ink2:#c3cbd3; --ink3:#8f9aa5;
+      --line:#2e363c; --bg:#111416; --card:#191e22;
+      --accent:#ff7a63; --accent2:#6ed3b7;
+      --ok:#74dba4; --okbg:#17382a;
+      --one:#f0c06b; --onebg:#3a2d16;
+      --unk:#b4bfcc; --unkbg:#29323b;
+      --media-bg:#111518;
+      --link-bg:#142a24; --link-line:#294940; --link-hover:#1c3a31;
+      --th-bg:#20262b;
+      --warn-bg:#281c19; --warn-line:#5b372e;
+      --underline:#36564d;
+    }
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    line-height:1.75; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:860px;margin:0 auto;padding:48px 24px 80px}
+  header{border-bottom:3px solid var(--ink);padding-bottom:22px;margin-bottom:12px}
+  .kicker{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);font-weight:700}
+  h1{font-family:Georgia,"Songti SC","Noto Serif SC",serif;font-size:42px;line-height:1.2;margin:10px 0 6px;letter-spacing:-.01em}
+  .sub{color:var(--ink3);font-size:14px;margin:0}
+  .meta{display:flex;flex-wrap:wrap;gap:18px;margin-top:16px;font-size:13px;color:var(--ink3)}
+  .meta b{color:var(--ink2);font-weight:600}
+
+  .cover{margin:24px 0 28px;background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+  .cover img{display:block;width:100%;max-height:380px;object-fit:cover}
+  .cover figcaption{padding:8px 14px;font-size:12.5px;color:var(--ink3);border-top:1px solid var(--line)}
+
+  .lede{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);padding:22px 24px;margin:28px 0 36px;border-radius:2px}
+  .lede h2{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 12px;font-family:inherit}
+  .lede ol{margin:0;padding-left:20px}
+  .lede li{margin:6px 0}
+
+  section{margin:44px 0 0}
+  .sec-head{display:flex;align-items:baseline;gap:12px;border-top:1px solid var(--line);padding-top:18px}
+  .num{font-family:Georgia,serif;font-size:13px;color:var(--accent);font-weight:700;letter-spacing:.08em}
+  h2{font-family:Georgia,"Songti SC","Noto Serif SC",serif;font-size:24px;margin:0;letter-spacing:-.01em}
+  .hint{font-size:12.5px;color:var(--ink3);margin:4px 0 0 34px}
+
+  article{background:var(--card);border:1px solid var(--line);border-radius:2px;padding:20px 22px;margin:16px 0}
+  article h3{font-size:18px;line-height:1.45;margin:0 0 6px;font-weight:700}
+  .src{font-size:12.5px;color:var(--ink3);margin-bottom:12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  article p{margin:8px 0;color:var(--ink2);font-size:15px}
+  .media{margin:14px 0 10px;border:1px solid var(--line);border-radius:4px;overflow:hidden;background:var(--media-bg)}
+  .media img{display:block;width:100%;max-height:360px;object-fit:cover}
+  .media figcaption{padding:6px 12px;font-size:12px;color:var(--ink3);border-top:1px solid var(--line);background:var(--card)}
+  .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  .ext-link{display:inline-flex;align-items:center;gap:4px;font-size:12.5px;font-weight:600;color:var(--accent2);background:var(--link-bg);border:1px solid var(--link-line);border-bottom:1px solid var(--link-line);padding:3px 10px;border-radius:999px;text-decoration:none}
+  .ext-link:hover{background:var(--link-hover);border-color:var(--accent2)}
+  .why{border-top:1px dashed var(--line);margin-top:12px;padding-top:10px;font-size:14px;color:var(--ink2)}
+  .why b{color:var(--accent2);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;margin-right:6px}
+
+  .tag{display:inline-block;font-size:11px;font-weight:700;padding:1px 7px;border-radius:3px;letter-spacing:.04em;white-space:nowrap}
+  .t-ok{color:var(--ok);background:var(--okbg)}
+  .t-one{color:var(--one);background:var(--onebg)}
+  .t-unk{color:var(--unk);background:var(--unkbg)}
+
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:640px){.grid{grid-template-columns:1fr}h1{font-size:32px}}
+  .mini{background:var(--card);border:1px solid var(--line);padding:16px 18px;border-radius:2px}
+  .mini h4{margin:0 0 6px;font-size:15px}
+  .mini p{margin:0;font-size:13.5px;color:var(--ink2);line-height:1.65}
+
+  table{width:100%;border-collapse:collapse;background:var(--card);font-size:14px;margin:8px 0 4px}
+  th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink3);background:var(--th-bg)}
+  td:first-child{white-space:nowrap;color:var(--ink2);font-weight:600}
+
+  ul.plain{padding-left:18px;margin:8px 0}
+  ul.plain li{margin:5px 0;color:var(--ink2);font-size:14.5px}
+
+  .warn{background:var(--warn-bg);border:1px solid var(--warn-line);border-left:4px solid var(--accent)}
+  .warn h3{font-size:16px}
+
+  .feed{font-size:14px;color:var(--ink2)}
+  .feed b{color:var(--ink)}
+
+  footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;font-size:12.5px;color:var(--ink3)}
+  footer a,article a{color:var(--accent2);text-decoration:none;border-bottom:1px solid var(--underline)}
+  .note{font-size:12.5px;color:var(--ink3);margin-top:10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="kicker">Daily Intelligence Brief</div>
+  <h1>今日情报简报</h1>
+  <p class="sub">AI / Agent 科技 · 前沿厂商与产品 · 工程与研究 · 中国观察 · 机构研报</p>
+  <div class="meta">
+    <span><b>2026 年 12 月 10 日（周四）</b></span>
+    <span>北京时间 12:25 更新</span>
+    <span>51 条 · 约 10 分钟</span>
+  </div>
+</header>
+
+
+
+<div class="lede">
+  <h2>三句话</h2>
+  <ol>
+    <li>美联储凌晨宣布加息 25 个基点至 4.00%–4.25% 并暗示 2027 年再加两次；美国参议院未推进拨款案，政府周五午夜面临停摆。</li>
+    <li>Google 同日放出两张牌：Workspace 全面上线角色型智能体「Minis」，AI Ultra 个人订阅开始向 OpenCode、OpenClaw 等 7 款第三方编程智能体开放 30 天额度试点。</li>
+    <li>英伟达补交延误季报，将黄仁勋年薪砍至 1 美元并没收约 1.89 亿美元未归属股权；另一边博通把 2027 财年 AI 芯片收入预期上调到 1,250 亿美元。</li>
+  </ol>
+</div>
+
+<section>
+  <div class="sec-head"><span class="num">00</span><h2>突发与重大</h2></div>
+  <p class="hint">非科技的重大突发事件；每条至少两家独立来源，未达标的进 08。</p>
+  <article>
+    <h3>美联储加息 25 个基点至 4.00%–4.25%，点阵图指向 2027 年再加两次</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Reuters / Bloomberg（付费墙，仅标题与摘要）/ 纽约时报</span></div>
+    <p>北京时间 12 月 10 日凌晨，美联储今年最后一次议息会议全票决定加息 25 个基点，顶住白宫降息施压，并预计 2027 年还将有两次加息。</p>
+    <p>决议推动美元走高，摩根大通鲍勃·米凯莱称这份点阵图让华尔街看清「明年利率路径的判断普遍错了多少」。</p>
+    <div class="links"><a class="ext-link" href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxOem1mT0dlejFJQVFLM1BscFRQXzhPdm9aQ1d4eGU5Rng3RUhOUEVpS3JhRVBpOWprWVFqSGllWlVzNXUxR0VuWTJGMTBZcG50M1FDaHd1RnZkcXN1TExHVG1BWkRYdVJoY2NhOVFTbW80Q01BSk9EMXNHdVhzRWJzazNsd0JrMDIycVphQlc5NzNkTnhGbE9RU2dWQmNXdXE5SF9yRDhWQko?oc=5" target="_blank" rel="noopener noreferrer">↗ Bloomberg 报道</a><a class="ext-link" href="https://x.com/business/status/2130797149885432045" target="_blank" rel="noopener noreferrer">↗ Bloomberg on X</a></div>
+    <div class="why"><b>怎么读</b>紧缩信号直接压高全球无风险利率锚，香港金管局随后跟进调整，美股与加密资产的估值折现逻辑都要重算。</div>
+  </article>
+  <article>
+    <h3>美国参议院未推进临时拨款案，联邦政府周五午夜面临停摆</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Reuters / The Hill / CNN</span></div>
+    <p>参议院以 45 票赞成、50 票反对未能推进政府拨款法案，民主党人投下反对票阻挠表决；此前众议院已通过延续至明年 3 月 19 日的临时拨款案。</p>
+    <p>同日，众议院以 149 票赞成、232 票反对否决了阿尔·格林对特朗普的弹劾动议（44 名民主党议员弃权）。</p>
+    <div class="links"><a class="ext-link" href="https://news.google.com/rss/articles/CBMitgFBVV95cUxOaWdkaWJzaktUb0tCM1VsOEw1N2Ffc2wxclBHcDg4MEFvR0YweUgwUXVweldTa1RYRThCX01vdERjMTYyTF8yaS1mcEtSQld3bnIzZnl1d20wMlRmWkY1UUZEYXZyWHA5cFQ2YlpZMTdUc1lkNl9FTURqd2ZEbjVhTjFEcXNERVZISTRPbVJha3d1YmRzeFdnSWIwTlVjeWtMVTBBdjBwbXdpSllTLUoyS3JDclFjZw?oc=5" target="_blank" rel="noopener noreferrer">↗ Reuters 报道</a></div>
+  </article>
+  <article>
+    <h3>美国众议院通过官员股票交易禁令（296–126），涵盖总统与大法官</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Reuters / CNBC / CBS News</span></div>
+    <p>《停止内幕交易法》获跨党派支持通过，禁止国会议员、正副总统及最高法院大法官新购个股，但允许保留现有持仓。</p>
+    <p>法案仍需参议院通过才能生效。</p>
+    <div class="links"><a class="ext-link" href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxQT0UwWF9heGl3dG0wakY4NVotbUFqQk10V0JOMmRJZ3RwY1lLVEZfaEdrZUo2SVQwYXhJWnk1WUxBQm5hRTJuOGoyWUxxb2hjYmR6Zl9mUU5MY0g5Y2dNWTFWanZ6ZkNxWHBQcUdXU3dkYjVBdGhDLVladmlaSWt3aGE3MUpWQ19odW00WHV6THVWYzZJWXRjeU0wZUpMQkhDRjJnX3JPMGdkSjg?oc=5" target="_blank" rel="noopener noreferrer">↗ Reuters 报道</a></div>
+  </article>
+  <article>
+    <h3>FBI 局长 Kash Patel 秘密突访莫斯科，2013 年以来首次</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Reuters / Axios / 卫报</span></div>
+    <p>美国司法部官员 Blanche 证实 Patel 近期赴俄会见俄方官员，讨论反恐与网络安全合作；媒体报道其会见了俄联邦安全局局长博尔特尼科夫。</p>
+    <p>这是自 2013 年穆勒之后首次有在任 FBI 局长访俄；同日俄方称乌军袭击塔甘罗格致 8 人死亡，美欧乌继续磋商安全保障。</p>
+    <div class="links"><a class="ext-link" href="https://news.google.com/rss/articles/CBMitgFBVV95cUxOaERWQ0tJUXRLck1nUWtxekNwcGl0TF9LTHB5RzlaYlFZQlZmemNJbGNNRFFnYUU3UThQVW1nQkdkMEtSTjRWQVpNX2dlcHVlNjUzZjRDTHFyV0NTMUVLLXM2YktYRGowTGdPZWNQTEpaNHhEUWZVRVZ3bDRHSEhtVU9PeXh0LXhacTE4WGYwTERSeE1OUGhxYjc2TGpPbC1NV3JncnBjdnNNbzUySGYzRG8xSnpGZw?oc=5" target="_blank" rel="noopener noreferrer">↗ Reuters 报道</a></div>
+  </article>
+  <article>
+    <h3>哥伦比亚总统称其所乘直升机遭无人机袭击，致 1 人死亡</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Reuters / Visegrád 24</span></div>
+    <p>哥伦比亚右翼总统阿韦拉尔多·德拉埃斯普里埃利亚表示自己成为 FPV 无人机炸弹暗杀目标但幸存，袭击造成 1 人死亡，并指责左翼武装所为。</p>
+    <div class="links"><a class="ext-link" href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWkMxNXpKaEdQVy1HVS0tV0VCWTVyUHJ3ODNjTFNiUTliOXpOT1lGSjhVUHNqZ2tBaUFsU2V1TF9Zc2RESTJJMklwenFfbXVyVXc5Z0tMQ0Nla3NGRlZlQUFTQjdibzJKS2tkRkVSbUtodWM5T3k0UGZTMHJNNC1DeC1WN1RfZWwtMzB2Z3lfZUl1WURrMENoQmloMlF2WXdwSGFmLXVRN0NUNnJSdDRmSnc3OVhjRVdhRzdr?oc=5" target="_blank" rel="noopener noreferrer">↗ Reuters 报道</a></div>
+  </article>
+  <article>
+    <h3>以色列反对派领袖甘茨/艾森科特与宗教政党达成组阁协议，逼近取代内塔尼亚胡</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Reuters / 以色列时报 / Al-Monitor</span></div>
+    <p>前以军总参谋长、反对派领袖 Gadi Eisenkot 与极端正统派圣经犹太教联盟达成协议，为议会关键信任投票前推翻内塔尼亚胡政府铺路。</p>
+    <div class="links"><a class="ext-link" href="https://news.google.com/rss/articles/CBMitgFBVV95cUxOU29ReEU0Mk1mV0NnQ0N6bFF0MHVXOG53N0lEYk5sUG5rN0pHV0JTaW5rNWVKNFJSUDUyeVlhQmdsRUFDT1FHdVBGLUtKRTFaUk10dlZjZHljdkpTU29nQ09sbjNlV1NnRzJVMHVwWEJLMnB4di0yMnNqVmhrTUkzWTNrd2NvaFFPNHkzRTlxUFZ3b3NpbWVzeXFkdVR4UnJkRllfUEdibm0xczhIZGNpcm4xbnZqQQ?oc=5" target="_blank" rel="noopener noreferrer">↗ Reuters 报道</a></div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">01</span><h2>AI 与 Agent</h2></div>
+  <p class="hint">重点看算力硬件分化、大厂订阅打通编程智能体，以及后量子安全联盟。</p>
+  <article>
+    <h3>Google AI Ultra 开放 30 天试点：个人订阅额度接入 7 款第三方编程智能体</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Google 官方博客 / @GoogleAIStudio / 9to5Google</span></div>
+    <figure class="media">
+      <img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x1566_UAm5GAB.width-1300.png" alt="Google AI Ultra 接入第三方编程智能体官方配图" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'">
+      <figcaption>Google 官方博客配图：AI Ultra 个人订阅接入多款第三方编程智能体</figcaption>
+    </figure>
+    <p>即日起至 2027 年 1 月 9 日，个人 Google AI Ultra 订阅用户可在 OpenCode、OpenClaw、Amp、Hermes Agent、omp、Vercel fx、Pi 中直接登录调用模型，使用独立每月额度、不占用 Antigravity 或 AI Studio 额度。</p>
+    <p>开放模型包含 Gemini 4（Carbon、Hydrogen、Neon）及 Gemini 3.5 Flash-Lite。</p>
+    <div class="links"><a class="ext-link" href="https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/" target="_blank" rel="noopener noreferrer">↗ Google 官方博客</a><a class="ext-link" href="https://x.com/GoogleAIStudio/status/2130793188353085868" target="_blank" rel="noopener noreferrer">↗ @GoogleAIStudio 原帖</a></div>
+    <div class="why"><b>怎么读</b>订阅制与开源/第三方 Agent CLI 的墙正在拆掉：同一份个人消费级订阅开始直接喂给外部编程 Agent，对按量 API 收费是直接冲击。</div>
+  </article>
+  <article>
+    <h3>Nscale 因项目融资延迟，暂停西弗吉尼亚州 Anthropic 数据中心施工</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Bloomberg（付费墙，仅标题与摘要）/ CNA / TechCrunch</span></div>
+    <p>Nscale 宣布暂时缩减并暂停其西弗吉尼亚州 Monarch Compute Campus（2,250 英亩）建设，该园区对应其与 Anthropic 签署的 450 亿美元算力租赁协议。</p>
+    <p>市场对债务驱动的 AI 基础设施扩建审查趋严，Nscale 称预计 2027 年一季度完成融资后复工。</p>
+    <div class="links"><a class="ext-link" href="https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic" target="_blank" rel="noopener noreferrer">↗ Bloomberg（付费墙）</a></div>
+    <div class="why"><b>怎么读</b>算力竞赛的第一道真实刹车不是芯片，而是项目融资成本——美联储继续加息会让高杠杆算力基建更挑现金流。</div>
+  </article>
+  <article>
+    <h3>英伟达补交延误季报，黄仁勋年薪削减至 1 美元并被禁止新股权激励至 2028 财年</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Reuters / Bloomberg（付费墙）/ BBC / NPR</span></div>
+    <p>监管文件显示，经历短暂辞职与复职风波及公司调查后，黄仁勋基本年薪降至 1 美元，没收约 1.89 亿美元未归属股权，且至 2028 财年不再获现金或股权奖金。</p>
+    <p>文件补交后英伟达股价盘后上涨；公司同时说明此前黑客组织公开的数据大多来自第三方供应商，而非核心系统失守。</p>
+    <div class="links"><a class="ext-link" href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDZCY2lJcjQ2ckh0RWRMaS1LZU1xSG5lX2JwQjk4VE1XWjk3WFNkNFREc2VTWHlrOXNNOW4zS3lMdG1IQmtTcEQtUTllX09CZHZLaHZJdHV4YlpaaHpSWHN6ZnBWd1VhZFloS25EVy1YVThfS09FbDFiMEJsSjU1bDFlRkhCUGZrSk5lZkRUZk5xeUFsVFhQRWNwcVo3bGJjWGM3emhlU0N0N3ktQlVnS0FXSWo5OFluMi1sc2EycUI?oc=5" target="_blank" rel="noopener noreferrer">↗ Reuters 报道</a><a class="ext-link" href="https://x.com/business/status/2130784203587412394" target="_blank" rel="noopener noreferrer">↗ Bloomberg on X</a></div>
+  </article>
+  <article>
+    <h3>博通四季度 AI 芯片收入同比飙升 245%，上调 2027 财年 AI 收入预期至 1,250 亿美元</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Reuters / Bloomberg（付费墙）/ Investing.com</span></div>
+    <p>博通 2026 财年四季度 AI 半导体收入达 223 亿美元（同比 +245%），并将 2027 财年 AI 收入指引上调至 1,250 亿美元；预计下季度总营收约 387 亿美元，其中 AI 芯片占 260 亿美元。</p>
+    <p>彭博报道称博通高管在电话会上直言定制芯片正从英伟达手中抢占份额。</p>
+    <div class="links"><a class="ext-link" href="https://news.google.com/rss/articles/CBMisAFBVV95cUxQMW5fSF8xNjdVcFVUTUFKbEhHbUNTNnRWRXNxR3F1NTk4SllBd2Z0T05WMlhPTVMzNDhNNXBQSzVER3hNTXhQNEc3aGpNQjhIRjlwR3BvSFNpLXJ1c1JYc2ZfSGxDU2Q4VnZBUk1pcDBiRXE1c1drSEM5UFhabmRKRDB6YW9ld1VtdUd0T2RWeWxBVWZDcm16M042MGhRWWZSR1Fwc3Z1V1VxdEV5YmFzVA?oc=5" target="_blank" rel="noopener noreferrer">↗ Reuters 报道</a><a class="ext-link" href="https://www.bloomberg.com/news/articles/2026-12-09/broadcom-s-forecast-tops-estimates-in-sign-of-further-ai-inroads" target="_blank" rel="noopener noreferrer">↗ Bloomberg（付费墙）</a></div>
+  </article>
+  <article>
+    <h3>超 80 家加密公司签署后量子安全联合承诺，对齐 NIST 标准</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Reuters / Decrypt</span></div>
+    <p>Blockchain Association 联合 Coinbase、Ripple、a16z、Kraken 等 83 家机构发布公开信，承诺制定并公布后量子密码迁移路线图。</p>
+    <p>该行动紧接在 AI 实验室披露密码学防护升级及 NSA 发布预警之后。</p>
+    <div class="links"><a class="ext-link" href="https://news.google.com/rss/articles/CBMiugFBVV95cUxPY0lCMXp2V3JpMk90dEFRZVVybUpPRE5EZmttWEdIWUZydG92YTd4QXp3UW5HYUNMc1AxdF80SzZHQUZGenRDLThOUFRTWFRxUXdYVG9kaHZWUGpCTEFKNVpRVDF3WmZkTEJ3YUgzMjFxTXU2VkcxSEZCQkNJd2lhd1lSTWVhaEx3ZlJsWnNSWEpNTkJ5NFpYNHV1UFhzUXY5YUFuanQ0Ql9FTGIwLTVnMVlQMXJab3NZRkE?oc=5" target="_blank" rel="noopener noreferrer">↗ Reuters 报道</a><a class="ext-link" href="https://www.anthropic.com/legal/aup" target="_blank" rel="noopener noreferrer">↗ Anthropic AUP 政策</a></div>
+  </article>
+  <article>
+    <h3>法院文件称加拿大校园枪击案嫌疑人曾向 ChatGPT 吐露袭击计划且未被报警</h3>
+    <div class="src"><span class="tag t-one">单一来源</span><span>ABC World News Tonight</span></div>
+    <p>报道援引法院文件称，嫌疑人在对话中向 ChatGPT 描述暴力幻想与现实袭击可能，并得到聊天机器人「不会联系警方」的回复。</p>
+    <p>该细节来自 ABC 记者报道，OpenAI 方面正式回应文本暂未见完整公开。</p>
+    <div class="links"><a class="ext-link" href="https://x.com/ABCWorldNews/status/2130833653001556436" target="_blank" rel="noopener noreferrer">↗ ABC News 原帖</a></div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">02</span><h2>前沿厂商与产品</h2></div>
+  <p class="hint">Google Workspace、Anthropic Artifacts 与 OpenAI Dots 今日均有实打实的产品更新。</p>
+  <article>
+    <h3>Google Workspace 全面上线 Gemini Agent 与角色型智能体「Minis」</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Google 官方发布 / 9to5Google / VentureBeat</span></div>
+    <p>Google 面向全球企业客户推出深度嵌入 Gmail、Docs、Sheets、Drive 与 Chat 的 Gemini Agent，并新增可用自然语言配置的「Minis」流程助手。</p>
+    <p>Minis 分个人版与团队版：团队版拥有独立 `@agents` 邮箱、日历与云端环境，方便跨人协作且不越权读取个人文件；底层模型可选 Gemini、Anthropic Claude 及即将接入的 OpenAI 模型。</p>
+    <div class="links"><a class="ext-link" href="https://x.com/FrancescoD_Ales/status/2130691834846265476" target="_blank" rel="noopener noreferrer">↗ X 上首发动态汇总</a></div>
+  </article>
+  <article>
+    <h3>Anthropic 发布「Claude Explore」测试版，搭建组织与公共 Artifacts 应用库</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Claude 官方文章 / TechCrunch / Hacker News</span></div>
+    <figure class="media">
+      <img src="https://claude.com/resources/articles/explore-artifacts/opengraph-image/og" alt="Claude Explore Artifacts 官方配图" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'">
+      <figcaption>Anthropic 官方公布 Claude Explore，支持组织内与公共 Artifacts 浏览复用</figcaption>
+    </figure>
+    <p>网页端与桌面端同步开启测试，分成「Your org（团队/企业内部复用同事工具）」与「Everyone（公开精选作品）」两栏。</p>
+    <p>用户点击「Make your own」即可复制并二次定制，不改动原作者版本。</p>
+    <div class="links"><a class="ext-link" href="https://claude.com/resources/articles/explore-artifacts" target="_blank" rel="noopener noreferrer">↗ Claude 官方文章</a></div>
+  </article>
+  <article>
+    <h3>Claude Code 连发 2.1.339–2.1.341：补齐网关短效鉴权、加快压缩与企业锁定能力</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Claude Code CHANGELOG（官方仓库）</span></div>
+    <p>2.1.341 新增 `customHeadersHelper` 配置，允许通过命令行脚本为模型请求注入动态 HTTP 头（适配需要短效令牌的企业网关），并加快 `/compact`、自动压缩和 `/rewind` 的写入速度。</p>
+    <p>前两版 2.1.340/339 增加了组织级 `lockedEffortLevel` 锁定、Vertex AI 企业 Google 登录，以及在 Bedrock/Vertex/Foundry 上接入 Haiku 5.5。</p>
+    <div class="links"><a class="ext-link" href="https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md" target="_blank" rel="noopener noreferrer">↗ GitHub CHANGELOG</a></div>
+  </article>
+  <article>
+    <h3>OpenAI 测试由 Dots 发起外呼电话，通话中强制自报 AI 身份</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Bloomberg（付费墙，仅标题与摘要）/ Investing.com / Samir Ahmed（OpenAI 团队成员）</span></div>
+    <p>OpenAI 正在小范围测试让 ChatGPT 内置智能体 Dots 代用户拨打外部电话，用于办理日常事务。</p>
+    <p>团队成员披露，Dots 在通话开场及过程中会明确声明自己是 AI，现阶段仅向小批测试用户开放。</p>
+    <div class="links"><a class="ext-link" href="https://news.google.com/rss/articles/CBMisAFBVV95cUxQUXZTSlFTcnd6OE5Ka1VSelZRSjg1U1p5S2lJNUNvQ3pFNHdpeGZONVVIRXQxQWE2RmZyTThTZU9tNm1TVFRiSWczbG9pOFpUd2gtaVdOZy1UaUpfcE1hNk5sbXBpNkpwZU1WMmRGMGN3V3ItZjlmRTNhT0xCYjEwNnR3UzA0VXptZnA5czlpWnZhNXZ5bDFDRXRZX1hiYThRd3JDVVZfRmJ0SWwxeUt5aA?oc=5" target="_blank" rel="noopener noreferrer">↗ Bloomberg 报道</a></div>
+  </article>
+  <article>
+    <h3>Meta Muse 连续上线韩国与中国台湾，加快亚太本地化</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>@Muse / @alexandr_wang（官方账号）</span></div>
+    <p>继进入欧盟 27 国后，Meta 旗下智能体产品 Muse 今日先后宣布在韩国与台湾地区开放下载使用。</p>
+    <div class="links"><a class="ext-link" href="https://x.com/Muse/status/2130828213274476865" target="_blank" rel="noopener noreferrer">↗ @Muse 台湾上线帖</a><a class="ext-link" href="https://x.com/alexandr_wang/status/2130778926691836163" target="_blank" rel="noopener noreferrer">↗ @alexandr_wang 韩国上线帖</a></div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">03</span><h2>工程与研究</h2></div>
+  <p class="hint">重点看代码审查规模化、AI 水电消耗实测，以及长上下文智能体稀疏架构。</p>
+  <article>
+    <h3>Claude Code 工程复盘：PR 合并量 4 个月增 7 倍，回滚率反降三分之二</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>@ClaudeDevs（Anthropic 官方开发者号）</span></div>
+    <figure class="media">
+      <img src="https://pbs.twimg.com/card_img/2130396461875736576/i2sxT2GS?format=png&amp;name=small" alt="Claude Code 工程复盘卡片图" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'">
+      <figcaption>@ClaudeDevs 分享：如何筛选仍需人工审核的 PR 并用历史事故验证</figcaption>
+    </figure>
+    <p>Anthropic 工程团队公布数据：6 月至 10 月，Claude Code 及相关应用的日均代码合并量增长 7 倍，同期回滚率下降三分之二。</p>
+    <p>工程实践核心在于：用自动化分类器判断哪些变更仍必须经人工审核，并用过去一年的真实生产事故和回滚记录来反向校准这套分流规则。</p>
+    <div class="links"><a class="ext-link" href="https://x.com/ClaudeDevs/status/2130803209757458886" target="_blank" rel="noopener noreferrer">↗ @ClaudeDevs 原帖</a></div>
+    <div class="why"><b>怎么读</b>当 Agent 写掉 90% 的代码，瓶颈就从「写代码」变成「审代码和合并队列」；用真实事故校准人工审核阈值，比一刀切全人工或全自动更现实。</div>
+  </article>
+  <article>
+    <h3>OpenAI 发布 ChatGPT 与 Codex 能耗水耗研究：中位查询 0.33 Wh、直接耗水 0.002 mL</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>OpenAI 官方博客 / Hacker News（172 分）</span></div>
+    <figure class="media">
+      <img src="https://images.ctfassets.net/kftzwdyauwt9/7Aae6wokZ2a4HDnvg2n2sD/a3684220c0b37e946e680650fa819426/how-much-water-and-electricity-does-ai-use-social.png?w=1600&amp;h=900&amp;fit=fill" alt="OpenAI 能耗与水耗研究官方配图" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'">
+      <figcaption>OpenAI 研究披露 ChatGPT 与 Codex 单次查询电力与水资源消耗分布</figcaption>
+    </figure>
+    <p>基于 2026 年 7 月数据，单次查询中位耗电量为 0.33 瓦时（均值 2.9 瓦时，主要被多步编程与深度研究任务拉高）。</p>
+    <p>水耗拆成两部分：数据中心现场冷却中位直接耗水仅 0.002 毫升，但计入美国地区发电厂冷却的间接水耗后，中位数升至 0.91 毫升。</p>
+    <div class="links"><a class="ext-link" href="https://openai.com/index/how-much-water-and-electricity-does-ai-use" target="_blank" rel="noopener noreferrer">↗ OpenAI 研究全文</a></div>
+  </article>
+  <article>
+    <h3>小米大模型团队 Fuli Luo 推出 700B 循环稀疏模型 MiMiMo（HySparse2）</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>@_LuoFuli / arXiv（HySparse2）</span></div>
+    <figure class="media">
+      <img src="https://pbs.twimg.com/media/HZGkO6Gb0AAZSi9?format=jpg&amp;name=small" alt="MiMiMo HySparse2 架构图" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'">
+      <figcaption>@_LuoFuli 公布的 700B 参数 HySparse2 循环语言模型结构示意</figcaption>
+    </figure>
+    <p>模型采用类 YOCO 与混合稀疏（HySparse2）架构，将解码器前半段第 2–23 层作为整体进行循环，仅共享路由专家，而在每次循环中保持注意力、路由器与归一化层独立。</p>
+    <p>设计初衷是压低多轮智能体长上下文交互时的预填充算力与 KV-Cache 内存开销。</p>
+    <div class="links"><a class="ext-link" href="https://x.com/_LuoFuli/status/2130664768520528242" target="_blank" rel="noopener noreferrer">↗ @_LuoFuli 原帖</a></div>
+  </article>
+  <article>
+    <h3>Anthropic 连发三篇经济与治理论文，并展示用 Claude 在公开望远镜数据发现矮行星候选</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Anthropic Research（官方站点）</span></div>
+    <figure class="media">
+      <img src="https://assets.claude.com/1ee596bd3c9c64a7795ad56105e4f28d31585c95.jpg" alt="Claude 发现矮行星候选官方配图" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'">
+      <figcaption>Anthropic 科研案例：用 Claude 在公开天文巡天数据中筛出新矮行星候选体</figcaption>
+    </figure>
+    <p>12 月 9 日同时上线《多智能体治理的政治经济学》《变革性 AI 经济情景》《工人再培训证据综述》三篇工作论文。</p>
+    <p>另有一篇研究演示 Claude 在公开天文望远镜巡天数据中筛出新的矮行星候选体。</p>
+    <div class="links"><a class="ext-link" href="https://www.anthropic.com/research/multi-agent-governance" target="_blank" rel="noopener noreferrer">↗ 多智能体治理论文</a><a class="ext-link" href="https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data" target="_blank" rel="noopener noreferrer">↗ 矮行星发现研究</a><a class="ext-link" href="https://www.anthropic.com/research/working-papers/2026-02" target="_blank" rel="noopener noreferrer">↗ 变革性 AI 经济情景</a></div>
+  </article>
+  <article>
+    <h3>OpenAI 联合 Moonshot 升级 ChatGPT 安全机制：引入暴力倾向早期对话干预</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>OpenAI News（官方）</span></div>
+    <figure class="media">
+      <img src="https://images.ctfassets.net/kftzwdyauwt9/6DVsyPAAqIbAIekonBYrY7/c3feed6f527e0580b14a9b3c8061d0b7/violence-interventions-in-chatgpt-social.png?w=1600&amp;h=900&amp;fit=fill" alt="OpenAI 与 Moonshot 合作安全干预配图" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'">
+      <figcaption>OpenAI 官方配图：ChatGPT 暴力风险早期对话警告与临时账户限制</figcaption>
+    </figure>
+    <p>双方合作在 ChatGPT 中引入更早阶段的干预规则，包括对话内安全提示以及高风险场景下的临时账号暂停。</p>
+    <div class="links"><a class="ext-link" href="https://openai.com/index/violence-interventions-in-chatgpt" target="_blank" rel="noopener noreferrer">↗ OpenAI 官方公告</a></div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">04</span><h2>新产品探索</h2></div>
+  <p class="hint">重点看 Agent 接入日常聊天软件与独立支付/云电脑形态；营销赠卡话术已剔除。</p>
+  <article>
+    <h3>OpenBot 开启 WhatsApp「添加智能体」测试接入</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>@OpenBot_（官方）</span></div>
+    <p>WhatsApp 目前向部分用户测试「Add Agent」功能，OpenBot 已给出连接指南，支持把个人 OpenBot 智能体直接拉进 WhatsApp 对话。</p>
+    <div class="links"><a class="ext-link" href="https://x.com/OpenBot_/status/2130346674237354378" target="_blank" rel="noopener noreferrer">↗ @OpenBot_ 官方说明</a></div>
+  </article>
+  <article>
+    <h3>Hark：前 Figure 创始人打造的云电脑个人助手 + 虚拟 Visa 支付卡</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>公开产品文档 / X 讨论（已剔除推广返利帖）</span></div>
+    <p>由 Brett Adcock 创立，提供名为 Handoff 的云电脑执行环境，并用专属虚拟 Visa 卡体系完成订票、缴费等由 Agent 发起的交易。</p>
+    <p>注：中文 X 圈出现大量「下载送 Pro、限量抢 Visa 卡」的诱导推广帖，实际服务与卡权益以官方条款为准，不建议盲目填卡。</p>
+  </article>
+  <article>
+    <h3>Linen：在 ChatGPT 内直接生成多页面可部署网站</h3>
+    <div class="src"><span class="tag t-one">单一来源</span><span>@Nozelcode（X）</span></div>
+    <p>主打不止单页落地页，可在对话中生成多页面、自定义板块与完整前端代码；目前仅见开发者社媒展示，待更多用户实测。</p>
+    <div class="links"><a class="ext-link" href="https://x.com/Nozelcode/status/2130813909338652954" target="_blank" rel="noopener noreferrer">↗ X 原帖演示</a></div>
+  </article>
+  <article>
+    <h3>睦灵科技开源机器人操控智能体 Neso</h3>
+    <div class="src"><span class="tag t-one">单一来源</span><span>国际科技创新中心（Google News）</span></div>
+    <p>报道称该开源具身智能体仅用约千 GPU 小时训练即学会机器人操作，待开源仓库与复现基准进一步公布。</p>
+    <div class="links"><a class="ext-link" href="https://news.google.com/rss/articles/CBMicEFVX3lxTE1qZDlMMXJIcWFrQ2dIaTcwRHBHLU5rYXQ1Mm9vVFRKS2FfR0tYeWhKbW1pb1FDbm5TMU1CR2NSTEQ4U0duUE9VRTgxZThOZUVLNmU1WXpucmhWcnRoanlyUkNuVk5IVGpqRHlyU3puSlc?oc=5" target="_blank" rel="noopener noreferrer">↗ 报道原文</a></div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">05</span><h2>中国观察</h2></div>
+  <p class="hint">覆盖政治、经济与政策，每天 3–5 条，固定按「政策信号 → 数据 → 市场与外部」排列。</p>
+  <article>
+    <h3>【政策信号】政治局会议定调后监管密集落子：上交所、深圳证监局部署稳市，人民日报谈主动调控楼市</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>新华社 / 东方财富 / 人民日报（联合早报转引）</span></div>
+    <p>12 月 7 日政治局会议明确明年坚持「扩大内需战略」和「就业优先战略」、把稳楼市股市纳入宏观调控常态机制后，上交所 12 月 9 日召开市场专家座谈会研究增量稳市政策，深圳证监局同步引导上市公司用好回购增持再贷款。</p>
+    <p>人民日报同日发文指出，中国主动调控房地产市场是为避免重蹈美日经济衰退覆辙。</p>
+    <div class="links"><a class="ext-link" href="https://news.google.com/rss/articles/CBMiT0FVX3lxTE44WHRYYjAwZnJWZmJfV3BHTkpzNWxpTlNlNk5CZHU0cFJYTm1yWEo5UWQzLVFkc3ZjcWFHMU12cG1id0ZlUHgyamFPZ0ZLZUk?oc=5" target="_blank" rel="noopener noreferrer">↗ 政治局会议解读</a></div>
+  </article>
+  <article>
+    <h3>【政策信号】外交部坚决反对美国《国防授权法案》夹带涉华消极条款</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>外交部例行记者会 / 东方财富</span></div>
+    <p>12 月 9 日例行记者会上，发言人毛宁就美方年度国防授权法案涉华内容表态，反对将经贸与科技问题政治化、工具化。</p>
+  </article>
+  <article>
+    <h3>【数据】国家统计局：11 月 CPI 同比涨 0.6%、PPI 同比涨 5.3%，环比双双转降</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>新华网 / 财新 / 联合早报</span></div>
+    <p>11 月 CPI 同比涨幅较上月回落 0.1 个百分点、环比降 0.2%（核心 CPI 同比 0.8%）；PPI 同比涨 5.3%（回落 0.4 个百分点）、环比降 0.3%，金饰价格自 2022 年以来首次同比下降。</p>
+    <p>财新与联合早报援引分析指，受输入性因素减弱与季节性影响，明年物价总体仍将保持温和偏低水平。</p>
+    <div class="links"><a class="ext-link" href="https://news.google.com/rss/articles/CBMiYkFVX3lxTE5HQXg0MzF2Mm1faDFJTE54dTIxSzAwNkpfMk1xd184TVc4QTVNZW9nOGVNejlSb0NKMi0zWkJSeFlwNFRyUE5SY19RYTFNX3gtLWNnTFl3RWJHUTMyVEJzbExn?oc=5" target="_blank" rel="noopener noreferrer">↗ 财新物价分析</a></div>
+  </article>
+  <article>
+    <h3>【市场与外部】A 股缩量震荡沪指微跌 0.12%、科创 50 逆市涨 1.09%；央行连续两日稳健逆回购</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>证券时报 / 大河财立方 / Investing.com</span></div>
+    <p>12 月 9 日沪指收报 3,635.07 点，深成指跌 0.94%，创业板指跌 1.35%，科创 50 涨 1.09%；两市成交 1.42 万亿元，超 4,400 只个股下跌。</p>
+    <p>央行 9 日、10 日分别开展 2,425 亿元和 2,445 亿元隔夜逆回购（利率维持 1.25%），银行间资金面平稳。</p>
+  </article>
+  <article>
+    <h3>【市场与外部】美国众议院通过法案，拟至少在 2042 年前禁止中国汽车在美销售</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Reuters / CNBC</span></div>
+    <p>众议院表决通过中国汽车禁售法案，目标将限制周期延续至至少 2042 年；路透社指出该案在参议院能否过关仍存在不确定性。</p>
+    <div class="links"><a class="ext-link" href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY1phZWQteXl1emliTS1sMVlxemJLVHlYclh3d0dXS2lrb1hFanBiN1JnODFyUTgxZnVZVjZUdU1hckJtc3d4Qk1BMmZmaEhkSVBZN2lvaU1wRFhaNl9wV3NOSlMtZUhja0xVOGtsWmMwci04OFQ5TnptMHcyb1MwQTRWM1ZiX2JLYlkzOUJFUHpFWTZ0UzVORW5qbGhOVnk1WTBibkNPQmI?oc=5" target="_blank" rel="noopener noreferrer">↗ Reuters 报道</a></div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">06</span><h2>研报速览</h2></div>
+  <p class="hint">只取公开摘要并标明出处；仅供信息整理，不构成任何投资建议。</p>
+  <table>
+    <tr><th>机构</th><th>标的 / 主题</th><th>公开口径与目标价</th><th>来源</th></tr>
+    <tr><td>美银证券 (BofA)</td><td>博通 (AVGO)</td><td>财报前后维持看多，目标价 460 美元，看好 2027 年定制 AI 芯片盈利兑现</td><td>TheStreet（公开摘要）</td></tr>
+    <tr><td>华尔街大行共识</td><td>博通 (AVGO)</td><td>Q4 AI 芯片大增且上调 FY27 指引至 1,250 亿美元后，一致目标价集中在 460–486 美元（乐观区间至 505–529 美元）</td><td>TipRanks / TradingNews（公开摘要）</td></tr>
+    <tr><td>华尔街大行共识</td><td>英伟达 (NVDA)</td><td>补交季报与高管薪酬落地之际，机构目标价中位数约 250 美元，部分乐观预期至 275 美元</td><td>Motley Fool / TradingView（公开摘要）</td></tr>
+    <tr><td>摩根士丹利（王滢）</td><td>2027 年 A 股策略</td><td>认为 A 股筑底基本完成，2027 年呈蓄势待发特征，关注国产技术自主、银行、高端制造与医药</td><td>搜狐财经转述（公开摘要）</td></tr>
+    <tr><td>大华继显</td><td>联想集团 (00992.HK)</td><td>维持「买入」，目标价 30.50 港元，列为海外 AI 供应链首选标的</td><td>新浪财经（公开摘要）</td></tr>
+    <tr><td>东方证券</td><td>工业富联 (601389.SH)</td><td>维持「买入」，目标价 69.02 元，看好 AI 算力及高速交换机业务增长</td><td>东方财富（公开摘要）</td></tr>
+    <tr><td>招商证券</td><td>中国海外宏洋 (00081.HK)</td><td>首次覆盖「增持」，目标价 3.13 港元，看好专注二三线城市带来的估值修复</td><td>凤凰网财经（公开摘要）</td></tr>
+  </table>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">07</span><h2>X 巡检</h2></div>
+  <p class="hint">为你推荐、正在关注、AI / 科技 / 商业 三个 Topic 及站内最新搜索；广告与喊单已全部剔除。</p>
+  <div class="grid">
+    <div class="mini"><h4>趋势与热点</h4><p>美国区趋势集中在 #AEWDynamite、End the Fed（9.5K）、Rubio（154K）、Arsenal（546K）；科技区趋势为 #socialplatforms_org。美联储加息与政府停摆投票拉高了宏观讨论占比。</p></div>
+    <div class="mini"><h4>垃圾信息与剔除</h4><p>「为你推荐」出现炫耀 X 分成收入的引流帖，「商业」Topic 混有 $NVDA / $SPCX 喊单帖，「科技」Topic 出现借 Hark 诱导领取境外 Visa 卡的推广帖，均已按规则全部过滤。</p></div>
+    <div class="mini"><h4>站内最新搜索</h4><p>breaking news min_faves:300 精准命中停摆表决、官员禁股令、ABA 认证撤销与哥伦比亚袭击；中文「突发 min_faves:200」仍被情绪与社会帖占据。厂商一手干货主要靠关键词检索与开发者官方号。</p></div>
+    <div class="mini"><h4>晚点 LatePost 动向</h4><p>12 月 9 日晚点等媒体披露美团定调 2027 年为线下零售推进年（测试「好运猫」零食折扣、「快乐猴」社区超市及加盟酒店），并跟踪大厂 AI 办公 Agent 明年十亿级投放竞争。</p></div>
+  </div>
+  <article class="">
+    <ul class="plain">
+      <li>关注候选 1：@GoogleAIStudio —— Google 开发者模型与订阅试点的官方首发源，今天 AI Ultra 接入 7 款编程智能体就是这里第一时间公布。</li>
+      <li>关注候选 2：@ClaudeDevs —— Anthropic 官方工程号，直接发 Claude Code 的 PR 合并、回滚率与系统演进复盘，比二手转述准确。</li>
+      <li>关注候选 3：@_LuoFuli —— 小米大模型核心团队负责人之一，今日首发 700B MiMiMo（HySparse2）稀疏循环架构细节，适合跟进开源长上下文方向。</li>
+      <li>以上 3 个均为候选，等你回复确认后我才点关注。</li>
+    </ul>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">08</span><h2>未证实 / 待观察</h2></div>
+  <p class="hint">这些说法目前只有单方来源、未独立核实或与官方口径冲突，不当事实使用。</p>
+  <article class="warn">
+    <ul class="plain">
+      <li>「OpenAI 正在四处物色 Sam Altman 的接班人」——来自 @Kalshi 单条社媒帖；FT 与 Fortune 12 月报道仅提及总裁 Greg Brockman 被视为 2027 年 IPO 前的潜在接班人选，未见 OpenAI 替换现任 CEO 的官方依据。</li>
+      <li>「马云猛烈抨击伊丽莎白·沃伦在黄仁勋听证会上的表现」——仅见 @JuanUS0914 单一账号发出所谓声明，无任何主流财经媒体或阿里官方信息佐证，疑似编造引语。</li>
+      <li>「Anthropic CEO 曾批准使用 LibGen 种子下载」——TorrentFreak 转述音乐出版商诉讼方的单方指控，尚待法院卷宗与 Anthropic 正式回应。</li>
+      <li>「LookAtMyQuant 将 35B 参数的 Qwen4-35B-A3B 压至 3.5GB 峰值内存且准确率仅降 1.83%」——来自 @NFT_Chen 单帖演示；HuggingFace 公开仓库主推 11.4GB/14.7GB 量化档位，3.5GB 极端压缩的端到端可用性待独立复核。</li>
+      <li>@0penBot（数字 0 开头）今日再发「Chief of Staff / 参谋长」Bot 宣传帖，与官方 @OpenBot_ 并非同一账号，真实性与安全背景仍未核实。</li>
+    </ul>
+  </article>
+</section>
+
+<footer>
+  <p><b>来源</b>：官方源：OpenAI 博客与新闻、Anthropic Research、Claude Code CHANGELOG、Google 官方博客与 @GoogleAIStudio、@ClaudeDevs、@Muse、@OpenBot_、@_LuoFuli。通讯社与媒体：Reuters、Bloomberg（付费墙只取标题与公开摘要）、纽约时报、BBC、NPR、CNBC、Axios、TheStreet、TechCrunch、9to5Google、新华网、财新、联合早报、晚点 LatePost（转述核实）、Hacker News、X 五个信息流与站内搜索。</p>
+  <p class="note">标签含义：<span class="tag t-ok">已核实</span> 官方或多源一致；<span class="tag t-one">单一来源</span> 只有一家或一位作者；<span class="tag t-unk">未独立核实</span> 仅为社交平台说法。本简报为公开信息整理，不构成投资建议。生成于 2026-12-10 12:25（北京时间）。</p>
+</footer>
+
+</div>
+</body>
+</html>

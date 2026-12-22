@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>今日情报简报 · 2026-12-04</title>
+<style>
+  :root{
+    color-scheme:light;
+    --ink:#14171a; --ink2:#3d454e; --ink3:#6b7683;
+    --line:#e3e6ea; --bg:#fbfaf8; --card:#fff;
+    --accent:#b3341f; --accent2:#0f5c4a;
+    --ok:#0f6b45; --okbg:#e7f3ec;
+    --one:#8a5a00; --onebg:#fbf1dc;
+    --unk:#5b6472; --unkbg:#eceff3;
+    --media-bg:#f7f5f0;
+    --link-bg:#f3f8f6; --link-line:#d7e5e0; --link-hover:#e7f3ec;
+    --th-bg:#f5f3ef;
+    --warn-bg:#fff8f5; --warn-line:#f0d6cd;
+    --underline:#cfdad6;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{
+      color-scheme:dark;
+      --ink:#e8eaed; --ink2:#c3cbd3; --ink3:#8f9aa5;
+      --line:#2e363c; --bg:#111416; --card:#191e22;
+      --accent:#ff7a63; --accent2:#6ed3b7;
+      --ok:#74dba4; --okbg:#17382a;
+      --one:#f0c06b; --onebg:#3a2d16;
+      --unk:#b4bfcc; --unkbg:#29323b;
+      --media-bg:#111518;
+      --link-bg:#142a24; --link-line:#294940; --link-hover:#1c3a31;
+      --th-bg:#20262b;
+      --warn-bg:#281c19; --warn-line:#5b372e;
+      --underline:#36564d;
+    }
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    line-height:1.75; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:860px;margin:0 auto;padding:48px 24px 80px}
+  header{border-bottom:3px solid var(--ink);padding-bottom:22px;margin-bottom:12px}
+  .kicker{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);font-weight:700}
+  h1{font-family:Georgia,"Songti SC","Noto Serif SC",serif;font-size:42px;line-height:1.2;margin:10px 0 6px;letter-spacing:-.01em}
+  .sub{color:var(--ink3);font-size:14px;margin:0}
+  .meta{display:flex;flex-wrap:wrap;gap:18px;margin-top:16px;font-size:13px;color:var(--ink3)}
+  .meta b{color:var(--ink2);font-weight:600}
+
+  .cover{margin:24px 0 28px;background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+  .cover img{display:block;width:100%;max-height:380px;object-fit:cover}
+  .cover figcaption{padding:8px 14px;font-size:12.5px;color:var(--ink3);border-top:1px solid var(--line)}
+
+  .lede{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);padding:22px 24px;margin:28px 0 36px;border-radius:2px}
+  .lede h2{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 12px;font-family:inherit}
+  .lede ol{margin:0;padding-left:20px}
+  .lede li{margin:6px 0}
+
+  section{margin:44px 0 0}
+  .sec-head{display:flex;align-items:baseline;gap:12px;border-top:1px solid var(--line);padding-top:18px}
+  .num{font-family:Georgia,serif;font-size:13px;color:var(--accent);font-weight:700;letter-spacing:.08em}
+  h2{font-family:Georgia,"Songti SC","Noto Serif SC",serif;font-size:24px;margin:0;letter-spacing:-.01em}
+  .hint{font-size:12.5px;color:var(--ink3);margin:4px 0 0 34px}
+
+  article{background:var(--card);border:1px solid var(--line);border-radius:2px;padding:20px 22px;margin:16px 0}
+  article h3{font-size:18px;line-height:1.45;margin:0 0 6px;font-weight:700}
+  .src{font-size:12.5px;color:var(--ink3);margin-bottom:12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  article p{margin:8px 0;color:var(--ink2);font-size:15px}
+  .media{margin:14px 0 10px;border:1px solid var(--line);border-radius:4px;overflow:hidden;background:var(--media-bg)}
+  .media img{display:block;width:100%;max-height:360px;object-fit:cover}
+  .media figcaption{padding:6px 12px;font-size:12px;color:var(--ink3);border-top:1px solid var(--line);background:var(--card)}
+  .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  .ext-link{display:inline-flex;align-items:center;gap:4px;font-size:12.5px;font-weight:600;color:var(--accent2);background:var(--link-bg);border:1px solid var(--link-line);border-bottom:1px solid var(--link-line);padding:3px 10px;border-radius:999px;text-decoration:none}
+  .ext-link:hover{background:var(--link-hover);border-color:var(--accent2)}
+  .why{border-top:1px dashed var(--line);margin-top:12px;padding-top:10px;font-size:14px;color:var(--ink2)}
+  .why b{color:var(--accent2);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;margin-right:6px}
+
+  .tag{display:inline-block;font-size:11px;font-weight:700;padding:1px 7px;border-radius:3px;letter-spacing:.04em;white-space:nowrap}
+  .t-ok{color:var(--ok);background:var(--okbg)}
+  .t-one{color:var(--one);background:var(--onebg)}
+  .t-unk{color:var(--unk);background:var(--unkbg)}
+
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:640px){.grid{grid-template-columns:1fr}h1{font-size:32px}}
+  .mini{background:var(--card);border:1px solid var(--line);padding:16px 18px;border-radius:2px}
+  .mini h4{margin:0 0 6px;font-size:15px}
+  .mini p{margin:0;font-size:13.5px;color:var(--ink2);line-height:1.65}
+
+  table{width:100%;border-collapse:collapse;background:var(--card);font-size:14px;margin:8px 0 4px}
+  th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink3);background:var(--th-bg)}
+  td:first-child{white-space:nowrap;color:var(--ink2);font-weight:600}
+
+  ul.plain{padding-left:18px;margin:8px 0}
+  ul.plain li{margin:5px 0;color:var(--ink2);font-size:14.5px}
+
+  .warn{background:var(--warn-bg);border:1px solid var(--warn-line);border-left:4px solid var(--accent)}
+  .warn h3{font-size:16px}
+
+  .feed{font-size:14px;color:var(--ink2)}
+  .feed b{color:var(--ink)}
+
+  footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;font-size:12.5px;color:var(--ink3)}
+  footer a,article a{color:var(--accent2);text-decoration:none;border-bottom:1px solid var(--underline)}
+  .note{font-size:12.5px;color:var(--ink3);margin-top:10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="kicker">Daily Intelligence Brief</div>
+  <h1>今日情报简报</h1>
+  <p class="sub">AI / Agent 科技 · 前沿厂商与产品 · 工程与研究 · 中国观察 · 机构研报</p>
+  <div class="meta">
+    <span><b>2026 年 12 月 4 日（周四）</b></span>
+    <span>北京时间 16:40 更新</span>
+    <span>15 条 · 约 7 分钟</span>
+  </div>
+</header>
+
+
+
+<div class="lede">
+  <h2>三句话</h2>
+  <ol>
+    <li>今天 X 全球热榜第一是<b>黄仁勋的美国参议院听证会</b>：他承认与一名被美方怀疑有中国情报背景的女性存在关系，并承认英伟达芯片曾被走私进中国。</li>
+    <li>AI 圈同时被 <b>MiniMax M4</b> 刷屏——2.74 万亿参数、主打国产芯片；<b>Meta Muse</b> 则开始长出第三方技能生态。</li>
+    <li>中文时间线基本被两件事占满：<b>抖音官方 CLI 被拆包</b>，以及 <b>Gemini 港区优惠</b>（后者未获官方确认）。</li>
+  </ol>
+</div>
+
+<section>
+  <div class="sec-head"><span class="num">00</span><h2>突发与重大</h2></div>
+  <p class="hint">今日无新增</p>
+  <p class="hint" style="margin-left:34px">今日无新增。</p>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">01</span><h2>AI 与 Agent</h2></div>
+  <p class="hint">按热度与影响排序，广告与羊毛已剔除</p>
+  <article>
+    <h3>黄仁勋国会作证：芯片走私 + 婚外情，全球趋势第一</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Reuters、NYT、BBC 中文、CNBC、POLITICO、USA Today · 12 月 3 日前后</span></div>
+    <p>英伟达 CEO 黄仁勋出席美国参议院银行委员会公开听证，持续数小时，同时面对两条质问线。</p>
+    <p><b>婚外情与涉间谍指控</b>：他承认与 Alice Huang（黄乐）存在性关系，对方曾任新加坡云公司 Megaspeed 高管，美方官员视其为「中国情报资产」的疑似人选；黄称关系始于 2024 年下半年，自己「并不知情她的政府背景」，也未共享敏感信息。</p>
+    <p><b>芯片走私</b>：在听证中承认英伟达芯片曾被走私进入中国，并接受关于公司安全失察的质询；有报道称其核安全权限此前已被撤销（CNN 转述）。</p>
+    <p>现场名场面：参议员肯尼迪一句「你希望我们相信你就这么天真？」被剪成大量短视频，中文圈也在疯转。</p>
+    <div class="why"><b>怎么读</b>这条已经溢出科技圈，进入美国政治叙事。接下来英伟达的中国收入与合规风险会被反复追问。</div>
+  </article>
+  <article>
+    <h3>MiniMax M4 发布：2.74 万亿参数，专为国产芯片设计</h3>
+    <div class="src"><span class="tag t-ok">多源一致</span><span>VentureBeat、Caixin Global、SCMP、MarkTechPost、Yahoo Finance · 12 月 3–4 日</span></div>
+    <p>MoE 架构，总参数 <b>2.74T</b>、激活约 <b>66B</b>、<b>1M</b> 上下文；主打在华为昇腾 950DT 等国产算力上运行，而非依赖英伟达 GPU。</p>
+    <p>官方称将开放权重，但权重与许可证文件尚未公开（VentureBeat）。</p>
+    <p>基准测试「接近 Opus 5.5、Gemini 4 Neon，但编程项落后」（Crypto Briefing 转述）。</p>
+    <p>港股单日大涨，报道口径从 +19% 到 +42%~48% 不等（Caixin、SCMP）；X 中文圈在晒 MiniMax Go 49 元订阅。</p>
+    <div class="why"><b>怎么读</b>「国产算力 + 开源权重」是今年最明确的一条差异化路线；但权重没落地之前，「开源」只能算承诺。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">02</span><h2>前沿厂商与产品</h2></div>
+  <p class="hint">其他厂商的新模型、新硬件与生态动作</p>
+  <article>
+    <h3>Meta Muse 生态爆发：第三方技能、视频、剪辑全来了</h3>
+    <div class="src"><span class="tag t-ok">产品已上线</span><span>Forbes、TechCrunch、Reuters（Muse 与硬件）；技能项目见 GitHub</span></div>
+    <p>Muse 今年 9 月上线（目前主要面向美国/加拿大，已扩至英国、巴西）；12 月初 <b>Muse Charm</b> 硬件开卖（<b>$299</b>，2 英寸 OLED、指纹键、Wi-Fi、含 12 个月 Verizon 5G），并已支持 Apple Watch / Wear OS。</p>
+    <p>X 上今天最热的是 <b>muse-video-prompt-skill</b>：纯 Markdown 技能，把 Muse 单段 10 秒视频拼成 30 秒以上长片，不要 API Key、免费开源。</p>
+    <p><b>muse-tan</b>：日本开发者开源的 AGENTS.md 调教规则合集，含「无浏览器读 X」的纯 Python 零依赖方案。</p>
+    <p><b>AutoClip</b>（GitHub 1.7 万星）：长视频一键切 10 条竖屏短片，自带 MCP，可直接接进 Muse。</p>
+    <div class="why"><b>怎么读</b>硬件 + 第三方技能的飞轮开始转。Agent 硬件的胜负手可能在生态，不在模型本身。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">03</span><h2>工程与研究</h2></div>
+  <p class="hint" style="margin-left:34px">今日无新增。</p>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">04</span><h2>新产品探索</h2></div>
+  <p class="hint" style="margin-left:34px">今日无新增。</p>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">05</span><h2>中国观察</h2></div>
+  <p class="hint" style="margin-left:34px">今日无新增。</p>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">06</span><h2>研报速览</h2></div>
+  <p class="hint" style="margin-left:34px">今日无新增。</p>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">07</span><h2>X 巡检</h2></div>
+  <p class="hint">全球/美国趋势与 AI 时间线，广告与推广已剔除</p>
+  <div class="grid">
+    <div class="mini"><h4>抖音官方 CLI 被拆包</h4><p>@leaf_sanren 称拆了 <b>douyin-open-cli v1.0.1</b>：站内搜索、扫码 OAuth 登录、发视频/传封面、数据查询、AI 分身等。抖音开放平台确有安装指南，版本号为博主自述。</p></div>
+    <div class="mini"><h4>Gemini 港区优惠刷屏（未核实）</h4><p>多条帖称 Google AI Pro 港区 <b>40 港币/月 × 3 个月</b>（约 34 元/月），需港区 Apple ID；另有学生优惠「快截止」的说法。未获官方确认。</p></div>
+    <div class="mini"><h4>$2.89 的 AI Ultra「bug 价」在被清算（未核实）</h4><p>@fanfankp 汇总：先开 2.89 美元套餐再换 Ultra 20x 的漏洞价，已出现 1 小时内被撤订阅、集中掉单。</p></div>
+    <div class="mini"><h4>听证会二创霸屏</h4><p>BBC 中文等账号的切片与解说合计数十万浏览，肯尼迪的追问片段传播最广。</p></div>
+  </div>
+  <table>
+    <tr><th>榜位</th><th>在榜话题</th></tr>
+    <tr><td>全球趋势</td><td>Jensen Huang、Nvidia、Elizabeth Warren、US Senate、John Kennedy、Gavin Newsom</td></tr>
+    <tr><td>美国趋势（体育）</td><td>Rams、Mahomes、Chiefs、Chris Jones、Stafford/Puka、#KCvsLAR</td></tr>
+    <tr><td>娱乐 / 其他</td><td>Touhou、Don Toliver、#criticalrolespoilers、Dispatch Season 2</td></tr>
+  </table>
+  <article class="">
+    <ul class="plain">
+      <li>热门帖子：漫威《钢铁侠》游戏 2027 年推出（<b>2,961 万</b>浏览）；BTS 金硕珍生日 #HAPPYJINDAY；萨尔瓦多部队在海地突袭帮派基地（Bukele 亲自发帖，350 万浏览）。</li>
+    </ul>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">08</span><h2>未证实 / 待观察</h2></div>
+  <p class="hint">当天在传，但没能独立核实</p>
+  <article class="warn">
+    <ul class="plain">
+      <li><b>「Gemini 港区 40 港币/月 × 3 个月」</b>：X 网友当日分享，属区域性促销，价格与资格随账号风控变化，未获官方确认。</li>
+      <li><b>「$2.89 AI Ultra bug 价」</b>：套利玩法，已出现集中掉单，未核实，不建议用主账号尝试。</li>
+      <li><b>「douyin-open-cli v1.0.1 功能清单」</b>：来自博主拆包帖，官方安装页存在，但未逐项核对。</li>
+      <li><b>「Muse 第三方技能项目」</b>：仅见于 GitHub 与 X 帖子，未核对实际可用性。</li>
+    </ul>
+  </article>
+</section>
+
+<footer>
+  <p><b>来源</b>：Reuters、NYT、BBC News 中文、CNBC、POLITICO、USA Today、VentureBeat、Caixin Global、SCMP、MarkTechPost、Yahoo Finance、Forbes、TechCrunch、GitHub、x.com。</p>
+  <p class="note">标签含义：<span class="tag t-ok">已核实</span> 官方或多源一致；<span class="tag t-one">单一来源</span> 只有一家或一位作者；<span class="tag t-unk">未独立核实</span> 仅为社交平台说法。本简报为公开信息整理，不构成投资建议。生成于 2026-12-04 16:40（北京时间）。</p>
+</footer>
+
+</div>
+</body>
+</html>

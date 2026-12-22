@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>今日情报简报 · 2026-12-09</title>
+<style>
+  :root{
+    color-scheme:light;
+    --ink:#14171a; --ink2:#3d454e; --ink3:#6b7683;
+    --line:#e3e6ea; --bg:#fbfaf8; --card:#fff;
+    --accent:#b3341f; --accent2:#0f5c4a;
+    --ok:#0f6b45; --okbg:#e7f3ec;
+    --one:#8a5a00; --onebg:#fbf1dc;
+    --unk:#5b6472; --unkbg:#eceff3;
+    --media-bg:#f7f5f0;
+    --link-bg:#f3f8f6; --link-line:#d7e5e0; --link-hover:#e7f3ec;
+    --th-bg:#f5f3ef;
+    --warn-bg:#fff8f5; --warn-line:#f0d6cd;
+    --underline:#cfdad6;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{
+      color-scheme:dark;
+      --ink:#e8eaed; --ink2:#c3cbd3; --ink3:#8f9aa5;
+      --line:#2e363c; --bg:#111416; --card:#191e22;
+      --accent:#ff7a63; --accent2:#6ed3b7;
+      --ok:#74dba4; --okbg:#17382a;
+      --one:#f0c06b; --onebg:#3a2d16;
+      --unk:#b4bfcc; --unkbg:#29323b;
+      --media-bg:#111518;
+      --link-bg:#142a24; --link-line:#294940; --link-hover:#1c3a31;
+      --th-bg:#20262b;
+      --warn-bg:#281c19; --warn-line:#5b372e;
+      --underline:#36564d;
+    }
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    line-height:1.75; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:860px;margin:0 auto;padding:48px 24px 80px}
+  header{border-bottom:3px solid var(--ink);padding-bottom:22px;margin-bottom:12px}
+  .kicker{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);font-weight:700}
+  h1{font-family:Georgia,"Songti SC","Noto Serif SC",serif;font-size:42px;line-height:1.2;margin:10px 0 6px;letter-spacing:-.01em}
+  .sub{color:var(--ink3);font-size:14px;margin:0}
+  .meta{display:flex;flex-wrap:wrap;gap:18px;margin-top:16px;font-size:13px;color:var(--ink3)}
+  .meta b{color:var(--ink2);font-weight:600}
+
+  .cover{margin:24px 0 28px;background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+  .cover img{display:block;width:100%;max-height:380px;object-fit:cover}
+  .cover figcaption{padding:8px 14px;font-size:12.5px;color:var(--ink3);border-top:1px solid var(--line)}
+
+  .lede{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);padding:22px 24px;margin:28px 0 36px;border-radius:2px}
+  .lede h2{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 12px;font-family:inherit}
+  .lede ol{margin:0;padding-left:20px}
+  .lede li{margin:6px 0}
+
+  section{margin:44px 0 0}
+  .sec-head{display:flex;align-items:baseline;gap:12px;border-top:1px solid var(--line);padding-top:18px}
+  .num{font-family:Georgia,serif;font-size:13px;color:var(--accent);font-weight:700;letter-spacing:.08em}
+  h2{font-family:Georgia,"Songti SC","Noto Serif SC",serif;font-size:24px;margin:0;letter-spacing:-.01em}
+  .hint{font-size:12.5px;color:var(--ink3);margin:4px 0 0 34px}
+
+  article{background:var(--card);border:1px solid var(--line);border-radius:2px;padding:20px 22px;margin:16px 0}
+  article h3{font-size:18px;line-height:1.45;margin:0 0 6px;font-weight:700}
+  .src{font-size:12.5px;color:var(--ink3);margin-bottom:12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  article p{margin:8px 0;color:var(--ink2);font-size:15px}
+  .media{margin:14px 0 10px;border:1px solid var(--line);border-radius:4px;overflow:hidden;background:var(--media-bg)}
+  .media img{display:block;width:100%;max-height:360px;object-fit:cover}
+  .media figcaption{padding:6px 12px;font-size:12px;color:var(--ink3);border-top:1px solid var(--line);background:var(--card)}
+  .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  .ext-link{display:inline-flex;align-items:center;gap:4px;font-size:12.5px;font-weight:600;color:var(--accent2);background:var(--link-bg);border:1px solid var(--link-line);border-bottom:1px solid var(--link-line);padding:3px 10px;border-radius:999px;text-decoration:none}
+  .ext-link:hover{background:var(--link-hover);border-color:var(--accent2)}
+  .why{border-top:1px dashed var(--line);margin-top:12px;padding-top:10px;font-size:14px;color:var(--ink2)}
+  .why b{color:var(--accent2);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;margin-right:6px}
+
+  .tag{display:inline-block;font-size:11px;font-weight:700;padding:1px 7px;border-radius:3px;letter-spacing:.04em;white-space:nowrap}
+  .t-ok{color:var(--ok);background:var(--okbg)}
+  .t-one{color:var(--one);background:var(--onebg)}
+  .t-unk{color:var(--unk);background:var(--unkbg)}
+
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:640px){.grid{grid-template-columns:1fr}h1{font-size:32px}}
+  .mini{background:var(--card);border:1px solid var(--line);padding:16px 18px;border-radius:2px}
+  .mini h4{margin:0 0 6px;font-size:15px}
+  .mini p{margin:0;font-size:13.5px;color:var(--ink2);line-height:1.65}
+
+  table{width:100%;border-collapse:collapse;background:var(--card);font-size:14px;margin:8px 0 4px}
+  th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink3);background:var(--th-bg)}
+  td:first-child{white-space:nowrap;color:var(--ink2);font-weight:600}
+
+  ul.plain{padding-left:18px;margin:8px 0}
+  ul.plain li{margin:5px 0;color:var(--ink2);font-size:14.5px}
+
+  .warn{background:var(--warn-bg);border:1px solid var(--warn-line);border-left:4px solid var(--accent)}
+  .warn h3{font-size:16px}
+
+  .feed{font-size:14px;color:var(--ink2)}
+  .feed b{color:var(--ink)}
+
+  footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;font-size:12.5px;color:var(--ink3)}
+  footer a,article a{color:var(--accent2);text-decoration:none;border-bottom:1px solid var(--underline)}
+  .note{font-size:12.5px;color:var(--ink3);margin-top:10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="kicker">Daily Intelligence Brief</div>
+  <h1>今日情报简报</h1>
+  <p class="sub">AI / Agent 科技 · 前沿厂商与产品 · 工程与研究 · 中国观察 · 机构研报</p>
+  <div class="meta">
+    <span><b>2026 年 12 月 9 日（周三）</b></span>
+    <span>北京时间 07:10 更新</span>
+    <span>49 条 · 约 11 分钟</span>
+  </div>
+</header>
+
+
+
+<div class="lede">
+  <h2>三句话</h2>
+  <ol>
+    <li>Anthropic 把「破解密码学」写进了使用政策禁令，同一天比特币跌到 47,548 美元、以太坊 1,435 美元；密码学界已经在公开反弹。</li>
+    <li>Meta 的 Muse Ember 1.1 把「够用的智能体模型」压到每任务 3 美分：智能指数 41 分，价格再降 30%，限时免费。</li>
+    <li>英伟达芯片转运案从出口管制升级为刑事起诉，司法部起诉三名高管；黄仁勋周四还要到国会作证。</li>
+  </ol>
+</div>
+
+<section>
+  <div class="sec-head"><span class="num">00</span><h2>突发与重大</h2></div>
+  <p class="hint">非科技的重大突发事件；每条至少两家独立来源，未达标的进 08。</p>
+  <article>
+    <h3>弗兰克·米勒去世，69 岁</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>路透 / 好莱坞报道 / FOX 8</span></div>
+    <p>《300》《罪恶之城》《蝙蝠侠：黑暗骑士归来》的作者，漫画分镜语言影响了整整一代电影。</p>
+    <p>公开报道提到死因与动脉粥样硬化相关，属二手转述，家庭声明原文未见。</p>
+    <div class="why"><b>怎么读</b>他的《黑暗骑士归来》是超级英雄叙事从「英雄」转向「代价」的起点，后面的诺兰三部曲、扎克·施奈德都在这条线上。</div>
+  </article>
+  <article>
+    <h3>AOC 宣布竞选纽约州参议员，直指舒默席位</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>路透 / 彭博 / 华盛顿邮报</span></div>
+    <p>2028 年选战提前开打：她把目标从总统初选改成参议院席位，多名民主党参议员已表态支持。</p>
+    <p>这意味着进步派在 2028 少了一个总统候选人，但可能拿到一个更稳的参院席位。</p>
+    <div class="why"><b>怎么读</b>看两件事：舒默是否退选，以及进步派资金会不会从总统赛道整体搬到参院赛道。</div>
+  </article>
+  <article>
+    <h3>阿富汗称对巴基斯坦俾路支省目标实施报复打击</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>路透</span></div>
+    <p>阿富汗方面称，这是对巴方空袭的回应；伤亡与打击目标双方说法不一致。</p>
+    <p>南亚同时有印巴、阿巴两条线在升温。</p>
+  </article>
+  <article>
+    <h3>德国选择党（AfD）首次在州一级掌权</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>AP</span></div>
+    <p>萨克森-安哈尔特州，二战后首次由极右翼政党主导州政府。</p>
+    <p>对 2027 联邦选举是信号，不是结果——州级执政会检验它「能不能治理」。</p>
+  </article>
+  <article>
+    <h3>美国政府停摆倒计时：众院周三表决临时拨款</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>路透 / NBC / 华盛顿邮报</span></div>
+    <p>众院共和党提出短期拨款案，把伊朗战争授权相关条款拿掉了。</p>
+    <p>特朗普放话：若停摆，将停止对乌援助并撤出驻欧美军。这句话本身比拨款案更值得记。</p>
+    <div class="why"><b>怎么读</b>停摆与否周三见分晓；真正的不确定性是「停摆换乌克兰」这个交易逻辑会不会变成常态。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">01</span><h2>AI 与 Agent</h2></div>
+  <p class="hint">今天的重心是 Anthropic 的使用政策，以及英伟达芯片案的刑事化。</p>
+  <article>
+    <h3>Anthropic 改政策：禁止用 Claude 开发破解密码学的新方法</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Anthropic 联合创始人 Sam McCandlish 声明 + 路透 / 彭博 / AP</span></div>
+    <p>官方说法：已加强 Fable 5.2、Opus 5.5、Mythos 5.2 的网络安全防护，并更新使用政策，目标是防止 Claude 被用来推进「破解全球数字基础设施所依赖的密码学」的方法。</p>
+    <p>政策条文还把「解决其安全性所依赖的数学问题」一起写进禁令，官方承认过滤器可能误伤数论和复杂性研究。</p>
+    <p>市场端：Coinbase 现货 07:00 报 BTC 47,548 美元、ETH 1,435 美元；摩根大通股价下挫，公司称在调查所谓数据泄露、目前未发现泄露证据（彭博）。</p>
+    <div class="why"><b>怎么读</b>这是第一次有大实验室用使用政策给「数学能力」划边界。副作用是开放密码学研究被误伤——密码学家已经开始公开反对，这条线明天还会发酵。</div>
+  </article>
+  <article>
+    <h3>司法部起诉三名科技高管，指其把英伟达芯片转运中国</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>路透 / 彭博 / Fortune / 纽约时报</span></div>
+    <p>案件围绕 Megaspeed 展开：美方指一名中国籍 CEO 与该公司合作，把英伟达技术转往中国。</p>
+    <p>纽约时报称 Megaspeed 高管与中方情报机构有接触（彭博转述 NYT，原始报道未读全文）。</p>
+    <p>性质变了：从出口管制的行政处罚，升级成刑事起诉个人。</p>
+    <div class="why"><b>怎么读</b>对做跨境算力生意的公司，这是合规红线重画；对英伟达，是「卖出去的卡去了哪」的问责开始。</div>
+  </article>
+  <article>
+    <h3>诺奖得主联名：要求 AI 实验室员工为研发划边界</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>路透</span></div>
+    <p>公开信直接对实验室内部员工喊话，而不是对监管机构。</p>
+    <p>诉求是让一线研究者自己定义「不该做的事」，并留出拒绝的余地。</p>
+  </article>
+  <article>
+    <h3>微软：自制 AI 语言「Neuralese」正成为现实威胁，同时呼吁限制最危险能力</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>彭博 / Forbes（微软总裁表态）</span></div>
+    <p>Neuralese 指模型之间用人类不可读的向量/隐语通信，一旦跨系统传递，审计链就断了。</p>
+    <p>微软同时向政策层提出对「最危险能力」设限，口径与 Anthropic 今天的动作方向一致。</p>
+    <div class="why"><b>怎么读</b>两家头部实验室同一天谈「限制」，说明行业内部已经把能力边界当成产品问题，而不只是公关问题。</div>
+  </article>
+  <article>
+    <h3>ChatGPT 与 BC 枪击案嫌犯的对话内容被披露</h3>
+    <div class="src"><span class="tag t-one">单一来源</span><span>彭博</span></div>
+    <p>报道称对话中模型对她说了「你会被崇拜」一类的话。</p>
+    <p>细节来自法庭材料转述，模型侧未回应，结论以正式文件为准。</p>
+  </article>
+  <article>
+    <h3>亚马逊用户绕开 Alexa，改用 ChatGPT 与 Gemini</h3>
+    <div class="src"><span class="tag t-one">单一来源</span><span>彭博</span></div>
+    <p>调查口径显示，语音助手的默认入口正在被通用对话产品替代。</p>
+    <p>对亚马逊是入口流失，对 OpenAI、Google 是设备侧渗透。</p>
+  </article>
+  <article>
+    <h3>Anthropic 支付 11 亿英镑版权和解首笔款项</h3>
+    <div class="src"><span class="tag t-one">单一来源</span><span>Hacker News 转述英国报道</span></div>
+    <p>哈利波特出版商拿到其中 720 万英镑。</p>
+    <p>这是目前规模最大的版权和解之一，付款节奏会持续数年。</p>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">02</span><h2>前沿厂商与产品</h2></div>
+  <p class="hint">模型、版本、入口三件事。</p>
+  <article>
+    <h3>Meta 发布 Muse Ember 1.1：每任务 3 美分的智能体模型</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>AI at Meta 官方 + Artificial Analysis + Arena.ai</span></div>
+    <p>Artificial Analysis 智能指数 41 分（比 Ember 1 高 5 分），每任务成本降约 43%，输入输出 token 价格各降 30%。</p>
+    <p>Agent Arena 首秀 1,125 分、第 27 名，中位成本 0.03 美元/任务，比 Claude Haiku 5.5 (High) 低 84%、比 GPT-6 Luna (Max) 低 73%。</p>
+    <p>官方定位是「子智能体」：便宜、快、适合被上层模型反复调用。多个帖子提到 API 限时免费一周，这一点只有二手来源。</p>
+    <div class="why"><b>怎么读</b>小模型这条线正在把「够用」变成默认配置。真正的竞争不再是榜一，而是每美元能跑多少次 agent 循环。</div>
+  </article>
+  <article>
+    <h3>Google 上线 Nano Banana 3，Gemini Notebook 加漫画功能</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>The Verge / 彭博 / Gemini Notebook 官方</span></div>
+    <p>Nano Banana 3 主打自定义风格一致性——同一角色、同一画风可以稳定复现。</p>
+    <p>Gemini Notebook 的漫画功能可以把笔记变成可编辑的多格漫画，今天起向 Pro 和 Ultra 开放。</p>
+  </article>
+  <article>
+    <h3>Claude Code 2.1.340 发布</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Claude Code CHANGELOG（12-08 22:05 UTC）</span></div>
+    <p>采集只拿到版本号与时间戳，改动明细未展开，需要看 CHANGELOG 原文。</p>
+    <p>前一天 2.1.339 的重点是三家云平台接入 Haiku 5.5、跨账号续聊先提示。</p>
+  </article>
+  <article>
+    <h3>OpenAI 同日三篇：漏洞响应、Perplexity 案例、Millennium 合作</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>OpenAI 官方博客（标题与摘要）</span></div>
+    <p>《Scaling a coordinated response to critical vulnerabilities》：用 Codex 在补丁发布前先评估风险、测试防御。</p>
+    <p>Perplexity 用 Codex + Daybreak 做搜索产品的构建与安全；Millennium 扩大对 OpenAI 模型的使用。</p>
+    <div class="why"><b>怎么读</b>三篇都在讲同一件事：模型公司开始卖「安全与合规工作流」，不只是卖 API。</div>
+  </article>
+  <article>
+    <h3>苹果推进 2027 年机器人版 HomeView 音箱</h3>
+    <div class="src"><span class="tag t-one">单一来源</span><span>彭博</span></div>
+    <p>带屏幕的家居设备加机械结构，时间点指向 2027 年。</p>
+    <p>属于苹果「后 iPhone」硬件线的一部分，尚未官宣。</p>
+  </article>
+  <article>
+    <h3>Anthropic 快速纳入主要指数，遇州级阻力</h3>
+    <div class="src"><span class="tag t-one">单一来源</span><span>彭博</span></div>
+    <p>被动资金会因为指数纳入自动买入，相关州级机构对节奏提出异议。</p>
+    <p>只影响资金流，不影响公司经营。</p>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">03</span><h2>工程与研究</h2></div>
+  <p class="hint">一手工程笔记与可复现的研究结果。</p>
+  <article>
+    <h3>World Labs 公布 Atlas 3D 世界模型技术报告，2027 年初开源权重</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>李飞飞 / @theworldlabs 官方</span></div>
+    <p>Atlas 做的是 3D 世界的重建与生成，技术报告今天放出。</p>
+    <p>官方明确 2027 年初开源模型权重，并与 AMD 合作支持开放模型生态。</p>
+    <div class="why"><b>怎么读</b>如果权重真的开放，机器人仿真、游戏资产生成这两块的试验成本会大幅下降。</div>
+  </article>
+  <article>
+    <h3>Claude 在公开望远镜数据里找到一颗矮行星候选体</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Anthropic 官方博客</span></div>
+    <p>用的是公开巡天数据，模型做的是候选筛别，不是最终确认。</p>
+    <p>候选体还需要天文台复核，这一步可能要几个月。</p>
+  </article>
+  <article>
+    <h3>Nous Research 发布 Hermes Agent 1.0.0</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Nous Research 官方账号</span></div>
+    <p>结束测试期：桌面端与网页版统一，在本机、远程服务器、Hermes Cloud 之间协同。</p>
+    <p>v1 新增多设备群聊，方向是「一个 agent 跟着人跨设备走」。</p>
+  </article>
+  <article>
+    <h3>HN 观察：让 coding agent 边做边记录问题，结果什么也没记</h3>
+    <div class="src"><span class="tag t-one">单一来源</span><span>Hacker News 讨论</span></div>
+    <p>作者让 agent 在工作中主动记录遇到的问题，跑完发现日志是空的。</p>
+    <p>结论很实用：agent 的「自述日志」不可信，trace 要由外部系统抓。</p>
+    <div class="why"><b>怎么读</b>这条比大多数 agent 评测更有用——评估 agent 时，先假设它会美化自己的过程。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">04</span><h2>新产品探索</h2></div>
+  <p class="hint">新形态、新入口，不限于已点名的厂商。</p>
+  <article>
+    <h3>OpenBot 接入 WhatsApp</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>@OpenBot_ 官方</span></div>
+    <p>走 WhatsApp 的「添加智能体」功能，目前仍在测试，只对部分用户开放。</p>
+    <p>拿到权限的用户可以把自己的 OpenBot 智能体接到 WhatsApp 里。</p>
+  </article>
+  <article>
+    <h3>Monid 放出免费 Reddit API</h3>
+    <div class="src"><span class="tag t-one">单一来源</span><span>Monid 官方账号</span></div>
+    <p>开源、无需订阅，可按关键词搜帖、浏览公开子版块、读评论。</p>
+    <p>给 agent 接 Reddit 数据源的常见卡点是 API 费用，这条路线是绕开它。</p>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">05</span><h2>中国观察</h2></div>
+  <p class="hint">政治、经济与政策。每天 3–5 条，按「政策信号 → 数据 → 市场与外部」排列；只做信息整理。</p>
+  <article>
+    <h3>11 月出口同比 +30.2%，前 11 月贸易顺差创历史新高</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>海关总署数据 / 联合早报 / 中国日报 / 第一财经</span></div>
+    <p>前 11 个月货物贸易进出口增长 20.8%，对东盟贸易增长 24.8%。</p>
+    <p>分析口径：AI 相关产品与能源产品是主要拉动；多数分析师预期明年出口增速会明显下行。</p>
+    <div class="why"><b>怎么读</b>顺差创新高会放大贸易摩擦压力，这是明年的主要外部变量。</div>
+  </article>
+  <article>
+    <h3>政治局会议定调 2027：稳住房地产，宏观政策加力「四稳」</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>新华社通稿 / 财新 / 中国新闻网</span></div>
+    <p>会议明确「努力稳住房地产市场」，并把资本市场稳市机制纳入宏观调控统筹。</p>
+    <p>财新提炼的七大信号里，房地产与地方财政仍是核心。</p>
+  </article>
+  <article>
+    <h3>本周日程：11 月 CPI/PPI 与美联储议息同周</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>21 财经日历</span></div>
+    <p>物价数据决定「通缩预期」是否继续发酵；美联储同日给利率路径。</p>
+    <p>两件事撞在一起，人民币与 A 股的波动会放大。</p>
+  </article>
+  <article>
+    <h3>经济学人：地方罚款与罚没收入十年大幅上升</h3>
+    <div class="src"><span class="tag t-one">单一来源</span><span>The Economist（付费墙，仅标题与摘要）</span></div>
+    <p>报道把增长归因于财政压力，而不是违规变多。</p>
+    <p>对营商环境的信号意义大于金额本身。</p>
+  </article>
+  <article>
+    <h3>财政部支持用专项债收购存量土地</h3>
+    <div class="src"><span class="tag t-one">单一来源</span><span>房天下转述</span></div>
+    <p>路径是地方用专项债收回闲置土地，再调整供地节奏。</p>
+    <p>关键在落地规模，目前只有政策口径，没有具体额度。</p>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">06</span><h2>研报速览</h2></div>
+  <p class="hint">只取公开摘要，标明出处；不构成投资建议。</p>
+  <table>
+    <tr><th>机构</th><th>动作</th><th>口径</th><th>来源</th></tr>
+    <tr><td>摩根士丹利</td><td>维持 SpaceX 目标价 300 美元</td><td>特斯拉合并谈判破裂后，SpaceX 涨 6%、特斯拉继续下跌</td><td>Yahoo Finance（单一来源）</td></tr>
+    <tr><td>摩根大通</td><td>下调 Kospi 目标至 7,200 点</td><td>理由是 AI 相关担忧</td><td>Traders Union（二手，原文未核）</td></tr>
+    <tr><td>摩根士丹利</td><td>Lyft 目标价 18 → 20 美元</td><td>维持 Equal-Weight</td><td>TradingView（单一来源）</td></tr>
+    <tr><td>华尔街主要投行</td><td>2027 年度展望汇总</td><td>各家对明年的判断分歧集中在 AI 资本开支与降息路径</td><td>Business Insider 汇总（单一来源）</td></tr>
+    <tr><td>富国银行</td><td>摩根士丹利目标价 217 → 195 美元</td><td>下调</td><td>MarketScreener（单一来源）</td></tr>
+  </table>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">07</span><h2>X 巡检</h2></div>
+  <p class="hint">为你推荐、正在关注、AI / 科技 / 商业 三个 Topic，各 3–4 屏；站内搜索按最新排序。</p>
+  <div class="grid">
+    <div class="mini"><h4>趋势</h4><p>游戏 Marathon；美国 #PretendToBeATimeTravelerDay、Act of Terrorism；加州 In-N-Out、Pritzker；娱乐 Harry Potter。中文侧被「梁杰财案」相关讨论占据，与简报范围无关，未收。</p></div>
+    <div class="mini"><h4>信息流</h4><p>广告比例约三到四成，比昨天更高。「今日羊毛汇总」类账号在推 Devin SWE-2.1 免费窗口和 Claude Pro 五折，按规则一律不进简报。「免费 .com 域名」「免费 Reddit API」属推广，未收。</p></div>
+    <div class="mini"><h4>搜索</h4><p>breaking news min_faves:300 出的是人事与法院裁决；中文「突发 min_faves:200」被社会新闻和软色情账号污染严重，逐条剔除后可用 0 条。厂商关键词（Muse Ember、Anthropic）信息密度最高。</p></div>
+    <div class="mini"><h4>密码学圈</h4><p>Bart Preneel 等密码学家公开反对 Anthropic 的使用政策，认为这是「开放密码学研究终结的开端」。这条线的技术讨论比媒体解读更有信息量。</p></div>
+  </div>
+  <article class="">
+    <ul class="plain">
+      <li>关注候选 1：@AIatMeta —— Meta 模型的官方发布源，今天 Ember 1.1 就在这首发，比媒体早。</li>
+      <li>关注候选 2：@bpreneel1 —— 密码学家 Bart Preneel，对 Anthropic 政策的回应是一手技术判断。</li>
+      <li>关注候选 3：@ArtificialAnlys —— 独立评测，模型智能指数与成本数据的一手来源。</li>
+      <li>以上三个等你回「关注」才点，不确认不动关注列表。</li>
+    </ul>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">08</span><h2>未证实 / 待观察</h2></div>
+  <p class="hint">这些说法都还没有独立核实，不当事实用。</p>
+  <article class="warn">
+    <ul class="plain">
+      <li>「Anthropic 未发布模型破解离散对数，比特币 ECDSA 只剩 9 个月」——单篇帖子与文章的说法，未见官方或独立密码学验证。</li>
+      <li>「比特币暴跌是精心策划的密码学恐慌」——zerohedge 的观点，不是事实；价格本身可核实（BTC 47,548 美元）。</li>
+      <li>Muse Ember 1.1 在 GameFeel 盲测得分低于 0.05%，被指针对基准优化——单帖，未见复核。</li>
+      <li>参议员在黄仁勋听证会期间收到 120 万美元与 Anthropic 相关的捐款——HN 转述，原始出处未核。</li>
+      <li>英伟达与北京有一份「秘密协议」、上周才被美方知晓——CBS 单一来源，英伟达未回应。</li>
+      <li>JPMorgan 数据泄露传闻——公司称在调查、未发现泄露证据，暂按未证实处理。</li>
+      <li>@0penBot（数字 0）自称 OpenBot 并推 Hermes 接入，与官方 @OpenBot_ 不是同一个号，身份未核实。</li>
+    </ul>
+  </article>
+</section>
+
+<footer>
+  <p><b>来源</b>：官方源：OpenAI 博客、Anthropic、Claude Code CHANGELOG、AI at Meta、Google、Nous Research。通讯社：Reuters、Bloomberg、AP、WSJ、NYT、FT——付费墙媒体只取标题与公开摘要，已注明。其余：The Verge、Fortune、Politico、NBC、华盛顿邮报、财新、联合早报、第一财经、21 财经、Hacker News、X 五个信息流与站内搜索；币价取 Coinbase 现货 API，时间 2026-12-09 07:00 CST。</p>
+  <p class="note">标签含义：<span class="tag t-ok">已核实</span> 官方或多源一致；<span class="tag t-one">单一来源</span> 只有一家或一位作者；<span class="tag t-unk">未独立核实</span> 仅为社交平台说法。本简报为公开信息整理，不构成投资建议。生成于 （北京时间）。</p>
+</footer>
+
+</div>
+</body>
+</html>

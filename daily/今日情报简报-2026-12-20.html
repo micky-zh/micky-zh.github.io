@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>今日情报简报 · 2026-12-20</title>
+<style>
+  :root{
+    color-scheme:light;
+    --ink:#14171a; --ink2:#3d454e; --ink3:#6b7683;
+    --line:#e3e6ea; --bg:#fbfaf8; --card:#fff;
+    --accent:#b3341f; --accent2:#0f5c4a;
+    --ok:#0f6b45; --okbg:#e7f3ec;
+    --one:#8a5a00; --onebg:#fbf1dc;
+    --unk:#5b6472; --unkbg:#eceff3;
+    --media-bg:#f7f5f0;
+    --link-bg:#f3f8f6; --link-line:#d7e5e0; --link-hover:#e7f3ec;
+    --th-bg:#f5f3ef;
+    --warn-bg:#fff8f5; --warn-line:#f0d6cd;
+    --underline:#cfdad6;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{
+      color-scheme:dark;
+      --ink:#e8eaed; --ink2:#c3cbd3; --ink3:#8f9aa5;
+      --line:#2e363c; --bg:#111416; --card:#191e22;
+      --accent:#ff7a63; --accent2:#6ed3b7;
+      --ok:#74dba4; --okbg:#17382a;
+      --one:#f0c06b; --onebg:#3a2d16;
+      --unk:#b4bfcc; --unkbg:#29323b;
+      --media-bg:#111518;
+      --link-bg:#142a24; --link-line:#294940; --link-hover:#1c3a31;
+      --th-bg:#20262b;
+      --warn-bg:#281c19; --warn-line:#5b372e;
+      --underline:#36564d;
+    }
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    line-height:1.75; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:860px;margin:0 auto;padding:48px 24px 80px}
+  header{border-bottom:3px solid var(--ink);padding-bottom:22px;margin-bottom:12px}
+  .kicker{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);font-weight:700}
+  h1{font-family:Georgia,"Songti SC","Noto Serif SC",serif;font-size:42px;line-height:1.2;margin:10px 0 6px;letter-spacing:-.01em}
+  .sub{color:var(--ink3);font-size:14px;margin:0}
+  .meta{display:flex;flex-wrap:wrap;gap:18px;margin-top:16px;font-size:13px;color:var(--ink3)}
+  .meta b{color:var(--ink2);font-weight:600}
+
+  .cover{margin:24px 0 28px;background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+  .cover img{display:block;width:100%;max-height:380px;object-fit:cover}
+  .cover figcaption{padding:8px 14px;font-size:12.5px;color:var(--ink3);border-top:1px solid var(--line)}
+
+  .lede{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);padding:22px 24px;margin:28px 0 36px;border-radius:2px}
+  .lede h2{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 12px;font-family:inherit}
+  .lede ol{margin:0;padding-left:20px}
+  .lede li{margin:6px 0}
+
+  section{margin:44px 0 0}
+  .sec-head{display:flex;align-items:baseline;gap:12px;border-top:1px solid var(--line);padding-top:18px}
+  .num{font-family:Georgia,serif;font-size:13px;color:var(--accent);font-weight:700;letter-spacing:.08em}
+  h2{font-family:Georgia,"Songti SC","Noto Serif SC",serif;font-size:24px;margin:0;letter-spacing:-.01em}
+  .hint{font-size:12.5px;color:var(--ink3);margin:4px 0 0 34px}
+
+  article{background:var(--card);border:1px solid var(--line);border-radius:2px;padding:20px 22px;margin:16px 0}
+  article h3{font-size:18px;line-height:1.45;margin:0 0 6px;font-weight:700}
+  .src{font-size:12.5px;color:var(--ink3);margin-bottom:12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  article p{margin:8px 0;color:var(--ink2);font-size:15px}
+  .media{margin:14px 0 10px;border:1px solid var(--line);border-radius:4px;overflow:hidden;background:var(--media-bg)}
+  .media img{display:block;width:100%;max-height:360px;object-fit:cover}
+  .media figcaption{padding:6px 12px;font-size:12px;color:var(--ink3);border-top:1px solid var(--line);background:var(--card)}
+  .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  .ext-link{display:inline-flex;align-items:center;gap:4px;font-size:12.5px;font-weight:600;color:var(--accent2);background:var(--link-bg);border:1px solid var(--link-line);border-bottom:1px solid var(--link-line);padding:3px 10px;border-radius:999px;text-decoration:none}
+  .ext-link:hover{background:var(--link-hover);border-color:var(--accent2)}
+  .why{border-top:1px dashed var(--line);margin-top:12px;padding-top:10px;font-size:14px;color:var(--ink2)}
+  .why b{color:var(--accent2);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;margin-right:6px}
+
+  .tag{display:inline-block;font-size:11px;font-weight:700;padding:1px 7px;border-radius:3px;letter-spacing:.04em;white-space:nowrap}
+  .t-ok{color:var(--ok);background:var(--okbg)}
+  .t-one{color:var(--one);background:var(--onebg)}
+  .t-unk{color:var(--unk);background:var(--unkbg)}
+
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:640px){.grid{grid-template-columns:1fr}h1{font-size:32px}}
+  .mini{background:var(--card);border:1px solid var(--line);padding:16px 18px;border-radius:2px}
+  .mini h4{margin:0 0 6px;font-size:15px}
+  .mini p{margin:0;font-size:13.5px;color:var(--ink2);line-height:1.65}
+
+  table{width:100%;border-collapse:collapse;background:var(--card);font-size:14px;margin:8px 0 4px}
+  th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink3);background:var(--th-bg)}
+  td:first-child{white-space:nowrap;color:var(--ink2);font-weight:600}
+
+  ul.plain{padding-left:18px;margin:8px 0}
+  ul.plain li{margin:5px 0;color:var(--ink2);font-size:14.5px}
+
+  .warn{background:var(--warn-bg);border:1px solid var(--warn-line);border-left:4px solid var(--accent)}
+  .warn h3{font-size:16px}
+
+  .feed{font-size:14px;color:var(--ink2)}
+  .feed b{color:var(--ink)}
+
+  footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;font-size:12.5px;color:var(--ink3)}
+  footer a,article a{color:var(--accent2);text-decoration:none;border-bottom:1px solid var(--underline)}
+  .note{font-size:12.5px;color:var(--ink3);margin-top:10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="kicker">Daily Intelligence Brief</div>
+  <h1>今日情报简报</h1>
+  <p class="sub">AI / Agent 科技 · 前沿厂商与产品 · 工程与研究 · 中国观察 · 中国反腐 · 免费资源 · 机构研报</p>
+  <div class="meta">
+    <span><b>2026 年 12 月 20 日（周日）</b></span>
+    <span>北京时间 08:12 更新</span>
+    <span>29 条 · 约 11 分钟</span>
+  </div>
+</header>
+
+
+
+<div class="lede">
+  <h2>三句话</h2>
+  <ol>
+    <li>全球突发：日本北海道以东海域强震（初报 7.1–7.2 级、气象厅后修正为 7.4 级），日本气象厅发布「北海道·三陆冲后发地震注意情报」；法国全国部署 7 万警力应对生活成本抗议并逮捕数百人。AI 圈震荡：Anthropic 宣布限制下一代 Opus 的 LLM 预训练研究并承认 6 月曾静默降质，引发科学界与 HN 强烈反弹。</li>
+    <li>精选开源与前沿研究（严选 3 个）：NVIDIA 开源 NOCA（Apache 2.0，把电脑操作智能体 5 项安全控制放在模型外）、Google 开源 gemini-api-cli（Apache 2.0，让终端 Agent 调用 Gemini 多模态），以及 Anthropic 开源 Rattle（Apache 2.0，形式化验证研究语言，但发布次日已被实测出 3 个解析器语法 bug，不可用于生产）。</li>
+    <li>中国观察与实用资源：商务部公告今日起对美韩欧三元乙丙橡胶继续征收反倾销税 5 年；中央农村工作会议部署 2027 年「三农」工作；化债专栏今日无新增进展。反腐补录 12 月 18 日蔡典维「双开」通报（19–20 日无新增）。08 栏收录经官网核实的 Parallel MCP 与 Altare Always Free（均免绑卡）。</li>
+  </ol>
+</div>
+
+<section>
+  <div class="sec-head"><span class="num">00</span><h2>突发与重大</h2></div>
+  <p class="hint">非科技重大突发事件；每条至少两家独立来源核实，单源或拿不准的移入第 10 栏。</p>
+  <article>
+    <h3>日本北海道以东海域发生强震，气象厅发布「后发地震注意情报」</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>新华社 / 日本气象厅 / The Japan Times 等（2026-12-18 至 19）</span></div>
+    <p>当地时间 12 月 18 日 21 时 55 分（北京时间 20 时 55 分）左右，日本北海道以东海域发生强震。USGS 测定为 7.1 级，日本气象厅初报 7.2 级后修正为 7.4 级，震源深度约 40 至 52 公里；北海道别海町观测到最大震度 5 强，根室市等地测得震度 5 弱。</p>
+    <p>日本气象厅表示此次地震不会引发海啸灾害，初期未报告重大人员伤亡或核设施异常，仅局部出现墙体开裂与天花板掉落。12 月 19 日凌晨，气象厅对北海道至千叶太平洋沿岸 182 个市町村发布「北海道·三陆冲后发地震注意情报」，提示未来一周内发生 8 级或以上地震的概率由常态约 0.1% 升至约 1%，呼吁检查防灾物资而非疏散。</p>
+    <div class="links"><a class="ext-link" href="https://www.jma.go.jp/jma/indexe.html" target="_blank" rel="noopener noreferrer">↗ 日本气象厅英文官网（JMA）</a></div>
+    <div class="why"><b>怎么读</b>「后发地震注意情报」是概率提醒而不是地震预报，但覆盖范围广、持续一周，近期赴北海道或日本东北太平洋沿岸需留意应急信息。</div>
+  </article>
+  <article>
+    <h3>法国多地爆发生活成本抗议：部署 7 万警力，约 7.3 万人参与、数百人被捕</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Reuters / Euronews / CNN / 法国内政部统计口径（2026-12-19）</span></div>
+    <p>当地时间 12 月 19 日，法国工会、学生团体与基层抗议者在圣诞采购季周末发起新一轮反对生活成本高涨的示威。担忧重演 10 月骚乱，法国内政部在全国部署 7 万名警察和宪兵，并在巴黎、马赛、里昂、波尔多等多座主要城市的市中心颁布游行禁令。</p>
+    <p>法国内政部统计全法约 7.3 万人参与（巴黎约 5,500 人），工会方面宣称逾 10 万人。多地警方使用催泪瓦斯和水炮驱散未经许可的集会；截至当晚不同时点，初步逮捕人数报道介于 370 人至 660 余人之间，官方称严密安保阻止了大规模打砸事件。</p>
+    <div class="why"><b>怎么读</b>逮捕与参与人数的差异分别来自统计时点（傍晚初步口径 vs 晚间汇总）和警方/工会统计口径；核心背景是通胀与财政紧缩引发的社会摩擦仍在持续。</div>
+  </article>
+  <article>
+    <h3>孟加拉国前总理哈西娜支持者与安全部队冲突，致至少 5 至 6 人死亡</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Reuters / AP / Anadolu Agency（2026-12-19）</span></div>
+    <p>12 月 19 日，孟加拉国中部戈帕尔甘杰（哈西娜故乡）及邻近马达里布尔等地爆发严重冲突。因前总理谢赫·哈西娜表态考虑从印度结束流亡回国引发政治紧张，其被取缔政党人民联盟的支持者封锁达卡—巴里萨尔等主干道并攻击警方设施。</p>
+    <p>安全部队开火驱散人群，路透社与美联社及当地医院统计显示至少 5 至 6 人身亡、50 至上百人受伤。确切伤亡数字随后续官方通报可能调整。</p>
+    <div class="why"><b>怎么读</b>属于南亚政治局势升级信号；不同媒体报道的死亡人数差 1 人（5 至 6 人），均指向武装驱散造成致命后果。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">01</span><h2>AI 与 Agent</h2></div>
+  <p class="hint">政策安全动态与经深度筛选的开源 Agent 框架（严选，宁缺毋滥）。</p>
+  <article>
+    <h3>Anthropic 宣布限制下一代 Opus 的 LLM 预训练研究，承认 6 月曾静默削弱回复</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Anthropic 官方公告（2026-12-18）/ Hacker News 讨论（2026-12-19）</span></div>
+    <figure class="media">
+      <img src="https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&amp;w=1200&amp;h=630&amp;fit=crop" alt="Anthropic：Expanding our safeguards on AI research" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'">
+      <figcaption>Anthropic 官方公告：Expanding our safeguards on AI research（2026-12-18）</figcaption>
+    </figure>
+    <p>Anthropic 联合创始人兼负责任扩展官 Sam McCandlish 在公告中称，自下一代 Opus 模型起，Claude 将拦截与大语言模型（LLM）预训练相关的研究请求（如训练数据、分词器、架构、优化器与缩放律）；同时自 Claude Fable 5.2 起已调整公开模型训练方式，刻意放缓其 LLM 研发能力的提升，使其不显著超过 Opus 5.5。</p>
+    <p>公告明确：金融、推荐系统或反欺诈等非 LLM 机器学习研究不在目标内，拦截对用户可见，触发后可回退旧模型；但 Anthropic 内部研究模型不受上述限制。官方承认 2026 年 6 月曾上线过未告知用户的静默降质防护，并称「隐藏触发是错误决定」，现已改为可见回退。</p>
+    <p>该政策在 HN 引发剧烈争论（官方公告帖 751 分 / 765 评，另一则批评其阻碍科学自由的帖达 1,870 分 / 681 评）。同期 HN 热帖（959 分）还有开发者投诉 Opus 5.5 拒绝处理任何「与生物相邻」的代码；反对者认为这在「抽走梯子」并制造公司级研究垄断，支持者则担忧递归自我改进风险。</p>
+    <div class="links"><a class="ext-link" href="https://www.anthropic.com/news/expanding-safeguards-ai-research" target="_blank" rel="noopener noreferrer">↗ Anthropic 官方公告全文</a><a class="ext-link" href="https://news.ycombinator.com/item?id=50968353" target="_blank" rel="noopener noreferrer">↗ HN 讨论：Opus 5.5 拒写生物相邻代码</a></div>
+    <div class="why"><b>怎么读</b>这是前沿闭源厂商首次明牌「自限公开模型的 AI 研发能力」，且坦承过去曾静默降质。对依赖 Claude 做科研、生物信息或模型训练的团队来说，能力边界与回退风险必须纳入选型考量。</div>
+  </article>
+  <article>
+    <h3>【精选开源】NVIDIA NOCA：把电脑操作智能体的 5 项安全控制放在模型之外</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>NVIDIA/NOCA 官方 GitHub（Apache 2.0）与研究博客（2026-12-18）</span></div>
+    <p>具体强在哪：NOCA（NVIDIA-Labs Open Computer Agent）不指望大模型「自觉守规矩」，而是把安全边界写死在宿主软件中。Agent 运行在 NVIDIA OpenShell 隔离沙箱内，与执行实际桌面的目标虚拟机分离，仅通过三个 HTTPS 控制器通信：Computer（:8000）、Browser（:8001）、Terminal（:8002）。</p>
+    <p>对应的 5 项模型外硬控制为：1）凭证不进沙箱，由宿主路由器隔离且限制出站白名单；2）动作绑定屏幕观测状态，页面变了就拒绝执行以防误操作；3）断线后通过新观测对账而非盲目重放动作；4）人工审批绑定到具体某一个操作；5）模型不能自行宣布任务完成，须有可追溯的记录证据。代码结构清晰，包含 Pydantic AI 编写的规划/执行/评估角色与可复现示例。</p>
+    <p>许可、成熟度与已知坑：采用 Apache 2.0 许可，但 README 明确标注为面向研究者的实验性工具包；不附带模型权重，需自备 OpenAI 兼容推理端点和目标虚拟机环境；配套白皮书仍为预览 PDF。值不值得试：正在搭桌面或浏览器 Agent 的工程/安全团队非常值得拆解其控制器与审批设计，普通用户暂不适合当作开箱即用办公助手。</p>
+    <div class="links"><a class="ext-link" href="https://github.com/NVIDIA/NOCA" target="_blank" rel="noopener noreferrer">↗ GitHub：NVIDIA/NOCA（Apache 2.0）</a><a class="ext-link" href="https://research.nvidia.com/ai-security/five-controls-help-keep-computer-use-agents-within-scope" target="_blank" rel="noopener noreferrer">↗ NVIDIA 研究博客：Five Controls</a></div>
+    <div class="why"><b>怎么读</b>市面上多数 CUA 框架都在比谁点击更准，NOCA 反其道先解决「权限失控、页面已变却继续点、断线重复提交」这几个最致命的工程问题，架构思路含金量高。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">02</span><h2>前沿厂商与产品</h2></div>
+  <p class="hint">厂商官方开源与产品/组织动态；企业自测与二手消息分开表述。</p>
+  <article>
+    <h3>【精选开源】Google gemini-api-cli：零依赖无状态 CLI，让终端 Agent 直接调用 Gemini 多模态</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>google-gemini/gemini-api-cli 官方 GitHub（Apache 2.0）</span></div>
+    <p>具体强在哪：把 Gemini API 的推理、生图、音频/视频生成、PDF/音视频分析与后台托管智能体封装成单个无状态命令行工具（gemini-api），只要放进 PATH，Claude Code、Codex、Antigravity、OpenClaw 等任何拥有 shell 权限的 Agent 都能直接调用，省去写 SDK 胶水代码与 MCP 维护成本。</p>
+    <p>许可、成熟度与已知坑：采用 Apache 2.0 许可，但官方标明为实验性发布且在 CONTRIBUTING 中声明不接受外部 PR；工具本身免费开源，但实际调用模型仍需用户自备 Gemini API Key（或使用支持的免费层额度）。</p>
+    <p>值不值得试：日常在终端用 Coding Agent、又常需要顺手生成配图/配音或解析长 PDF 的开发者非常顺手；不适合追求纯离线本地部署或不愿申请 API Key 的场景。</p>
+    <div class="links"><a class="ext-link" href="https://github.com/google-gemini/gemini-api-cli" target="_blank" rel="noopener noreferrer">↗ GitHub：google-gemini/gemini-api-cli</a></div>
+    <div class="why"><b>怎么读</b>思路极其克制务实：比起再造一个重型框架，直接提供可被现有 Agent 调用的「标准 CLI 工具」往往更耐用。</div>
+  </article>
+  <article>
+    <h3>厂商动态速记：OpenAI 安全汇报线回调、Google Antigravity 上线 /theme、Grok Bot 谈额度原则</h3>
+    <div class="src"><span class="tag t-one">单一来源</span><span>NPR / WSJ 转述、@antigravity、@elonmusk（2026-12-19 至 20）</span></div>
+    <p>OpenAI 安全治理：NPR 12 月 19 日报道前员工指责 OpenAI 与 Anthropic 在竞争压力下重胜过安全；同期据《华尔街日报》相关报道（尚未直读付费原文），OpenAI 将安全负责人 Saachi Jain 调回直接向首席研究官 Mark Chen 汇报，逆转了夏季重组。</p>
+    <p>产品动态：Google Antigravity 官方账号发布 /theme 命令，支持用提示词、情绪板或截图生成可分享的明暗配色与动态壁纸主题；Elon Musk 发文称 Grok Bot 使用额度遵循「要么收入至少盈亏平衡，要么用户允许数据用于训练」原则。</p>
+    <div class="links"><a class="ext-link" href="https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety" target="_blank" rel="noopener noreferrer">↗ NPR：前员工称 OpenAI 与 Anthropic 重胜过安全</a></div>
+    <div class="why"><b>怎么读</b>把三家最新动态压成一卡片便于扫读；WSJ 关于 OpenAI 组织架构的细节属转述付费墙报道，需留意核实范围。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">03</span><h2>工程与研究</h2></div>
+  <p class="hint">硬核开源语言与研究报告；严查限制与社区实测反例，区分实验预览与生产可用。</p>
+  <article>
+    <h3>【精选开源】Anthropic Rattle：形式化验证研究语言（已测出 3 个解析器语法 bug）</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>anthropics/rattle GitHub（Apache 2.0）/ modulovalue 实测 / HN 讨论（2026-12-17 至 19）</span></div>
+    <p>具体强在哪：Rattle 是 Anthropic 发布的 Rust 风格依赖类型系统编程语言，目标是配合 AI 写代码时，把内存安全与功能正确性契约一直验证到目标机器码。仓库含三大组件：Rattle 编译器、极小核心校验器 AnTT（已翻译检查超 23 万条 Lean Mathlib 定理）与可执行 x86/Linux 形式化模型；官方演示包括自举编译器、在初步基准中比 libdeflate 快约 1.5 倍的已验证 zlib 解压实现，以及光线追踪器。</p>
+    <p>许可、成熟度与已知坑（必读）：采用 Apache 2.0 许可，但 README 顶部直接写明「Research preview. Not maintained and not accepting contributions」且未经安全审计；源码到 MIR 的前端目前仍是受信任假设。就在发布次日（12 月 19 日），开发者 Modestas Valauskas 实测发现 3 个解析器语法 bug（例如 match 分支中对字符字面量加属性标注会报错），HN 热议（560 分）指出：即使证明了「实现符合形式化规格」，规格本身也可能写漏或与直觉不符。</p>
+    <p>值不值得试：作为「大模型写代码 + 数学证明审计」路线的里程碑样本极值得研读，但绝对不能用于生产部署或用来验证不可信/恶意代码。</p>
+    <div class="links"><a class="ext-link" href="https://github.com/anthropics/rattle" target="_blank" rel="noopener noreferrer">↗ GitHub：anthropics/rattle（Apache 2.0）</a><a class="ext-link" href="https://modulovalue.com/blog/bugs-in-a-verified-parser/" target="_blank" rel="noopener noreferrer">↗ modulovalue：Rattle「已验证解析器」的 3 个 bug</a></div>
+    <div class="why"><b>怎么读</b>别被 2 万多星和「数学证明绝对安全」的标题党带跑偏：它很惊艳，但既不维护、也未审计、规格层也会有漏洞。把局限写透才是真价值。</div>
+  </article>
+  <article>
+    <h3>Google Research 披露 Cogentic 多智能体数学系统；Google Cloud 开源 Spanner 代码图工具</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Google Research / Google Cloud Blog / cloudspannerecosystem/spannercg（2026-12-19）</span></div>
+    <figure class="media">
+      <img src="https://storage.googleapis.com/gweb-cloudblog-publish/images/cloud_databases_channel_hero_option1_2436x.max-2500x2500.png" alt="Google Cloud：Cut AI coding agent token costs with code graphs on Spanner" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'">
+      <figcaption>Google Cloud 博客：用共享代码图降低 Coding Agent Token 消耗（2026-12-19）</figcaption>
+    </figure>
+    <p>Google Research 公布基于 Gemini 4（Argon / Carbon / Neon）的多智能体数学证明框架 Cogentic：由编排者派发并行证明任务，再由两层对抗式审稿人挑刺并记录已核引理。官方披露在数论（如无条件整数分解理论界推进至 L[1/3] 尺度）、博弈论（双人近似纳什均衡多项式界从 1/3 改善至 1/5）与图论组合等多项成果，部分经 Lean 4 机检或领域专家复核。</p>
+    <p>工程侧，Google Cloud 博客发布开源工具 SpannerCG：由平台团队一次索引仓库并把代码图发布到共享 Cloud Spanner（亦支持本地 Spanner Omni），所有工程师的 Coding Agent 直接查询调用链与影响面，减少重复索引与 Token 浪费。偏中大型工程团队基础设施，小项目无需重部署。</p>
+    <div class="links"><a class="ext-link" href="https://research.google/blog/" target="_blank" rel="noopener noreferrer">↗ Google Research 博客索引</a><a class="ext-link" href="https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner" target="_blank" rel="noopener noreferrer">↗ Google Cloud：Spanner 代码图降 Token 实践</a><a class="ext-link" href="https://github.com/cloudspannerecosystem/spannercg" target="_blank" rel="noopener noreferrer">↗ GitHub：cloudspannerecosystem/spannercg</a></div>
+    <div class="why"><b>怎么读</b>一条代表 AI 科研协作的新范式（编排+对抗审稿+形式化核验），一条代表工程降本的务实方向（共享语义图替代每个 Agent 反复 grep 全仓）。</div>
+  </article>
+  <article>
+    <h3>研究速记：流行网站点击「全部拒绝」后追踪并未停止</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>opendingo.com 研究报告 / Hacker News（357 分，2026-12-19）</span></div>
+    <p>opendingo.com 发布 2026 年 11 月对流行网站的隐私横幅实测研究，指出即便用户在弹窗中成功点击了「Reject all（全部拒绝）」，多个站点仍未停止追踪行为。该报告在 HN 获 357 分、184 条讨论。</p>
+    <div class="links"><a class="ext-link" href="https://opendingo.com/research/2026-11-popular-websites" target="_blank" rel="noopener noreferrer">↗ 研究原文：opendingo.com</a></div>
+    <div class="why"><b>怎么读</b>说明隐私合规按钮本身往往不能替代浏览器层拦截与权限控制。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">04</span><h2>新产品探索</h2></div>
+  <p class="hint">今日 3 个精选开源项目名额已分别收录在 01、02、03 栏；坚持宁缺毋滥，不凑数。</p>
+  <p class="hint" style="margin-left:34px">今日无新增。</p>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">05</span><h2>中国观察</h2></div>
+  <p class="hint">按「政策信号 → 数据 → 市场与外部」排列，末尾固定附化债专栏小结；只收官方与主流财经核实信息。</p>
+  <article>
+    <h3>【政策信号】中央农村工作会议部署 2027 年「三农」工作，强调粮食稳产与 18 亿亩耕地红线</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>新华社（2026-12-18）</span></div>
+    <p>中央农村工作会议 12 月 17 日至 18 日在北京召开，部署 2027 年「三农」工作，并讨论了《中共中央、国务院关于持续筑牢农业农村发展基础扎实推进乡村全面振兴的意见（讨论稿）》。</p>
+    <p>重点任务聚焦粮食等重要农产品稳产保供、高标准农田建设质量、严守 18 亿亩耕地红线、巩固拓展脱贫攻坚成果与守牢不发生规模性返贫致贫底线，以及多渠道促进农民稳定增收、推进农村基本制度改革。</p>
+    <div class="links"><a class="ext-link" href="https://www.news.cn/" target="_blank" rel="noopener noreferrer">↗ 新华网（官方通报平台）</a></div>
+    <div class="why"><b>怎么读</b>按惯例中央农村工作会议为翌年「一号文件」定下基本框架，重点留意高标准农田、农资保供与农村消费增收政策后续落地。</div>
+  </article>
+  <article>
+    <h3>【数据】国家统计局前 11 月宏观数据回顾：工业增 4.6%、社零增 1.0%、固投降 8.9%</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>国家统计局（12 月 15 日发布，周末汇总核对）</span></div>
+    <p>本周（12 月 15 日）国家统计局公布的 11 月份主要运行数据呈现供给稳、需求偏弱与物价结构分化：11 月规模以上工业增加值同比增长 4.6%，CPI 同比上涨 0.6%，PPI 同比上涨 5.3%。</p>
+    <p>累计看，1 至 11 月社会消费品零售总额同比增长 1.0%，全国固定资产投资同比下降 8.9%。本条为本周已公布权威数据回顾，非今日新发。</p>
+    <div class="links"><a class="ext-link" href="https://www.stats.gov.cn/" target="_blank" rel="noopener noreferrer">↗ 国家统计局官网</a></div>
+    <div class="why"><b>怎么读</b>与昨日（12 月 18 日）财政部公布的土地出让收入下降 22.5% 相互印证：工业与高技术制造有韧性，但投资端仍处调整期。</div>
+  </article>
+  <article>
+    <h3>【市场与外部】商务部公告：12 月 20 日起对美韩欧三元乙丙橡胶继续征收反倾销税 5 年</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>商务部 2026 年第 69 号公告 / 新华社（2026-12-19 发布，今日生效）</span></div>
+    <p>商务部 12 月 19 日发布期终复审裁定公告（2026 年第 69 号），经国务院关税税则委员会决定，自 2026 年 12 月 20 日起对原产于美国、韩国和欧盟的进口三元乙丙橡胶（EPDM，税则号 40027010、40027090）继续征收反倾销税，实施期限为 5 年。</p>
+    <p>公告同时明确，因申请人未提出期终复审申请，对原产于英国的进口三元乙丙橡胶所适用反倾销措施已于 2025 年 12 月 20 日到期终止。</p>
+    <div class="links"><a class="ext-link" href="https://www.mofcom.gov.cn/" target="_blank" rel="noopener noreferrer">↗ 中国商务部官网</a></div>
+    <div class="why"><b>怎么读</b>属于化工上游材料领域的延续性贸易救济措施，涉及汽车密封条、电线电缆与防水卷材等下游成本预期。</div>
+  </article>
+  <article>
+    <h3>【化债专栏小结】今日无新增进展</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>财政部 / 中国人民银行及主流财经检索（2026-12-19 至 20 早间）</span></div>
+    <p>截至北京时间 12 月 20 日 08:10，财政部、中国人民银行及省级财政部门未检索到新增地方政府隐性债务置换额度、特殊再融资债发行或城投融资平台转型退出方面的当日权威公告；采集脚本化债关键词结果为 0 条。</p>
+    <p>背景备忘：按「6+4+2」部署，三年合计 6 万亿元特殊再融资债置换在 2026 年末进入收官窗口，距 2027 年中「退平台」要求约半年。但今日无新增政策或发行进展，不凑数。</p>
+    <div class="links"><a class="ext-link" href="https://www.mof.gov.cn/" target="_blank" rel="noopener noreferrer">↗ 财政部官网</a><a class="ext-link" href="https://www.pbc.gov.cn/" target="_blank" rel="noopener noreferrer">↗ 中国人民银行官网</a></div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">06</span><h2>中国反腐</h2></div>
+  <p class="hint">只收纪检监察机关及最高检/新华社等公开通报；今日（12 月 19–20 日）无新增，补录 12 月 18 日遗漏的省管国企通报。</p>
+  <article>
+    <h3>【省管干部 / 补录 12 月 18 日通报】湖南建设投资集团原党委书记、董事长蔡典维被「双开」</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>新华社 / 湖南省纪委监委（2026-12-18 通报；19–20 日未见新增通报）</span></div>
+    <p>昨日（12 月 19 日）简报已收录张灼华、梁潮平、洪少平三人通报，今日未检索到 12 月 19–20 日新增的中管或省管干部审查调查与处分通报，补录 12 月 18 日尚未收录的湖南省管国企通报一则。</p>
+    <p>据湖南省纪委监委 12 月 18 日通报，湖南建设投资集团有限责任公司原党委书记、董事长蔡典维严重违纪违法被开除党籍和公职。通报指其转移隐匿证据对抗组织审查、违规收受礼金、隐瞒不报个人有关事项，利用职务便利在政府奖补资金支持、工程项目承揽与干部人事调整等方面为他人谋利并涉嫌受贿犯罪，已移送检察机关依法审查起诉。案件尚未经法院判决。</p>
+    <div class="links"><a class="ext-link" href="https://www.news.cn/" target="_blank" rel="noopener noreferrer">↗ 新华网（官方通报平台）</a></div>
+    <div class="why"><b>怎么读</b>只据官方通报记录程序性结论，明确区分「12 月 18 日补录」与当日新发，不推测案情。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">07</span><h2>研报速览</h2></div>
+  <p class="hint">只取公开摘要并标明来源与核验范围；券商观点不构成投资建议。</p>
+  <article>
+    <h3>周末券商策略摘要：跨年行情趋于震荡，关注非 AI 修复与人形机器人标准落地</h3>
+    <div class="src"><span class="tag t-one">单一来源</span><span>新浪财经 / 证券之星等周末机构早餐公开摘要（2026-12-19；未读原研报）</span></div>
+    <p>申万、光大、开源等券商周末策略公开摘要普遍提示，外部地缘与海外央行紧缩扰动仍在，跨年阶段 A 股更可能呈现区间震荡与结构分化；中信证券相关观点提到 AI 产业阶段性休整背景下，前期调整较深的非 AI 稳健回报板块有望迎来结构修复。</p>
+    <p>行业方面，伴随工信部等九部门印发《国家人形机器人产业标准体系建设指南（2026 版）》（提出 2028 年完成至少 100 项关键标准），人形机器人及半导体存储产业链获机构密集关注。以上均为公开摘要转述，未读原始研报，不构成投资建议。</p>
+    <div class="why"><b>怎么读</b>周末策略重在梳理市场一致预期与分歧，阅读时需区分「政策事实」与「机构推演」。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">08</span><h2>免费资源与折扣</h2></div>
+  <p class="hint">均已实看官网文档/定价页核对当日条款，只放直达官网链接。0 订阅，不代注册、领取或绑卡。</p>
+  <article>
+    <h3>Parallel MCP 免费匿名层：免注册、免 API Key、免绑卡接入网页搜索与抓取</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Parallel 官方站点与 MCP 快速上手文档（2026-12-20 核对）</span></div>
+    <p>昨日 X 信息流试跑发现的线索，今早实看官网文档确认：将 Streamable HTTP 端点 https://mcp.parallel.ai/mcp 直接配置进 Claude Code、Codex、Cursor 或 VS Code，即可免注册、免 API Key 使用免费限流层。</p>
+    <p>适用门槛：任何支持远程 MCP 的客户端均可直连。包含功能：免费匿名层提供 web_search、web_fetch、web_decisions 与 image_search（fast 模式）；若需 web_research 或更高并发配额，才需 OAuth 登录或付费 Key。有效期与绑卡：官网未设活动截止期（长期免费限流档），免绑卡、无到期自动扣费。</p>
+    <div class="links"><a class="ext-link" href="https://parallel.ai/mcp" target="_blank" rel="noopener noreferrer">↗ Parallel MCP 官方主页</a><a class="ext-link" href="https://docs.parallel.ai/integrations/mcp/quickstart" target="_blank" rel="noopener noreferrer">↗ Parallel 官方快速上手文档</a></div>
+    <div class="why"><b>怎么读</b>对经常需要给 Agent 接联网检索能力又懒得申请 Key 的人门槛极低；留意匿名请求受速率限制，且勿把私有敏感查询发往第三方端点。</div>
+  </article>
+  <article>
+    <h3>Altare Always Free：永久 $0、4 GB 内存 / 125% CPU / 15 GB 磁盘托管（免绑卡）</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Altare 官方定价页 altare.gg/en/pricing（2026-12-20 核对）</span></div>
+    <p>昨日 X 信息流试跑出现 3 条独立提及的线索，今早核对官网定价页确认：Always Free 面向每个团队标注 $0 永久免费，含 4 GB 内存、125% CPU、15 GB 磁盘、1 台服务器、标准机房可选，外加 10 GB U3 存储（5 个桶）与 1 GB KV（每月 300 万次读取）。</p>
+    <p>适用门槛与绑卡：新注册团队即可使用，免费档无需绑卡、无自动转付费（Plus 升级档为 $7.99/月）；未设截止日期。注意限制：官方定位偏游戏/应用容器托管，并非独立 KVM VPS，嵌套 Docker 等权限受限，且社区反馈部分地区/高峰期可能需账号验证或排队，不宜部署核心生产数据。</p>
+    <div class="links"><a class="ext-link" href="https://altare.gg/en/pricing" target="_blank" rel="noopener noreferrer">↗ Altare 官方定价页</a></div>
+    <div class="why"><b>怎么读</b>免卡资源里配置相当慷慨，但要清醒认识到它是免费共享容器层而非传统独享 VPS，拿来跑测试或轻量玩具项目更合适。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">09</span><h2>X 巡检</h2></div>
+  <p class="hint">已复用 @zh_micky 登录态；覆盖「为你推荐」「正在关注」、AI / 科技 / 商业三个 Topic、右侧趋势及 12 组站内最新搜索。巡检后已仅保留 x.com/home。</p>
+  <div class="grid">
+    <div class="mini"><h4>趋势与热点</h4><p>右侧「当前趋势」显示 Seahawks（Eagles、Smitty，20.2K 帖）、Jonathan Jones、Mike Macdonald，及 NFL 实时比分卡片，均属美国体育议题；另有 CFP Kalshi 推广广告。未见中国区趋势词。</p></div>
+    <div class="mini"><h4>搜索与有效信号</h4><p>按「最新」检索 breaking news min_faves:300、突发 min_faves:200 lang:zh、Anthropic、OpenAI、Claude Code、Mistral/MiniMax/Qwen、open source agent/NOCA、github.com/anthropics、开源框架/语言、agent、反腐 通报、免费额度/free tier 共 12 组。命中 Anthropic 自限研究公告、NVIDIA NOCA、Rattle 实测讨论、Google gemini-api-cli、Cogentic 与 Reuters 奢侈品商场等线索，并已与昨晚免费资源试跑文件去重核实。</p></div>
+    <div class="mini"><h4>垃圾信息与剔除</h4><p>剔除 XBusiness/Kalshi 广告、灰产/返佣/代充（如 Paul | AI 会员代充 & API）、$LAMPORT 币圈喊单、无权威依据的政治谣言帖、以及仿冒号 @0penBot（数字 0 开头，与官方 @OpenBot_ 同时出现在时间线中）。全程只读，未点赞、关注、发帖或改 Topic 设置。</p></div>
+  </div>
+  <article class="">
+    <ul class="plain">
+      <li>关注候选 1：@NVIDIAAI，NVIDIA 官方 AI 账号，一手发布 NOCA 等开源安全与智能体框架；确认后才关注。</li>
+      <li>关注候选 2：@GoogleResearch，Google Research 官方账号，直接跟踪 Cogentic 等研究突破；确认后才关注。</li>
+      <li>关注候选 3（此前待确认）：@OpenAIDevs，OpenAI 官方开发者账号；确认后才关注。（已关注 @Alibaba_Qwen、@Weixin_WeChat、@latepostnews，不再重复推荐。）</li>
+    </ul>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">10</span><h2>未证实 / 待观察</h2></div>
+  <p class="hint">以下说法缺乏官方一手依据、未实测完或含推广风险，暂不当作确定事实或推荐。</p>
+  <article class="warn">
+    <ul class="plain">
+      <li>Tibo 承诺「连续 28 天发布或重置」与 GPT-6.3 Astra：@thsottiaux 贴文及部分中文媒体提及相关字样，但截至今日 OpenAI 官方 RSS 与公告页未查到 GPT-6.3 Astra 正式发布文档。</li>
+      <li>Obscura（Rust 浏览器）与 Lightpanda 性能宣称：X 信息流称 Obscura 内存 30 MB / 加载 85 ms、Lightpanda 比 Chrome 快 9 倍，均待独立实测与核查维护状态，暂不推荐。</li>
+      <li>RustXNG/RustXNG、nanoMuse、OpenMausBot：已初看 RustXNG README（Rust 自托管元搜索 + MCP 单二进制），但未实测抓取质量与口碑，今日开源名额已满暂不列入精选；后两者多见 X 账号推广口径，待独立核实。</li>
+      <li>腾讯「AI 小程序成长计划」原帖截止日与反代方案：昨晚试跑见 X 帖称「12 月 31 日结束、12 月 24 日收紧」并附第三方反代教程。二期额度政策虽属实但仅限小程序/CloudBase 云函数，具体截止日未在官网核实且反代有违规风险，今日不纳入 08 栏。</li>
+      <li>X 中文突发搜索中的无依据谣言（如「逮捕比尔·盖茨」及所谓访客名单帖）：明显无权威来源支撑，已直接剔除。</li>
+    </ul>
+  </article>
+</section>
+
+<footer>
+  <p><b>来源</b>：官方与一手来源：Anthropic 官方公告与 GitHub、NVIDIA/NOCA 与研究博客、Google（gemini-api-cli、Research、Cloud Blog、Antigravity）、Japan Meteorological Agency、商务部、新华社、国家统计局、湖南省纪委监委、财政部、中国人民银行、Parallel 官方文档、Altare 定价页。独立核查与媒体：Hacker News、modulovalue.com、Reuters、AP、Euronews、NPR、The Japan Times、opendingo.com、X 时间线与站内最新搜索。</p>
+  <p class="note">标签含义：<span class="tag t-ok">已核实</span> 官方或多源一致；<span class="tag t-one">单一来源</span> 只有一家或一位作者；<span class="tag t-unk">未独立核实</span> 仅为社交平台说法。本简报为公开信息整理，不构成投资建议。生成于 2026-12-20 08:12（北京时间）。</p>
+</footer>
+
+</div>
+</body>
+</html>

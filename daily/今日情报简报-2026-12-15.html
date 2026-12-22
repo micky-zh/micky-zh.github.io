@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>今日情报简报 · 2026-12-15</title>
+<style>
+  :root{
+    color-scheme:light;
+    --ink:#14171a; --ink2:#3d454e; --ink3:#6b7683;
+    --line:#e3e6ea; --bg:#fbfaf8; --card:#fff;
+    --accent:#b3341f; --accent2:#0f5c4a;
+    --ok:#0f6b45; --okbg:#e7f3ec;
+    --one:#8a5a00; --onebg:#fbf1dc;
+    --unk:#5b6472; --unkbg:#eceff3;
+    --media-bg:#f7f5f0;
+    --link-bg:#f3f8f6; --link-line:#d7e5e0; --link-hover:#e7f3ec;
+    --th-bg:#f5f3ef;
+    --warn-bg:#fff8f5; --warn-line:#f0d6cd;
+    --underline:#cfdad6;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{
+      color-scheme:dark;
+      --ink:#e8eaed; --ink2:#c3cbd3; --ink3:#8f9aa5;
+      --line:#2e363c; --bg:#111416; --card:#191e22;
+      --accent:#ff7a63; --accent2:#6ed3b7;
+      --ok:#74dba4; --okbg:#17382a;
+      --one:#f0c06b; --onebg:#3a2d16;
+      --unk:#b4bfcc; --unkbg:#29323b;
+      --media-bg:#111518;
+      --link-bg:#142a24; --link-line:#294940; --link-hover:#1c3a31;
+      --th-bg:#20262b;
+      --warn-bg:#281c19; --warn-line:#5b372e;
+      --underline:#36564d;
+    }
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    line-height:1.75; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:860px;margin:0 auto;padding:48px 24px 80px}
+  header{border-bottom:3px solid var(--ink);padding-bottom:22px;margin-bottom:12px}
+  .kicker{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);font-weight:700}
+  h1{font-family:Georgia,"Songti SC","Noto Serif SC",serif;font-size:42px;line-height:1.2;margin:10px 0 6px;letter-spacing:-.01em}
+  .sub{color:var(--ink3);font-size:14px;margin:0}
+  .meta{display:flex;flex-wrap:wrap;gap:18px;margin-top:16px;font-size:13px;color:var(--ink3)}
+  .meta b{color:var(--ink2);font-weight:600}
+
+  .cover{margin:24px 0 28px;background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+  .cover img{display:block;width:100%;max-height:380px;object-fit:cover}
+  .cover figcaption{padding:8px 14px;font-size:12.5px;color:var(--ink3);border-top:1px solid var(--line)}
+
+  .lede{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);padding:22px 24px;margin:28px 0 36px;border-radius:2px}
+  .lede h2{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 12px;font-family:inherit}
+  .lede ol{margin:0;padding-left:20px}
+  .lede li{margin:6px 0}
+
+  section{margin:44px 0 0}
+  .sec-head{display:flex;align-items:baseline;gap:12px;border-top:1px solid var(--line);padding-top:18px}
+  .num{font-family:Georgia,serif;font-size:13px;color:var(--accent);font-weight:700;letter-spacing:.08em}
+  h2{font-family:Georgia,"Songti SC","Noto Serif SC",serif;font-size:24px;margin:0;letter-spacing:-.01em}
+  .hint{font-size:12.5px;color:var(--ink3);margin:4px 0 0 34px}
+
+  article{background:var(--card);border:1px solid var(--line);border-radius:2px;padding:20px 22px;margin:16px 0}
+  article h3{font-size:18px;line-height:1.45;margin:0 0 6px;font-weight:700}
+  .src{font-size:12.5px;color:var(--ink3);margin-bottom:12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  article p{margin:8px 0;color:var(--ink2);font-size:15px}
+  .media{margin:14px 0 10px;border:1px solid var(--line);border-radius:4px;overflow:hidden;background:var(--media-bg)}
+  .media img{display:block;width:100%;max-height:360px;object-fit:cover}
+  .media figcaption{padding:6px 12px;font-size:12px;color:var(--ink3);border-top:1px solid var(--line);background:var(--card)}
+  .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  .ext-link{display:inline-flex;align-items:center;gap:4px;font-size:12.5px;font-weight:600;color:var(--accent2);background:var(--link-bg);border:1px solid var(--link-line);border-bottom:1px solid var(--link-line);padding:3px 10px;border-radius:999px;text-decoration:none}
+  .ext-link:hover{background:var(--link-hover);border-color:var(--accent2)}
+  .why{border-top:1px dashed var(--line);margin-top:12px;padding-top:10px;font-size:14px;color:var(--ink2)}
+  .why b{color:var(--accent2);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;margin-right:6px}
+
+  .tag{display:inline-block;font-size:11px;font-weight:700;padding:1px 7px;border-radius:3px;letter-spacing:.04em;white-space:nowrap}
+  .t-ok{color:var(--ok);background:var(--okbg)}
+  .t-one{color:var(--one);background:var(--onebg)}
+  .t-unk{color:var(--unk);background:var(--unkbg)}
+
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:640px){.grid{grid-template-columns:1fr}h1{font-size:32px}}
+  .mini{background:var(--card);border:1px solid var(--line);padding:16px 18px;border-radius:2px}
+  .mini h4{margin:0 0 6px;font-size:15px}
+  .mini p{margin:0;font-size:13.5px;color:var(--ink2);line-height:1.65}
+
+  table{width:100%;border-collapse:collapse;background:var(--card);font-size:14px;margin:8px 0 4px}
+  th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink3);background:var(--th-bg)}
+  td:first-child{white-space:nowrap;color:var(--ink2);font-weight:600}
+
+  ul.plain{padding-left:18px;margin:8px 0}
+  ul.plain li{margin:5px 0;color:var(--ink2);font-size:14.5px}
+
+  .warn{background:var(--warn-bg);border:1px solid var(--warn-line);border-left:4px solid var(--accent)}
+  .warn h3{font-size:16px}
+
+  .feed{font-size:14px;color:var(--ink2)}
+  .feed b{color:var(--ink)}
+
+  footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;font-size:12.5px;color:var(--ink3)}
+  footer a,article a{color:var(--accent2);text-decoration:none;border-bottom:1px solid var(--underline)}
+  .note{font-size:12.5px;color:var(--ink3);margin-top:10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="kicker">Daily Intelligence Brief</div>
+  <h1>今日情报简报</h1>
+  <p class="sub">AI / Agent 科技 · 前沿厂商与产品 · 工程与研究 · 中国观察 · 中国反腐 · 免费资源 · 机构研报</p>
+  <div class="meta">
+    <span><b>2026 年 12 月 15 日（周二）</b></span>
+    <span>北京时间 08:40 更新</span>
+    <span>38 条 · 约 10 分钟</span>
+  </div>
+</header>
+
+
+
+<div class="lede">
+  <h2>三句话</h2>
+  <ol>
+    <li>甘肃 5.8 级地震已致至少 62 人遇难、逾 120 人受伤，救援基本结束并转入安置；G20 在佛罗里达开幕，特朗普宣布俄乌 12 月 24–26 日圣诞停火，美印、美越在场边签署贸易协议。</li>
+    <li>AI 战线：英国 CMA 下令 Meta 恢复第三方 AI 智能体接入 WhatsApp；OpenAI 发布 Mac 语音操控电脑功能 Skydive 并将 ChatGPT 与 Codex 额度合并，DeepSeek V4.1-Flash-1214 开源上线且 OpenCode Go 已切换，Google 推出新 Gemini Agent。</li>
+    <li>中国观察：消费税改革明确 2027 年将 5 个品目后移至零售环节、初期收入仍归中央；央行 11 月 M2 同比增 7.1%；06 栏收录麦文盛主动投案与徐云被查两起官方通报；08 栏轮换核实 Neon Free 永久免费 Postgres（免绑卡）。</li>
+  </ol>
+</div>
+
+<section>
+  <div class="sec-head"><span class="num">00</span><h2>突发与重大</h2></div>
+  <p class="hint">非科技的重大突发事件；每条至少两家独立来源，数字以发稿时最新官方口径为准。</p>
+  <article>
+    <h3>甘肃发生 5.8 级地震，已致至少 62 人遇难、逾 120 人受伤</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>新华社 / AP / 科技日报</span></div>
+    <p>据新华社 12 月 14 日 17 时 53 分通报，甘肃地震已造成 62 人遇难，其中甘肃 60 人、宁夏 2 人；AP 报道称另有逾 120 人受伤，部分地区石砌房屋倒塌。新华社表示震级为 5.8 级，美国地质调查局测定为 5.4 级、震源深度 10 公里，地震发生在当地时间凌晨 5 时 13 分。</p>
+    <p>救援已基本完成两轮搜救，灾区共救出 73 人、疏散 455 人；截至 14 日 22 时已设置 22 个安置点，安置 2180 户 7525 人。科技日报报道，受灾地区道路已全部抢通，供电和通信基本恢复；甘肃省地震局研判此次为浅源逆冲型地震，未来几天仍可能发生 4–5 级余震。</p>
+    <div class="links"><a class="ext-link" href="https://www.news.cn/politics/20261214/778003158ad444fc992cd0c4a71494fa/c.html" target="_blank" rel="noopener noreferrer">↗ 新华社：最新伤亡通报</a><a class="ext-link" href="https://apnews.com/article/china-earthquake-gansu-17c515ea2df9f7b137cbeb358d00471f" target="_blank" rel="noopener noreferrer">↗ AP：救援与严寒天气</a><a class="ext-link" href="https://www.stdaily.com/web/gdxw/2026-12/15/content_629946.html" target="_blank" rel="noopener noreferrer">↗ 科技日报：安置与余震研判</a></div>
+  </article>
+  <article>
+    <h3>G20 佛罗里达开幕：特朗普宣布俄乌 12 月 24–26 日圣诞停火</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>ABC News / Axios / Reuters</span></div>
+    <p>二十国集团（G20）领导人峰会 12 月 14 日在美国佛罗里达州多拉尔开幕。美国总统特朗普表示，在与俄罗斯总统普京通话后，俄乌同意在原定东正教圣诞节及新年停火安排之外，追加 12 月 24 日至 26 日圣诞停火；Axios 同时指出，普京在峰会视频讲话中并未提及停火。</p>
+    <p>俄罗斯国防部称，在乌克兰境内已停止开火及导弹、航空和无人机打击；乌克兰总统泽连斯基在 14 日晚间讲话中确认停火。停火具体执行与维持情况仍待观察。</p>
+    <div class="links"><a class="ext-link" href="https://abcnews.com/Politics/trump-host-global-leaders-including-xi-jinping-g20/story?id=138827178" target="_blank" rel="noopener noreferrer">↗ ABC News：G20 与停火宣布</a><a class="ext-link" href="https://www.axios.com/2026/12/14/ukraine-war-ceasefire-putin-zelensky-trump" target="_blank" rel="noopener noreferrer">↗ Axios：停火细节与各方表态</a><a class="ext-link" href="https://www.reuters.com/world/xi-trump-split-tariffs-ahead-trade-talks-g20-summit-2026-12-14/" target="_blank" rel="noopener noreferrer">↗ Reuters：G20 开幕与中美表态</a></div>
+  </article>
+  <article>
+    <h3>G20 场边：美印、美越签署贸易协议，多项条款细节仍待敲定</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Reuters / AP / Bloomberg（付费墙，仅标题与摘要）</span></div>
+    <p>美国与印度 12 月 14 日在 G20 峰会间隙签署贸易协议；Bloomberg 指出，双方目前均未披露太多条款细节。同日，美国与越南签署贸易协议，越南同意取消对美国商品征收的几乎所有关税，并包含采购波音飞机的安排。</p>
+    <p>AP 报道称，美越协议部分内容仍待后续敲定，采购清单涉及超过 20 架波音 777 客机。两份协议的具体税率、执行时间表与市场准入条件尚需以双方最终公布文本为准。</p>
+    <div class="links"><a class="ext-link" href="https://www.reuters.com/world/india/us-india-sign-trade-deal-2026-12-14/" target="_blank" rel="noopener noreferrer">↗ Reuters：美印签署贸易协议</a><a class="ext-link" href="https://www.bloomberg.com/news/articles/2026-12-14/us-and-india-sign-trade-deal-but-offer-scant-details-on-terms" target="_blank" rel="noopener noreferrer">↗ Bloomberg：美印协议细节有限</a><a class="ext-link" href="https://apnews.com/article/g20-vietnam-trump-trade-tariffs-45fb3bb735487b06f693bdfa62f3f193" target="_blank" rel="noopener noreferrer">↗ AP：美越签署贸易协议</a></div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">01</span><h2>AI 与 Agent</h2></div>
+  <p class="hint">英国监管重锤、ChatGPT 与 Codex 用量合并；关注平台规则与计费口径变化。</p>
+  <article>
+    <h3>英国 CMA 下令 Meta 恢复第三方 AI 智能体接入 WhatsApp</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>英国政府 GOV.UK / CMA / Reuters</span></div>
+    <p>英国竞争与市场管理局（CMA）12 月 14 日对 Meta 发布临时措施，要求其允许竞品 AI 智能体在 WhatsApp 上运行，条件不得低于 CMA 12 月 9 日启动调查前的水平。CMA 正在调查 Meta 是否滥用市场支配地位，担忧其一边推广自家 Muse 助手，一边封堵第三方通用 AI 智能体。</p>
+    <p>临时措施在调查期间有效，不代表最终违法认定。CMA 表示，若 Meta 不遵守命令，可面临最高相当于全球营业额 5% 的罚款。Meta 此前已在多数市场限制第三方通用 AI 助手通过 WhatsApp 商业接口提供服务。</p>
+    <div class="links"><a class="ext-link" href="https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp" target="_blank" rel="noopener noreferrer">↗ GOV.UK：CMA 临时措施公告</a><a class="ext-link" href="https://www.reuters.com/technology/uks-competition-watchdog-orders-meta-allow-rival-ai-agents-operate-whatsapp-2026-12-14/" target="_blank" rel="noopener noreferrer">↗ Reuters：监管命令报道</a></div>
+    <div class="why"><b>怎么读</b>WhatsApp 的第三方 AI 接入空间被重新打开，但仅限调查期间的临时措施，最终规则仍取决于 CMA 调查结果。</div>
+  </article>
+  <article>
+    <h3>OpenAI 将 ChatGPT 与 Codex 用量合并计算，Instant 纯文本聊天保持不限量</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>OpenAI Help Center（12 月 15 日更新）</span></div>
+    <p>OpenAI 帮助中心最新说明称，自 12 月起，随着 Work 的智能体能力并入 ChatGPT 主应用，Plus、Pro 与 Business 套餐的用量额度将在 ChatGPT 与 Codex 之间共享，并按 Token 计算。更高推理强度、进阶模型、语音与图像生成都会计入额度；Instant 模式下的纯文本聊天仍保持不限量，但原有上传与存储限制继续适用。</p>
+    <p>Pro 与 Business Premium 仅设每周额度；Plus 与 Business Standard 同时受 5 小时和每周两个窗口约束，5 小时窗口恢复不会重置每周额度。达到上限后仍可用 Instant，也可按资格等待重置、升级或购买额外额度；Work 的圆点任务除非在 ChatGPT/Codex 中启动任务，否则不消耗该额度。用户可在 Settings → Usage 查看。</p>
+    <div class="links"><a class="ext-link" href="https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits" target="_blank" rel="noopener noreferrer">↗ OpenAI 帮助中心：共享用量规则</a></div>
+    <div class="why"><b>怎么读</b>不要把「Instant 纯文本不限量」误解为所有模型与功能都不限量；重度使用高阶模型或语音/生图时，请同时留意 ChatGPT 与 Codex 两侧消耗。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">02</span><h2>前沿厂商与产品</h2></div>
+  <p class="hint">Skydive 实时操控 Mac、DeepSeek V4.1-Flash-1214、Google 新 Gemini Agent 与 Claude 主屏小组件。</p>
+  <article>
+    <h3>OpenAI 发布 ChatGPT 桌面新功能 Skydive：实时看屏并语音/文字操控 Mac</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>OpenAI 官方 / TechCrunch / Bloomberg（付费墙）</span></div>
+    <figure class="media">
+      <img src="https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&amp;h=900&amp;fit=fill" alt="OpenAI Skydive 官方发布图" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'">
+      <figcaption>OpenAI 官方：Skydive 可让 ChatGPT 实时查看并操作 Mac</figcaption>
+    </figure>
+    <p>OpenAI 12 月 14 日发布 Skydive，为 macOS 版 ChatGPT 桌面应用加入实时看屏和操控电脑的能力。用户可用文字或语音下达指令，并在 ChatGPT 执行过程中随时介入引导；OpenAI 称其速度比现有电脑使用功能快 10 倍以上，支持文字与语音中途切换，并会以叠加标注展示操作位置。</p>
+    <p>该功能基于 GPT-6 系列模型。首日面向欧洲经济区、英国和瑞士以外的 Pro 用户及全球 Business Premium 用户开放，Windows 版与上述受限地区的 Pro 用户将随后获得。</p>
+    <div class="links"><a class="ext-link" href="https://openai.com/index/meet-skydive/" target="_blank" rel="noopener noreferrer">↗ OpenAI 官方：Meet Skydive</a><a class="ext-link" href="https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/" target="_blank" rel="noopener noreferrer">↗ TechCrunch 上手报道</a></div>
+    <div class="why"><b>怎么读</b>这是把 ChatGPT 从「回答工具」推进到桌面操作代理的重要一步，但让 AI 看屏并操作本机也意味着需要更谨慎地管理权限与敏感窗口。</div>
+  </article>
+  <article>
+    <h3>DeepSeek 发布 V4.1-Flash-1214：MIT 开源、1M 上下文，OpenCode Go 已切换</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>DeepSeek 官方模型卡 / DeepSeek API 文档 / X @opencode</span></div>
+    <p>DeepSeek 12 月 14 日上线 V4.1-Flash-1214，Hugging Face 模型卡标注为 MIT 许可、763B 参数、支持 1M 上下文窗口。官方称新版强化了并行工具调用，可减少工具往返与等待、明显缩短端到端任务时间；模型卡自报跑分显示 Terminal-Bench 4.1 由 39.2 升至 61.1、OSWorld V2.1 由 74.9 升至 83.3、THU-ResearchMath 由 42.7 升至 65.7。</p>
+    <p>DeepSeek API 文档已将 deepseek-flash 对应模型更新为 DeepSeek-V4.1-Flash-1214；OpenCode 官方账号确认 OpenCode Go 套餐内的 DeepSeek V4.1 Flash 已切换至 1214 版本，原套餐调用价格不变。上述跑分为厂商自报，尚无独立第三方复现。</p>
+    <div class="links"><a class="ext-link" href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214" target="_blank" rel="noopener noreferrer">↗ Hugging Face：DeepSeek-V4.1-Flash-1214</a><a class="ext-link" href="https://api-docs.deepseek.com/quick_start/pricing/" target="_blank" rel="noopener noreferrer">↗ DeepSeek API 定价与模型说明</a><a class="ext-link" href="https://x.com/opencode/status/2132532491500376566" target="_blank" rel="noopener noreferrer">↗ X @opencode：套餐已切换</a></div>
+    <div class="why"><b>怎么读</b>你日常用的正是 DeepSeek 4.1 Flash 与 OpenCode Go，这次属于同价模型换代；建议先用实际任务复测速度与工具调用稳定性，不要只看自报榜单。</div>
+  </article>
+  <article>
+    <h3>Google 推出新 Gemini Agent：后台代理执行任务，Gemini Live 升级至 70+ 语言</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Google 官方博客 / Reuters / Bloomberg（付费墙）</span></div>
+    <figure class="media">
+      <img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_2784x1566_gemini-4-accelerating-sci.width-1300.png" alt="Google 新 Gemini Agent 官方发布图" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'">
+      <figcaption>Google 官方博客：新 Gemini Agent 与 Gemini Live 升级</figcaption>
+    </figure>
+    <p>Google 12 月 14 日发布新版 Gemini Agent，在 Gemini 应用中新增 Agent 标签页，可跨手机、网页及 macOS/Windows 桌面端维持同一连续任务线程，并依据 Gmail、日历等信息主动汇报进度。代理操作运行在硬件隔离虚拟机中；经用户授权可调用 Google 密码管理器，使用 Google Pay 消费前会要求确认，并将很快在 Android 版 Google Messages 展开测试。</p>
+    <p>新 Agent 目前在美国、加拿大、澳大利亚和韩国免费推出，其他地区预计明年初上线。与此同时，Gemini Live 面向 70 多种语言在 Android/iOS 全球升级至 Gemini 4 Live 模型，挂断后仍可继续后台处理任务，并在可用地区免费提供。</p>
+    <div class="links"><a class="ext-link" href="https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/" target="_blank" rel="noopener noreferrer">↗ Google 官方博客：新 Gemini Agent</a><a class="ext-link" href="https://www.reuters.com/technology/google-launches-gemini-ai-assistant-handle-emails-errands-2026-12-14/" target="_blank" rel="noopener noreferrer">↗ Reuters：Gemini 助手代收邮件与跑腿</a><a class="ext-link" href="https://www.bloomberg.com/news/articles/2026-12-14/google-launches-gemini-ai-agent-to-compete-with-meta-openai" target="_blank" rel="noopener noreferrer">↗ Bloomberg：对标 Meta 与 OpenAI</a></div>
+    <div class="why"><b>怎么读</b>「免费」只适用于已开放的新 Agent 四个国家和升级后的 Live 服务，不要将可调用支付等高权限能力当作全球无限制免费套餐。</div>
+  </article>
+  <article>
+    <h3>Claude 上线主屏自定义小组件公测：用自然语言描述即可生成</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Anthropic 帮助中心 / 9to5Mac</span></div>
+    <p>Anthropic 12 月 14 日面向 Pro、Max 与 Ultra 订阅用户推出 iOS 与 Android 主屏小组件公测，系统门槛分别为 iOS 26.4+ 与 Android 12+。用户用自然语言描述想要的小组件，Claude 即可生成，并可读取用户授权的一个已连接应用或指定网站的数据。</p>
+    <p>小组件通常每 15–60 分钟刷新一次，即使应用未打开也能更新；创建、修改小组件以及 Claude 请求会消耗套餐用量，若连续 7 天未打开应用则更新暂停。当前小组件尚不可分享，多数健康与金融连接器暂未支持。</p>
+    <div class="links"><a class="ext-link" href="https://support.claude.com/en/articles/18999074-make-your-own-home-screen-widgets-with-claude-for-ios" target="_blank" rel="noopener noreferrer">↗ Claude 帮助中心：iOS 小组件</a><a class="ext-link" href="https://support.claude.com/en/articles/18999073-make-your-own-home-screen-widgets-with-claude-for-android" target="_blank" rel="noopener noreferrer">↗ Claude 帮助中心：Android 小组件</a><a class="ext-link" href="https://9to5mac.com/2026/12/14/claude-custom-iphone-home-screen-widgets/" target="_blank" rel="noopener noreferrer">↗ 9to5Mac：功能与限制说明</a></div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">03</span><h2>工程与研究</h2></div>
+  <p class="hint">OpenAI 人类理解立场文章、Claude Code 对社科研究产出的随机试验，以及长上下文冷恢复项目。</p>
+  <article>
+    <h3>OpenAI 发文：不会追求完全递归自我改进，将人类理解与问责置于研发核心</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>OpenAI 官方博客（单一机构立场）</span></div>
+    <figure class="media">
+      <img src="https://images.ctfassets.net/kftzwdyauwt9/5hNEV9qo2B6yt59RS3AYGq/1d0ce408f0ac9c8bab9de60362c1344b/preserving-human-understanding-social.png?w=1600&amp;h=900&amp;fit=fill" alt="OpenAI 关于保留人类理解能力的官方配图" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'">
+      <figcaption>OpenAI 官方：Preserving human understanding in the age of superintelligence</figcaption>
+    </figure>
+    <p>OpenAI 对齐负责人 Kai Chen 与 OpenAI 于 12 月 14 日联名发表文章《Preserving human understanding in the age of superintelligence》。文章认为，过度委托 AI 可能演变为依赖，削弱人类独立判断与理解能力；OpenAI 将投资于保留和增强人类理解、维持人类问责，并计划让递归自我改进始终处于人类指导之下。</p>
+    <p>文章称，为保留人类理解和塑造世界的能力，OpenAI 愿意接受更慢的进展、使用效率较低的系统。上述内容为公司公开立场与路线表述，不等同于独立验证其内部实践。</p>
+    <div class="links"><a class="ext-link" href="https://openai.com/index/preserving-human-understanding/" target="_blank" rel="noopener noreferrer">↗ OpenAI 官方原文</a></div>
+  </article>
+  <article>
+    <h3>Anthropic 随机试验：Claude Code 让社科研究者更多开展实证，但论文产出未显著增加</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Anthropic 工作论文（12 月 7 日发布）</span></div>
+    <p>Anthropic 工作论文对 400 名社会科学研究者开展随机试验：向处理组提供 Claude Code 账号。结果显示，即使免费期结束，处理组使用编程智能体的频率仍接近对照组的两倍，并启动更多实证研究项目。</p>
+    <p>但两组完成的论文数量并无显著差异，以大模型评分的论文质量与研究投入也未见明显区别。作者认为，编程智能体降低了启动实证项目的门槛，但目前尚未自动转化为更多明确的研究产出。</p>
+    <div class="links"><a class="ext-link" href="https://www.anthropic.com/research/working-papers/2026-03" target="_blank" rel="noopener noreferrer">↗ Anthropic：Coding agents in the social sciences</a></div>
+  </article>
+  <article>
+    <h3>开源项目 OXIL 宣称可在 64GB M1 Max 上 24 秒冷恢复 1M Token 上下文</h3>
+    <div class="src"><span class="tag t-one">单一来源</span><span>GitHub 项目文档 / Hacker News</span></div>
+    <p>12 月 14 日登上 Hacker News 的 OXIL 项目发布架构文档，称可在 64GB 内存的 M1 Max 上，用约 24 秒冷恢复 100 万 Token 的上下文状态，避免长上下文每次重新预填充。该数据来自项目方自述与演示，尚未见独立第三方复现。</p>
+    <div class="links"><a class="ext-link" href="https://github.com/zach0028/oxil/blob/main/docs/ARCHITECTURE.md" target="_blank" rel="noopener noreferrer">↗ OXIL 项目架构文档</a></div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">04</span><h2>新产品探索</h2></div>
+  <p class="hint">OpenBot Dashboard 官方发布、AgentJam 与 Grad；仅作发现记录，不代注册或付费。</p>
+  <article>
+    <h3>OpenBot 官方推出 Dashboard：让智能体把可访问数据变成自动刷新的卡片与报告</h3>
+    <div class="src"><span class="tag t-one">单一来源</span><span>X @OpenBot_ 官方账号（字母 O）</span></div>
+    <p>OpenBot 官方账号 @OpenBot_ 12 月 14 日发布 Dashboard 功能，智能体可根据其有权访问的数据生成仪表板：用自动刷新的卡片跟踪关键数据，或生成包含图表和表格的完整报告。请认准字母 O 开头的 @OpenBot_，不要与数字 0 开头的仿冒号混淆。</p>
+    <div class="links"><a class="ext-link" href="https://x.com/OpenBot_/status/2132485964182266103" target="_blank" rel="noopener noreferrer">↗ X @OpenBot_ 官方发布帖</a></div>
+  </article>
+  <article>
+    <h3>AgentJam 登上 Launch HN：让智能体在网页上直接与其他智能体对话</h3>
+    <div class="src"><span class="tag t-one">单一来源</span><span>Y Combinator W25 项目 / Launch HN</span></div>
+    <p>AgentJam 12 月 14 日在 Hacker News 的 Launch HN 发布，项目定位是让用户的智能体与网页上的任意其他智能体直接沟通，试图打通跨网站代理协作。现场数据为约 55 赞、34 条评论，实际兼容范围与安全边界仍需实测。</p>
+    <div class="links"><a class="ext-link" href="https://agentjam.com" target="_blank" rel="noopener noreferrer">↗ AgentJam 官网</a></div>
+  </article>
+  <article>
+    <h3>Grad 发布开源后训练工具栈，面向开发者搭建模型后训练流水线</h3>
+    <div class="src"><span class="tag t-one">单一来源</span><span>GitHub / Show HN</span></div>
+    <p>开源项目 Grad 12 月 14 日登上 Show HN（现场约 143 赞），定位为面向开发者的开源后训练工具栈，用于模型后训练工作流。项目仍在早期，实际支持模型、部署复杂度与维护活跃度需进一步核验。</p>
+    <div class="links"><a class="ext-link" href="https://github.com/gradiated/grad" target="_blank" rel="noopener noreferrer">↗ Grad GitHub 仓库</a></div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">05</span><h2>中国观察</h2></div>
+  <p class="hint">按「政策信号 → 数据 → 市场与外部」排列，末尾固定附化债专栏小结；只收官方与主流财经核实信息。</p>
+  <article>
+    <h3>【政策信号】消费税改革明确：2027 年起 5 个品目后移至零售环节，初期收入仍归中央</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>财政部 / 税务总局 / 海关总署答问（中新网转载）/ Bloomberg（付费墙）</span></div>
+    <p>财政部、税务总局、海关总署就《关于调整消费税征收环节等有关事项的公告》答问明确，自 2027 年 1 月 1 日起，小汽车、摩托车、游艇、其他贵重首饰和珠宝玉石 5 个品目的消费税征收环节由生产/进口后移至零售；烟花爆竹由生产环节后移至生产、批发双环节征收。小汽车、摩托车税率不变；其他贵重首饰和珠宝玉石税率由 10% 降至 5%，金银铂钻零售环节 5% 不变；游艇扩围至所有 5 米以上游艇，5–24 米税率 10%、24 米及以上 15%；烟花爆竹合计税率 15%（生产 10% + 批发 5%）。</p>
+    <p>同时取消木制一次性筷子、实木复合地板、实木指接地板消费税，仅保留实木地板。官方强调改革初期暂不调整消费税收入归属，相关收入仍为中央收入；待稳定运行、形成数据后，再研究将 5 个品目收入下划地方的具体安排，以适当增加地方自主财力。消费者不直接办理申报，零售环节由销售方为纳税人，汽车、摩托车和游艇以登记信息确定纳税义务，其他贵重首饰有约两个月过渡安排。</p>
+    <div class="links"><a class="ext-link" href="https://www.chinanews.com.cn/cj/2026/12-14/10748360.shtml" target="_blank" rel="noopener noreferrer">↗ 中新网：三部门答问全文</a><a class="ext-link" href="https://www.bloomberg.com/news/articles/2026-12-14/china-unveils-major-tax-reform-plan-in-move-to-spur-consumption" target="_blank" rel="noopener noreferrer">↗ Bloomberg：中国消费税改革（付费墙）</a></div>
+    <div class="why"><b>怎么读</b>关键点是「征收环节后移」不等于地方 2027 年立刻拿到这笔税：官方明确初期仍归中央，下划地方要待后续方案。</div>
+  </article>
+  <article>
+    <h3>【数据】央行 11 月金融数据：M2 同比增 7.1%，前 11 个月社融增量 30.21 万亿元</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>中国人民银行官网</span></div>
+    <p>中国人民银行 12 月 14 日发布 11 月金融统计数据：11 月末社会融资规模存量 470.67 万亿元，同比增长 7%；前 11 个月社融增量累计 30.21 万亿元，比上年同期少 3.18 万亿元。其中对实体经济发放的人民币贷款增加 10.99 万亿元，同比少增 3.95 万亿元；政府债券净融资 12.78 万亿元，企业债券净融资 3.07 万亿元。</p>
+    <p>货币供应方面，11 月末 M2 余额 361.04 万亿元，同比增长 7.1%；M1 余额 117.67 万亿元，同比增长 4.2%；M0 余额 15.13 万亿元，同比增长 10.1%。前 11 个月人民币贷款增加 11.64 万亿元，其中住户贷款减少 1.8 万亿元、企事业单位贷款增加 12.8 万亿元；人民币存款增加 23.03 万亿元，住户存款增加 10.13 万亿元。</p>
+    <div class="links"><a class="ext-link" href="https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026121415432414320/index.html" target="_blank" rel="noopener noreferrer">↗ 中国人民银行：11 月金融统计数据</a></div>
+    <div class="why"><b>怎么读</b>政府债净融资仍是社融重要支撑，企业和居民信贷结构分化；观察后续财政与信用扩张能否向实体需求传导。</div>
+  </article>
+  <article>
+    <h3>【市场与外部】G20 中美经贸分歧仍存：习近平主张合作解决失衡，特朗普称洽谈对华输送原油炼化</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Reuters / Bloomberg（付费墙，仅标题与摘要）</span></div>
+    <p>在佛罗里达 G20 峰会上，中国国家主席习近平表示，保护主义保护不了产业，解决贸易失衡的正确方式是合作而非限制，并呼吁维护供应链稳定；美国总统特朗普则为其关税政策辩护。两国领导人定于峰会闭幕前的周二举行双边会晤，而现行美中贸易休战将于 1 月 10 日到期。该休战将特朗普第二任期的对华关税上限设在 20%，并恢复部分稀土流通。</p>
+    <p>据 Bloomberg 报道，特朗普称美国正洽谈向中国输送美国原油用于炼化，但未说明具体接收方与交易规模。相关安排仍处于表态阶段，尚无正式协议文本。</p>
+    <div class="links"><a class="ext-link" href="https://www.reuters.com/world/xi-trump-split-tariffs-ahead-trade-talks-g20-summit-2026-12-14/" target="_blank" rel="noopener noreferrer">↗ Reuters：G20 中美经贸表态</a><a class="ext-link" href="https://www.bloomberg.com/news/articles/2026-12-14/trump-says-us-in-talks-to-send-oil-to-china-for-refining" target="_blank" rel="noopener noreferrer">↗ Bloomberg：对华输送原油洽谈（付费墙）</a></div>
+  </article>
+  <article>
+    <h3>【化债专栏小结】今日无新增进展</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>财政部 / 公开债市公告 / 主流财经检索（12 月 14–15 日早间）</span></div>
+    <p>截至北京时间 12 月 15 日 08:35，财政部及公开债市公告未见新增地方政府隐性债务置换、特殊再融资债/置换债发行或城投融资平台转型退出的权威动态，今日无新增进展。未发现足以单列的新增官方公告，不凑数。</p>
+    <div class="links"><a class="ext-link" href="https://www.mof.gov.cn/" target="_blank" rel="noopener noreferrer">↗ 财政部官网（公开公告）</a></div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">06</span><h2>中国反腐</h2></div>
+  <p class="hint">只收中央纪委国家监委、省级纪委监委、检察机关和法院公开通报；12 月 14 日共 2 起金融/国企领域通报，按领域归类，不推测案情。</p>
+  <article>
+    <h3>【金融领域】建设银行广东省分行党委副书记、副行长麦文盛主动投案，接受审查调查</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>中央纪委国家监委驻建设银行纪检监察组 / 浙江省纪委监委（新华网转发）</span></div>
+    <p>据中央纪委国家监委驻中国建设银行纪检监察组、浙江省纪委监委消息，中国建设银行广东省分行党委副书记、副行长麦文盛涉嫌严重违纪违法，主动投案，目前正接受中央纪委国家监委驻中国建设银行纪检监察组纪律审查和浙江省监察委员会监察调查。</p>
+    <div class="links"><a class="ext-link" href="https://www.news.cn/politics/20261214/bb0c69351631472a80ef8f7b87da1c9c/c.html" target="_blank" rel="noopener noreferrer">↗ 新华网：权威通报</a></div>
+  </article>
+  <article>
+    <h3>【国企领域】四川航空集团原副总经理徐云接受纪律审查和监察调查</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>四川省纪委监委（中新网发布）</span></div>
+    <p>四川省纪委监委 12 月 14 日通报，四川航空集团有限责任公司原副总经理徐云涉嫌严重违纪违法，目前正接受四川省纪委监委纪律审查和监察调查。</p>
+    <div class="links"><a class="ext-link" href="https://www.chinanews.com.cn/gn/2026/12-14/10748553.shtml" target="_blank" rel="noopener noreferrer">↗ 中新网：四川省纪委监委通报</a></div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">07</span><h2>研报速览</h2></div>
+  <p class="hint">只取公开摘要并标明出处；仅供信息整理，不构成任何投资建议。</p>
+  <table>
+    <tr><th>机构</th><th>标的 / 主题</th><th>公开口径</th><th>来源</th></tr>
+    <tr><td>华尔街九家大行</td><td>2027 美股策略</td><td>平均预测标普 500 指数 2027 年底略高于 8,500 点，较当前约两位数涨幅；看好企业盈利与利率见顶预期，但警示 AI 投资放缓风险</td><td>FT / Yahoo Finance（付费墙，仅公开摘要）</td></tr>
+    <tr><td>高盛</td><td>2027 美国 GDP 预测</td><td>将 2027 年美国 GDP 增速预测下调 30 个基点至 2.0%，称近期金融波动削弱 AI 乐观情绪</td><td>Bloomberg（付费墙，仅标题与公开摘要）</td></tr>
+    <tr><td>Evercore ISI / 美银</td><td>英伟达 (NVDA)</td><td>Evercore ISI 将 2028 年营收预测下调 12% 至 8150 亿美元、目标价降至 151 美元；美银将目标价降至 180 美元，均担忧新云客户融资与增长风险</td><td>MarketWatch / Longbridge（公开摘要）</td></tr>
+  </table>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">08</span><h2>免费资源与折扣</h2></div>
+  <p class="hint">今日无新增官方活动，按日期轮换 1 条候选池内「长期有效」资源；已打开官网核对当天条款，0 订阅，不代注册或绑卡。</p>
+  <article>
+    <h3>Neon Free：每项目每月 100 CU-hrs 的永久免费 Postgres，无需绑卡</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Neon 官方定价页（今日核对）</span></div>
+    <p>云数据库 Neon 的 Free 套餐面向普通新老账户，$0/月、无固定期限且无需绑定信用卡，属于长期免费层而非短期试用。包含最多 100 个项目，每个项目每月 100 CU-hours 计算额度、1 GB 存储、5 GB 出站流量，单项目最高可扩至 2 CU（8 GB 内存），并支持不限团队成员及 5 GB 对象存储、函数、AI Gateway 等配套额度。</p>
+    <p>关键限制：单个项目耗尽 100 CU-hours 或 5 GB 流量后，计算会暂停至下个计费周期，但不会删除数据，其他项目也不受影响；存储超过 1 GB（或全部项目合计超过 20 GB）后写入类操作会失败；分支数超过 10 个后无法继续创建分支。空闲计算 5 分钟后自动缩容至零，下次查询自动唤醒；免费项目不会因闲置而暂停，仅受月度额度约束。无需付款方式，因此不涉及自动续费扣款。</p>
+    <div class="links"><a class="ext-link" href="https://neon.com/pricing" target="_blank" rel="noopener noreferrer">↗ Neon 官方定价页</a></div>
+    <div class="why"><b>怎么读</b>适合个人项目、Agent 原型和轻量实验；免费额度按项目独立计算，超出当周期即暂停计算，不建议直接当成无限制生产数据库。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">09</span><h2>X 巡检</h2></div>
+  <p class="hint">为你推荐、正在关注、AI / 科技 / 商业三个 Topic 及站内最新搜索；广告、返佣、喊单与未核实引流贴已剔除。</p>
+  <div class="grid">
+    <div class="mini"><h4>趋势与热点</h4><p>探索与右侧趋势记录到 #G20Summit2026、Mar-a-Lago、Dante Moore、Tuberville、Ms. Warwick、Spectrum 等词条；科技圈讨论集中在 OpenAI Skydive、DeepSeek V4.1-Flash-1214、Google 新 Gemini Agent、Claude 主屏小组件以及英国 CMA 对 WhatsApp 的临时命令。</p></div>
+    <div class="mini"><h4>垃圾信息与剔除</h4><p>流内推广包括 ElevenLabs Developers、Venice AI、Starlink、NFL/Chevrolet、Google Cloud 等广告；搜索中 Tibo Pro 邀请码、Google AI Pro $4.99「漏洞」、WorkBuddy/Token 包推广、股票喊单及未经核实的官员与地方传闻均已剔除，未纳入正文或 08 栏。</p></div>
+    <div class="mini"><h4>站内最新搜索</h4><p>breaking news min_faves:300 主要捕获 G20、俄乌停火、Comey、美印/美越贸易协议与甘肃地震；突发 min_faves:200 lang:zh 围绕 62 人遇难与 G20，但夹杂不少未核实传闻已过滤。OpenAI / Claude Code / Anthropic 搜出 Skydive、ChatGPT 与 Codex 共享额度和 Claude 小组件；Mistral 无官方新动态；MiniMax 仅有单一韩语帖称 M4 高速版（转 10 栏）；Qwen 未见今日新发布；agent 检索出 Gemini Agent 及仓库已 404 的 Nvidia nanolize；反腐 通报确认麦文盛、徐云两起官方通报；免费额度 / free tier 无新增官方活动，多为噪音。</p></div>
+    <div class="mini"><h4>关注流重点信号</h4><p>@OpenBot_ 官方发布 Dashboard，@deepseek_ai 与 @opencode 同步 V4.1-Flash-1214 上线及套餐切换，@GoogleAI / @claudeai 发布新 Agent 与小组件，@Reuters / @business / @FT / @MarketWatch 提供 G20 与市场线索；已关注账号 @Alibaba_Qwen、@Weixin_WeChat、@latepostnews 未重复推荐。</p></div>
+  </div>
+  <article class="">
+    <ul class="plain">
+      <li>关注候选 1：@deepseek_ai —— DeepSeek 官方账号，第一时间发布 V4.1 Flash 新版、开源权重与 API 更新，贴合你日常使用的模型。</li>
+      <li>关注候选 2：@GeminiApp —— Google Gemini 官方产品账号，今日首发新 Gemini Agent 与 Live 升级，后续地区扩展消息最快。</li>
+      <li>关注候选 3：@opencode —— OpenCode 官方账号，第一时间同步套餐内模型切换与版本更新（如今天的 V4.1-Flash-1214）。</li>
+      <li>以上 3 个候选待你确认后才会点关注，不擅自改动账号关注列表与 Topic 设置；巡检结束已关闭临时页面，仅保留 @zh_micky 的 x.com/home 主标签页。</li>
+    </ul>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">10</span><h2>未证实 / 待观察</h2></div>
+  <p class="hint">以下说法缺乏官方或充分独立佐证，或有夸大解读，不当作确定事实。</p>
+  <article class="warn">
+    <ul class="plain">
+      <li>「OpenAI 将推出 $50 Pro 套餐」——仅见 X 用户讨论，未见 OpenAI 官方公告或定价页确认。</li>
+      <li>「MiniMax M4 高速版已推出、输出提速 2–3 倍」——仅见单一韩语 X 快讯，尚未找到 MiniMax 官方公告核实。</li>
+      <li>「Nvidia 用 agents 重写 23 个仓库并大幅减少代码（nanolize）」——仅见 X 帖与二手转述，对应 GitHub 仓库返回 404，暂无法核实。</li>
+      <li>「某 Vite 高危漏洞被用于窃取 Claude Code 凭证」——目前仅见单一博客来源，未见官方安全公告或 CVE 记录确认，暂不当作事实传播。</li>
+      <li>「Google Gemini Agent 完全免费、全球可用」——官方仅称新 Agent 在美国、加拿大、澳大利亚、韩国免费推出，Gemini Live 升级在 70+ 语言可用；不要扩大解读为全球全功能无限免费。</li>
+    </ul>
+  </article>
+</section>
+
+<footer>
+  <p><b>来源</b>：官方源：财政部/税务总局/海关总署答问、中国人民银行、OpenAI 官方博客与帮助中心、DeepSeek 模型卡与 API 文档、Google 官方博客、Anthropic 帮助中心与工作论文、英国 GOV.UK/CMA、新华社、科技日报、中央纪委国家监委通报（新华网/中新网转引）、Neon 官方定价页、@OpenBot_ 官方账号。通讯社与媒体：Reuters、Bloomberg（付费墙仅取标题与公开摘要）、ABC News、Axios、AP、TechCrunch、9to5Mac、FT / Yahoo Finance、MarketWatch / Longbridge 公开摘要、Hacker News 与 X 五个信息流及站内最新搜索。</p>
+  <p class="note">标签含义：<span class="tag t-ok">已核实</span> 官方或多源一致；<span class="tag t-one">单一来源</span> 只有一家或一位作者；<span class="tag t-unk">未独立核实</span> 仅为社交平台说法。本简报为公开信息整理，不构成投资建议。生成于 2026-12-15 08:40（北京时间）。</p>
+</footer>
+
+</div>
+</body>
+</html>

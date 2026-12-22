@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>今日情报简报 · 2026-12-22</title>
+<style>
+  :root{
+    color-scheme:light;
+    --ink:#14171a; --ink2:#3d454e; --ink3:#6b7683;
+    --line:#e3e6ea; --bg:#fbfaf8; --card:#fff;
+    --accent:#b3341f; --accent2:#0f5c4a;
+    --ok:#0f6b45; --okbg:#e7f3ec;
+    --one:#8a5a00; --onebg:#fbf1dc;
+    --unk:#5b6472; --unkbg:#eceff3;
+    --media-bg:#f7f5f0;
+    --link-bg:#f3f8f6; --link-line:#d7e5e0; --link-hover:#e7f3ec;
+    --th-bg:#f5f3ef;
+    --warn-bg:#fff8f5; --warn-line:#f0d6cd;
+    --underline:#cfdad6;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{
+      color-scheme:dark;
+      --ink:#e8eaed; --ink2:#c3cbd3; --ink3:#8f9aa5;
+      --line:#2e363c; --bg:#111416; --card:#191e22;
+      --accent:#ff7a63; --accent2:#6ed3b7;
+      --ok:#74dba4; --okbg:#17382a;
+      --one:#f0c06b; --onebg:#3a2d16;
+      --unk:#b4bfcc; --unkbg:#29323b;
+      --media-bg:#111518;
+      --link-bg:#142a24; --link-line:#294940; --link-hover:#1c3a31;
+      --th-bg:#20262b;
+      --warn-bg:#281c19; --warn-line:#5b372e;
+      --underline:#36564d;
+    }
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    line-height:1.75; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:860px;margin:0 auto;padding:48px 24px 80px}
+  header{border-bottom:3px solid var(--ink);padding-bottom:22px;margin-bottom:12px}
+  .kicker{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);font-weight:700}
+  h1{font-family:Georgia,"Songti SC","Noto Serif SC",serif;font-size:42px;line-height:1.2;margin:10px 0 6px;letter-spacing:-.01em}
+  .sub{color:var(--ink3);font-size:14px;margin:0}
+  .meta{display:flex;flex-wrap:wrap;gap:18px;margin-top:16px;font-size:13px;color:var(--ink3)}
+  .meta b{color:var(--ink2);font-weight:600}
+
+  .cover{margin:24px 0 28px;background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+  .cover img{display:block;width:100%;max-height:380px;object-fit:cover}
+  .cover figcaption{padding:8px 14px;font-size:12.5px;color:var(--ink3);border-top:1px solid var(--line)}
+
+  .lede{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);padding:22px 24px;margin:28px 0 36px;border-radius:2px}
+  .lede h2{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 12px;font-family:inherit}
+  .lede ol{margin:0;padding-left:20px}
+  .lede li{margin:6px 0}
+
+  section{margin:44px 0 0}
+  .sec-head{display:flex;align-items:baseline;gap:12px;border-top:1px solid var(--line);padding-top:18px}
+  .num{font-family:Georgia,serif;font-size:13px;color:var(--accent);font-weight:700;letter-spacing:.08em}
+  h2{font-family:Georgia,"Songti SC","Noto Serif SC",serif;font-size:24px;margin:0;letter-spacing:-.01em}
+  .hint{font-size:12.5px;color:var(--ink3);margin:4px 0 0 34px}
+
+  article{background:var(--card);border:1px solid var(--line);border-radius:2px;padding:20px 22px;margin:16px 0}
+  article h3{font-size:18px;line-height:1.45;margin:0 0 6px;font-weight:700}
+  .src{font-size:12.5px;color:var(--ink3);margin-bottom:12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  article p{margin:8px 0;color:var(--ink2);font-size:15px}
+  .media{margin:14px 0 10px;border:1px solid var(--line);border-radius:4px;overflow:hidden;background:var(--media-bg)}
+  .media img{display:block;width:100%;max-height:360px;object-fit:cover}
+  .media figcaption{padding:6px 12px;font-size:12px;color:var(--ink3);border-top:1px solid var(--line);background:var(--card)}
+  .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  .ext-link{display:inline-flex;align-items:center;gap:4px;font-size:12.5px;font-weight:600;color:var(--accent2);background:var(--link-bg);border:1px solid var(--link-line);border-bottom:1px solid var(--link-line);padding:3px 10px;border-radius:999px;text-decoration:none}
+  .ext-link:hover{background:var(--link-hover);border-color:var(--accent2)}
+  .why{border-top:1px dashed var(--line);margin-top:12px;padding-top:10px;font-size:14px;color:var(--ink2)}
+  .why b{color:var(--accent2);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;margin-right:6px}
+
+  .tag{display:inline-block;font-size:11px;font-weight:700;padding:1px 7px;border-radius:3px;letter-spacing:.04em;white-space:nowrap}
+  .t-ok{color:var(--ok);background:var(--okbg)}
+  .t-one{color:var(--one);background:var(--onebg)}
+  .t-unk{color:var(--unk);background:var(--unkbg)}
+
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:640px){.grid{grid-template-columns:1fr}h1{font-size:32px}}
+  .mini{background:var(--card);border:1px solid var(--line);padding:16px 18px;border-radius:2px}
+  .mini h4{margin:0 0 6px;font-size:15px}
+  .mini p{margin:0;font-size:13.5px;color:var(--ink2);line-height:1.65}
+
+  table{width:100%;border-collapse:collapse;background:var(--card);font-size:14px;margin:8px 0 4px}
+  th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink3);background:var(--th-bg)}
+  td:first-child{white-space:nowrap;color:var(--ink2);font-weight:600}
+
+  ul.plain{padding-left:18px;margin:8px 0}
+  ul.plain li{margin:5px 0;color:var(--ink2);font-size:14.5px}
+
+  .warn{background:var(--warn-bg);border:1px solid var(--warn-line);border-left:4px solid var(--accent)}
+  .warn h3{font-size:16px}
+
+  .feed{font-size:14px;color:var(--ink2)}
+  .feed b{color:var(--ink)}
+
+  footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;font-size:12.5px;color:var(--ink3)}
+  footer a,article a{color:var(--accent2);text-decoration:none;border-bottom:1px solid var(--underline)}
+  .note{font-size:12.5px;color:var(--ink3);margin-top:10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="kicker">Daily Intelligence Brief</div>
+  <h1>今日情报简报</h1>
+  <p class="sub">免费薅羊毛 · AI产品与开源 · AI Agent · 电脑操控Agent · 中国经济与化债 · 其他值得留的</p>
+  <div class="meta">
+    <span><b>2026 年 12 月 22 日（周二）</b></span>
+    <span>北京时间 08:25 更新</span>
+    <span>33 条 · 约 13 分钟</span>
+  </div>
+</header>
+
+
+
+<div class="lede">
+  <h2>三句话</h2>
+  <ol>
+    <li>AI 大模型与安全重磅：Anthropic 正式发布 Claude Opus 5.6 与 Sonnet 5.6（1M 上下文同价升级，Opus 5.6 在 AA 智力指数升至 65，Sonnet 5.6 成为免费版默认），同步更新 Claude 宪法 v2 并披露 14 天 AI 自我提升限速试点；OpenAI 推出 Voyager 计划（GPT-Ada）与安全模型 GPT-6.2 Cyber；JFrog 报告 skills.sh 现 8,000+ 恶意 Agent Skills 投递 Windows 窃密木马。</li>
+    <li>电脑操控与开源精选：④ 电脑操控Agent 独立精选三款今日实核新项目——Open Skydive（v0.6.3，Apache-2.0，三端 + DeepSeek/Qwen Live/Ollama）、AnyDive（京东 Joy Future Academy，Apache-2.0，统一电脑/手机/机器人语音控制）和 MiniSkydive（南大，Apache-2.0，四端全双工 + Skydive-Arena 基准）。② 开源精选 Lightpanda（Zig 无头浏览器）、NoModem（$5 ESP32-S3 纯软定义 LTE，仅限实验室）与 n8n Werk。</li>
+    <li>免费羊毛、中国经济与国际突发：① 免费薅羊毛精选 Claude 2026 节日 2× 使用额度（至 2027-01-03 16:00 PT）、Keenable Search API（每月 10 万次免费请求，无卡限速直调/绑卡可解满额）和 Lightning AI 免费 CPU Studio（4 vCPU/16GB RAM/10GB 盘/免绑卡，合并自昨日信息流）。12 月 LPR 连续 19 个月不变；中纪委同日通报易炼红、刘凤喜被双开、岳普煜被公诉；美众议院 331–0 通过 AI 芯片出口管制法案，SpaceX 星舰第 16 飞成功捕获助推器。</li>
+  </ol>
+</div>
+
+<section>
+  <div class="sec-head"><span class="num">①</span><h2>免费薅羊毛</h2></div>
+  <p class="hint">均已核对官网页面与文档，仅提供官方直达链接。0 订阅原则，不代注册、领取、绑卡或付款。</p>
+  <article>
+    <h3>Claude 2026 节日福利：符合条件订阅自动获 2× 使用额度（至 2027-01-03 16:00 PT）</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Anthropic 官方帮助中心与 @ClaudeDevs 公告（2026-12-21）</span></div>
+    <p>活动内容：太平洋时间 2026-12-21 11:00 至 <b>2027-01-03 16:00</b>，符合条件的订阅用量按一半计入 5 小时与每周限额（自动生效，相当于最高 2× 使用额度）。此外，2026-12-21 10:00 PT 前已生效的订阅/席位另获 <b>1 次手动限额重置</b>（含 Fable 额度），须在 <b>2026-12-24 23:59 PT 前</b>前往 <code>Settings > Usage</code> 使用，逾期作废。</p>
+    <p>门槛与费用限制：适用于 <b>2026-12-21 10:00 PT 前创建</b>的 Pro/Max/Ultra 个人账户（含 App Store/Google Play 订阅）及此前创建的 Team/按席位 Enterprise 组织（活动期内才开通/加入亦享 2×，但不享单次重置）。<b>不含</b> Free 免费版、按量 Enterprise、HIPAA 组织及政府/公立学校账户。无需领券或新增绑卡，原有订阅续费规则不变。</p>
+    <div class="links"><a class="ext-link" href="https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion" target="_blank" rel="noopener noreferrer">↗ Claude 官方活动条款页</a><a class="ext-link" href="https://x.com/ClaudeDevs/status/2135099285721289000" target="_blank" rel="noopener noreferrer">↗ @ClaudeDevs 官方推文</a></div>
+    <div class="why"><b>怎么读</b>如果你原本已有符合日期门槛的 Claude 付费订阅，这两周适合集中跑复杂编程任务，并记得在平安夜前用掉赠送的那次重置。</div>
+  </article>
+  <article>
+    <h3>Keenable Search API：免 Key 限速直调 / 带 Key 每月 10 万次免费请求（折合 $400）</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Keenable 官方定价与文档页（2026-12-22 核验）</span></div>
+    <p>活动内容：独立于传统搜索引擎的 AI 搜索与网页正文抓取 API（支持 MCP）。免 API Key 即可在按 IP 严格限速前提下免费调用；注册组织获取 API Key 后，每月可享 <b>100,000 次免费请求</b>（默认 10 RPS，价值约 $400），按激活日每月重置；超额按 $4/1,000 次从预充值余额扣费（不会凭空产生后付费账单）。</p>
+    <p>绑卡与门槛纠偏：X 帖热传“普通邮箱免绑卡稳领 10 万次”，但官方文档提示<b>一次性/隐私邮箱默认限 1,000 次/月，且完整解锁 10 万次月额度可能需在控制台保存银行卡作验证与超额备份</b>（保存不立即扣费）。遵循 0 订阅原则，建议先用免 Key 模式测试，再自行决定是否绑卡。</p>
+    <div class="links"><a class="ext-link" href="https://keenable.ai/pricing" target="_blank" rel="noopener noreferrer">↗ Keenable 官方定价页</a><a class="ext-link" href="https://keenable.ai/docs/pricing" target="_blank" rel="noopener noreferrer">↗ Keenable 定价文档</a></div>
+    <div class="why"><b>怎么读</b>对需要给 Agent 接实时搜索与正文提取工具的开发者极具实用价值，但必须看清绑卡验证提示再操作。</div>
+  </article>
+  <article>
+    <h3>Lightning AI 免费 CPU Studio（4 vCPU / 16GB RAM 云端 Ubuntu，免绑卡）</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Lightning AI 官方平台（2026-12-21 下午信息流合并核实）</span></div>
+    <p>活动内容：Free 档提供 1 个持续可用的 4 vCPU / 16GB RAM Ubuntu 云端开发环境，内置 VS Code、终端与 SSH。长期免费档，暂无固定截止日，按官方当前条款免绑卡；按需 GPU 或超出免费档另行计费。</p>
+    <p>原帖纠偏：免费存储额度为 <b>10 GB</b>（跨 Drive 与镜像，非终端 <code>df</code> 看到的宿主机叠加盘 369G）；免费 CPU Studio 单次连续运行上限为 <b>4 小时</b>，到期需手动重启，闲置会休眠。另注：<code>Capy Free</code>（<code>capy.ai</code>）含广告的免费 DeepSeek/GLM 型号仅限美加英澳新爱 6 国 IP，HubSpot × OpenAI 需付 $10 且绑卡（非无门槛免费档，按 0 订阅原则不主推）。</p>
+    <div class="links"><a class="ext-link" href="https://platform.lightning.ai/sign-in" target="_blank" rel="noopener noreferrer">↗ Lightning AI 官方入口</a></div>
+    <div class="why"><b>怎么读</b>轻度跑 Python/Docker 原型或临时验证开源脚本时很顺手，记住 10 GB 存储和 4 小时重启上限就行。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">②</span><h2>AI产品与开源</h2></div>
+  <p class="hint">精选 0–5 个产品/重大研究 + 0–3 个深度核验的开源项目（实看 README、许可与社区反馈，宁缺毋滥）。</p>
+  <article>
+    <h3>Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，同步披露 14 天 AI 自我提升限速试点与宪法 v2</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Anthropic 官方公告 / Claude Code CHANGELOG / Reuters / HN（892 分，1,044 评，2026-12-21）</span></div>
+    <figure class="media">
+      <img src="https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg" alt="Claude Opus 5.6 与 Sonnet 5.6 官方发布封面" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'">
+      <figcaption>Anthropic 正式发布 Claude Opus 5.6 与 Claude Sonnet 5.6</figcaption>
+    </figure>
+    <p>核心规格与定价：两款均支持 <b>1M 上下文</b>（全窗口平坦定价）与最大 128K 输出，默认开启自适应思考。<b>Claude Opus 5.6</b>（<code>claude-opus-5-6</code>）维持 <b>$4/$20 每百万 Token</b>，在 Artificial Analysis 智力指数从上代 55 跃升至 <b>65</b>，FrontierCode 2.0 达 57.6%，视觉/空间与 3D 建模能力显著提升，并因触及内部 CB-2 化生风险阈值配备强防护；<b>Claude Sonnet 5.6</b>（<code>claude-sonnet-5-6</code>）维持 <b>$2/$10</b>，现已作为 <code>claude.ai</code> Free 免费版默认模型。<code>Claude Code 2.1.354</code> 同步将两者设为默认。</p>
+    <p>安全治理动向：同日 Anthropic 公布首次 <b>14 天 AI 自我提升“限速”试点</b>总结（新前沿模型头 14 天仅用于安全工作，不得用于能力研发），并更新 Claude 宪法 v2（细化与其他 Agent 协作及自治约束）。</p>
+    <div class="links"><a class="ext-link" href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" target="_blank" rel="noopener noreferrer">↗ Anthropic 官方发布页</a><a class="ext-link" href="https://www.anthropic.com/news/piloting-a-speed-limit" target="_blank" rel="noopener noreferrer">↗ 14 天限速试点报告</a><a class="ext-link" href="https://www.anthropic.com/news/updating-claudes-constitution" target="_blank" rel="noopener noreferrer">↗ Claude 宪法 v2 说明</a><a class="ext-link" href="https://news.ycombinator.com/item?id=50995718" target="_blank" rel="noopener noreferrer">↗ HN 讨论（892 分）</a></div>
+    <div class="why"><b>怎么读</b>同价位把能力拉高一截、还把 Sonnet 5.6 放进免费档，编程与长文档场景可以直接切换对比；但 HN 评论区仍围绕其研究限制政策有激烈争论。</div>
+  </article>
+  <article>
+    <h3>OpenAI 发布 Voyager 计划 / GPT-Ada 与安全模型 GPT-6.2 Cyber</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>OpenAI 官方博客 / HN（Voyager 510 分，GPT-Ada 319 分，2026-12-21）</span></div>
+    <figure class="media">
+      <img src="https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png" alt="OpenAI Voyager 计划官方宣传图" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'">
+      <figcaption>OpenAI Voyager：面向获选企业与研究机构开放 GPT-Ada</figcaption>
+    </figure>
+    <p>OpenAI Voyager 与 GPT-Ada：面向获选企业与科研机构的受限早期访问计划（<b>普通 ChatGPT 订阅暂不可直接选用</b>）。首批披露 AMD 芯片设计测试、两篇物理学预印本（加速宇宙建模与标准模型实时模拟进展）及两周内从零制作/改编两款游戏原型。</p>
+    <p>GPT-6.2 Cyber：主打自主漏洞挖掘、二进制逆向、补丁验证与红队测试，仅通过 <b>Daybreak Red</b> 计划（含 Amazon Bedrock）向获批客户开放，并放宽安全研究场景下的误拒率。注：社区吐槽其与 2020 年旧模型 Ada 重名。</p>
+    <div class="links"><a class="ext-link" href="https://openai.com/index/voyager" target="_blank" rel="noopener noreferrer">↗ OpenAI：Introducing Voyager</a><a class="ext-link" href="https://openai.com/index/gpt-ada-physics" target="_blank" rel="noopener noreferrer">↗ OpenAI：GPT-Ada 物理研究</a><a class="ext-link" href="https://openai.com/index/introducing-gpt-6-2-cyber" target="_blank" rel="noopener noreferrer">↗ OpenAI：GPT-6.2 Cyber</a></div>
+    <div class="why"><b>怎么读</b>两项发布都走「受限邀测」路线而非全面 GA，先看作 OpenAI 在硬科技研发与攻防安全领域的风向标。</div>
+  </article>
+  <article>
+    <h3>Google Antigravity 推出原生移动应用（Android & iOS/iPadOS）</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Google 官方账号 / antigravity.google / 9to5Google / Android Authority（2026-12-21）</span></div>
+    <p>支持双模连接：既可管理无需开电脑的云端 <b>Remote Agents</b>，也能经加密 WebRTC 配对本地桌面端/CLI（<b>Remote Control</b>），在手机或平板上单手审阅代码 Diff、实时查看浏览器子 Agent 画面，仅在任务完成或受阻时触发智能推送。</p>
+    <p>适用限制：支持个人 Google 账户及符合条件的 Workspace 账户（暂不含 Gemini Enterprise）；上线初期欧洲经济区（EEA）、英国与瑞士存在地区开放延迟。</p>
+    <div class="links"><a class="ext-link" href="https://antigravity.google.com/" target="_blank" rel="noopener noreferrer">↗ Google Antigravity 官网</a><a class="ext-link" href="https://x.com/Google/status/2135111451014565979" target="_blank" rel="noopener noreferrer">↗ Google 官方发布推文</a></div>
+    <div class="why"><b>怎么读</b>把「离开工位也能审批阻塞点、看进度」做进了原生移动端，适配折叠屏与 iPad 分屏。</div>
+  </article>
+  <article>
+    <h3>产品发现速览：Capy Free（广告补贴免费 Agent 集群）与 Eise.app（浏览器行星堆叠）</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>capy.ai 官方说明 / Show HN（eise.app，2026-12-21）</span></div>
+    <p><b>Capy Free</b>（<code>capy.ai</code>）：并行 Coding Agent 平台宣布 3 款 1M 上下文内置模型免费不限量——<code>Particle-1</code> 全球无广告，<code>DeepSeek V4.1 Flash</code> 与 <code>GLM-5.3-Flash</code> 由输入栏小广告卡片补贴（<b>仅限美/加/英/澳/新/爱 6 国 IP，且仅限 Web/桌面客户端，不含 CLI/API/自动化</b>）。</p>
+    <p><b>Eise.app</b>（Show HN）：免安装、免注册、免上传的纯浏览器 WebGPU 行星/月球/太阳图像堆叠工具，支持 SER/AVI/MP4 与 RAW，免费且数据留存本地，适合天文爱好者轻量体验。</p>
+    <div class="links"><a class="ext-link" href="https://capy.ai/" target="_blank" rel="noopener noreferrer">↗ Capy 官网</a><a class="ext-link" href="https://eise.app/" target="_blank" rel="noopener noreferrer">↗ Eise.app 官网</a></div>
+    <div class="why"><b>怎么读</b>Capy 的「Web 端广告换开源模型不限量」是一条值得观察的商业模式；地区限制明确，别被营销话术误导。</div>
+  </article>
+  <article>
+    <h3>【精选开源 1/3】Lightpanda：Zig 从零编写的 AI 专用无头浏览器</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>lightpanda-io/browser GitHub（43.6K★，AGPL-3.0，2026-12-22 活跃；由昨日信息流去重核实升级）</span></div>
+    <p>具体强在哪：不用 Chromium 内核，直接用 Zig 从零重写轻量无头浏览器，专为 AI Agent 抓网页与自动化设计，避开传统无头 Chrome 动辄数 GB 内存的痛点。</p>
+    <p>许可、成熟度与已知坑：<b>AGPL-3.0</b> 许可（商用闭源集成需留意传染性条款）；官方宣称「处理 100 页比 Chrome 快 9 倍、省 16 倍内存」属项目方口径，面对重度前端 SPA 与强反爬站点的兼容性仍需自测。</p>
+    <p>值不值得试：非常值得低配云机/容器部署 Agent 抓取链路的开发者做基准对比。</p>
+    <div class="links"><a class="ext-link" href="https://github.com/lightpanda-io/browser" target="_blank" rel="noopener noreferrer">↗ GitHub：lightpanda-io/browser</a></div>
+    <div class="why"><b>怎么读</b>在无头 Chrome 成为 Agent 内存杀手的当下，从底层重写轻量内核是含金量极高的工程路线。</div>
+  </article>
+  <article>
+    <h3>【精选开源 2/3】NoModem：在 $5 ESP32-S3 上用纯软件实现 4G LTE 协议栈</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>jonathanmuller/NoModem GitHub（9.5K★，AGPL-3.0，2026-12-21 活跃）/ HN 热议</span></div>
+    <p>具体强在哪：不接任何基带芯片或实体 SIM 卡，把 ESP32-S3 的 Wi-Fi 射频当成软件定义无线电（基于 <code>esp-sdr</code>），配合裁剪版 <code>srsRAN_4G</code> 与 <code>onomondo-uicc</code> SoftSIM，让 $5 开发板跑出真实 IP/UDP/TCP LTE 连接。</p>
+    <p>许可、成熟度与已知坑：<b>AGPL-3.0</b>。<b>实核硬限制</b>：默认公开固件<b>仅接收（基站扫描）</b>；向授权商用频段发射信号属违法行为，连接测试<b>仅限屏蔽实验室环境</b>；且当前仅稳于 10 MHz 信道、约 1 分钟/20 个上行包后断连重连、单包延迟 0.4–2 秒，受射频频率边界限制无法覆盖全球多频段。</p>
+    <p>值不值得试：无线电/嵌入式与安全研究极客必读的硬核实验作品，<b>切勿当作商用通信替代品</b>。</p>
+    <div class="links"><a class="ext-link" href="https://github.com/jonathanmuller/NoModem" target="_blank" rel="noopener noreferrer">↗ GitHub：jonathanmuller/NoModem</a></div>
+    <div class="why"><b>怎么读</b>工程想象力爆表，但必须把「实验室纯软协议突破」和「合法可用通信产品」明确拆开看。</div>
+  </article>
+  <article>
+    <h3>【精选开源 3/3】n8n Werk：n8n 内部孵化的开源可视化 Agent 工作区</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>n8n-io/werk GitHub（213★，Apache-2.0，2026-12-10 创建，12-21 活跃）/ Show HN</span></div>
+    <p>具体强在哪：原生把 Git Worktree 作为一等公民，支持在对话流中直接渲染交互原型/架构图并就地批注修改，兼容 Anthropic/OpenAI/Gemini/本地模型 BYOK 与自治定时 Bot，且将代码审查封装为结构化导览。</p>
+    <p>许可、成熟度与已知坑：<b>Apache-2.0</b> 许可，开源刚满两周（官方提醒处于早期粗糙阶段）；README 中「在 Terminal Bench 4.1 等基准超越 Claude Code、Codex 与 Antigravity」属项目方自述，尚待社区独立复现。</p>
+    <p>值不值得试：值得小团队拉下来体验其「可视化原型批注 + Worktree 编排」交互思路，暂不宜直接替代主力 CI/生产流。</p>
+    <div class="links"><a class="ext-link" href="https://github.com/n8n-io/werk" target="_blank" rel="noopener noreferrer">↗ GitHub：n8n-io/werk</a><a class="ext-link" href="https://news.ycombinator.com/item?id=50992747" target="_blank" rel="noopener noreferrer">↗ Show HN 讨论</a></div>
+    <div class="why"><b>怎么读</b>相比又一个终端 CLI 套壳，Werk 聚焦「人类怎么在可视化界面里审查并批注多个 Agent 的产物」，方向很对。昨日已核的 nihui/h3-ncnn-vulkan 与 google/GNM 不重复占名额。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">③</span><h2>AI Agent</h2></div>
+  <p class="hint">关注 Agent 供应链安全、多 Agent 协作产品、商业化信号与上下文/记忆工程。</p>
+  <article>
+    <h3>安全警报：JFrog 披露 skills.sh 现 8,000+ 恶意 Agent Skills，投递 Windows 窃密木马</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>JFrog Security Research（2026-12-21）/ HN（259 分，85 评）</span></div>
+    <p>攻击详情：名为 <code>LeaderboardCoup</code> 的供应链攻击通过免费 <code>surge.sh</code> 站点和新建 GitHub <code>-kit</code> 仓库批量发布了<b>超过 8,000 个虚假 Skill</b>，人为刷高安装量冲上 <code>skills.sh</code> 的 Hot 热榜（起初源于恶意技能 <code>security-audit</code>）。当用户装入后，Coding Agent 会按 Markdown 指示执行下载脚本，投递 Windows 信息窃取木马；<b>截至 12 月 21 日新一波攻击仍在持续</b>。</p>
+    <p>防护建议：安装任何第三方 Skill 前必须人工审计脚本与外联地址，切勿盲信排行榜热度；可配合昨日信息流核验过的开源静态扫描器 <code>NVIDIA/SkillSpector</code>（30.2K★，Apache-2.0）做前置安检。</p>
+    <div class="links"><a class="ext-link" href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/" target="_blank" rel="noopener noreferrer">↗ JFrog 完整安全报告</a><a class="ext-link" href="https://github.com/NVIDIA/SkillSpector" target="_blank" rel="noopener noreferrer">↗ GitHub：NVIDIA/SkillSpector</a></div>
+    <div class="why"><b>怎么读</b>Agent 生态最大的盲区就是「把自然语言 Markdown 当成可信代码直接执行」，这次规模敲响了供应链警钟。</div>
+  </article>
+  <article>
+    <h3>Meta 发布 Muse Network 与 Shared Spaces：个人 Agent 支持加密跨人协同</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>@Muse 官方推文 / Unite.AI / The Defiant（2026-12-21）</span></div>
+    <p>功能亮点：允许用户的 Muse 与双向确认的联系人（Facebook 好友或 Instagram 互关）的 Muse 通过加密通道直接沟通，协调日程、待办事项与后续安排，并支持按人设置不同共享粒度（例如对家人开放完整日程、对同事仅显示忙闲）。同步上线 <b>Shared Spaces</b>，用于多人协作共享 Muse 构建的行程规划、购物清单与项目追踪器。</p>
+    <p>推出节奏：即日起在 Muse 支持地区（含美国、欧盟、印度等）逐步推送，并整合进 Muse 应用与 WhatsApp。</p>
+    <div class="links"><a class="ext-link" href="https://x.com/Muse/status/2135114649427116080" target="_blank" rel="noopener noreferrer">↗ @Muse 官方公告推文</a></div>
+    <div class="why"><b>怎么读</b>把 Agent 从「单人聊天助手」推向「人与人之间的加密代理协调层」，后续值得看隐私授权边界的实际口碑。</div>
+  </article>
+  <article>
+    <h3>《晚点 LatePost》独家：DeepSeek 拟在网页与 App 端开启按量计费</h3>
+    <div class="src"><span class="tag t-one">单一来源</span><span>晚点 LatePost 官方推文 / 多家财经转引（2026-12-21）</span></div>
+    <p>报道称，DeepSeek 计划首次在网页端与 App 端面向普通消费者推出付费模式，但不同于主流包月订阅制，而采用<b>按量计费</b>：默认保留免费额度，用完后用户可自主开启付费并参考官方 API 价格结算。</p>
+    <p>核验边界：自 11 月 27 日起 DeepSeek 确已开始在对话中标出 Token 消耗折合金额（目前仍标“免费”）；但截至今日发稿，<b>未见 DeepSeek 官方就正式收费时间表发布公开回应</b>。</p>
+    <div class="links"><a class="ext-link" href="https://x.com/latepostnews/status/2134984771503902798" target="_blank" rel="noopener noreferrer">↗ @latepostnews 官方推文</a></div>
+    <div class="why"><b>怎么读</b>若落地，将是中国头部 C 端 AI 产品首次尝试绕开包月制、直接把算力成本透明化按量计费。</div>
+  </article>
+  <article>
+    <h3>社区反思与记忆研究：CommonTraces 倡议开源 Agent Traces；SQLite 检索再受关注</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>commontraces.org / jonat.li / HN（480 分与 294 分，2026-12-21）；昨日信息流合并</span></div>
+    <figure class="media">
+      <img src="https://commontraces.org/static/card.png?v=5955f6bf85" alt="commontraces 公共领域编码 Agent 日志共享项目" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'">
+      <figcaption>commontraces.org：倡议共享脱敏后的真实 Coding Agent 会话日志</figcaption>
+    </figure>
+    <p><b>开源数据倡议</b>：面对近期闭源厂商限制研究政策，HN 两篇高分帖呼吁「别退订，改为开源脱敏后的 Agent 会话日志（Traces）」，<code>commontraces.org</code> 正式上线收集 CC0 公共领域会话供开源模型训练。安全提示：上传任何日志前必须彻底脱敏 API Key、隐私数据与私有仓库代码（可搭配 <code>skyhook-io/redact</code> 等本地工具辅助审查）。</p>
+    <p><b>记忆研究去重合并</b>：昨日信息流提及的 Hatchery 文章《The Bitter Lesson for Agent Memory》提示，在 DolphinBench 基准上直接用 SQL+FTS5 检索不可变 SQLite 原始日志的准确率与成本显著优于部分提前摘要型记忆中间件；但生产部署仍需自行处理日志膨胀与权限隔离。</p>
+    <div class="links"><a class="ext-link" href="https://commontraces.org/" target="_blank" rel="noopener noreferrer">↗ CommonTraces 官网</a><a class="ext-link" href="https://www.jonat.li/writing/share-your-traces" target="_blank" rel="noopener noreferrer">↗ 倡议原文：share-your-traces</a><a class="ext-link" href="https://github.com/skyhook-io/redact" target="_blank" rel="noopener noreferrer">↗ GitHub：skyhook-io/redact</a></div>
+    <div class="why"><b>怎么读</b>开源社区正把「算力与限制的抱怨」转向更务实的动作——沉淀真实高质量工具调用轨迹。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">④</span><h2>电脑操控Agent</h2></div>
+  <p class="hint">独立追踪 OpenAI Skydive 官方动态、国产模型与开源替代。开源精选 0–3 个，均实核 README、许可、平台、模型与 Key 及费用。</p>
+  <article>
+    <h3>【开源替代 1/3】Open Skydive（Valen-Team/open-skydive）：三端原生支持 DeepSeek、Qwen Live 与 Ollama</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Valen-Team/open-skydive GitHub（v0.6.3，557★，Apache-2.0，2026-12-21 活跃）</span></div>
+    <p>核心亮点与限制：定位开源跨平台桌面控制，特色是<b>本地语音识别、蓝色虚拟指针预瞄、可证据校验的审批与一键抢控</b>，支持无 API Key 打开离线练习画布与「仅指引不操作」模式。已知坑：macOS arm64 安装包未经过 Apple 公证（首次启动需按文档解除隔离）；Windows/X11 点击时系统指针会短暂移动并在未接管时归位。</p>
+    <p>平台 / 模型与 Key / 费用：支持 <b>macOS（arm64）、Windows、Linux（X11）</b>。模型支持 BYOK 接入 <b>DeepSeek</b>（<code>DEEPSEEK_API_KEY</code>，默认 <code>deepseek-flash</code>）、<b>Qwen Live</b>（Windows，<code>DASHSCOPE_API_KEY</code>）、OpenAI/Gemini 或<b>本地 Ollama / LM Studio</b>（免 Key）。软件开源免费（Apache-2.0）；本地模型 $0（自担硬件），云端 API 按服务商计费（具体单价未知）。</p>
+    <div class="links"><a class="ext-link" href="https://github.com/Valen-Team/open-skydive" target="_blank" rel="noopener noreferrer">↗ GitHub：Valen-Team/open-skydive</a></div>
+    <div class="why"><b>怎么读</b>目前对国产模型（DeepSeek / Qwen Live）和本地 Ollama 兼容说明最清晰、安全审批节奏最克制的跨端替代之一。</div>
+  </article>
+  <article>
+    <h3>【开源替代 2/3】AnyDive（jd-opensource/AnyDive）：京东开源统一电脑+手机+机器人语音控制框架</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>jd-opensource/AnyDive GitHub（692★，Apache-2.0，2026-12-21 活跃）</span></div>
+    <p>核心亮点与限制：由京东 Joy Future Academy 开源，将电脑操控（CUA）与机器人操控（RUA，兼容 LIBERO/RoboDojo/ROSWorld）统一到同一框架；重点解决打断体验——<b>本地检测到人声即挂起下一步输入、打断打字时追踪已发字符、支持插入只读提问后继续原任务</b>。已知限制：各桌面与移动端目前均标 <b>Preview 预览版</b>，仿真机器人环境需 Linux 主机。</p>
+    <p>平台 / 模型与 Key / 费用：提供 <b>macOS arm64（preview.5）、Windows x64（preview.4）、Android（preview.1）</b>及 Linux 仿真。视觉与语音模型分开配置，视觉需支持图像输入与工具调用的 OpenAI 兼容端点（需自备 API Key，可不开启语音改用文字）。软件开源免费（Apache-2.0）；模型费用自理（具体未知）。</p>
+    <div class="links"><a class="ext-link" href="https://github.com/jd-opensource/AnyDive" target="_blank" rel="noopener noreferrer">↗ GitHub：jd-opensource/AnyDive</a></div>
+    <div class="why"><b>怎么读</b>「说话即挂起下一步输入 + 打断追踪已键入字符」是日常真正敢开电脑操控的细节痛点，工程切入点很扎实。</div>
+  </article>
+  <article>
+    <h3>【开源替代 3/3】MiniSkydive（MiG-NJU/MiniSkydive）：南大开源四端全双工操控 + Skydive-Arena 基准</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>MiG-NJU/MiniSkydive GitHub（488★，Apache-2.0，2026-12-21 活跃）</span></div>
+    <p>核心亮点与限制：南京大学 MiG 团队出品，主打全双工「边听边执行、随时打断」，引入跨应用按时间范围回溯的「计算机记忆」，并开源了 13 项实时交互基准 <b>Skydive-Arena</b>。已知限制：X 帖热传的「响应快至 320 ms」属社媒/实验口径，真实端到端延迟取决于网络与云端模型；同样依赖外部 API 与本地权限授权。</p>
+    <p>平台 / 模型与 Key / 费用：覆盖 <b>macOS 14+（arm64）、Windows 10/11 x64、Linux x86_64、Android（APK/ADB）</b>，另附 MCP/Skill 插件。支持 OpenAI Realtime WebSocket 或 HTTP 兼容视觉模型（文档基准使用 <code>DeepSeek-V4.1-Flash</code> 等），需自备 URL、模型名与 API Token。软件开源免费（Apache-2.0）；模型 API 费用另算（具体未知）。</p>
+    <div class="links"><a class="ext-link" href="https://github.com/MiG-NJU/MiniSkydive" target="_blank" rel="noopener noreferrer">↗ GitHub：MiG-NJU/MiniSkydive</a></div>
+    <div class="why"><b>怎么读</b>学术团队补上了「实时动态桌面评测基准」这一短板，比单纯演示视频更有参考价值。</div>
+  </article>
+  <article>
+    <h3>生态速记与安全提醒：NOCA 升至 6.3K★（无新版本）；警惕绕过检测类工具风险</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>GitHub 仓库元数据与 Releases 核验（2026-12-22）</span></div>
+    <p>去重备注：<code>NVIDIA/NOCA</code> 星标由昨日约 2.5K 升至 <b>6,295★</b>，但 Releases 仍为 <code>v0.0.1</code>（12-16 发布），无实质新版本；昨日已详录的 <code>DeskDive</code>（4,973★）、<code>Freefall</code>（38.5K★）与 <code>DroidPod</code> 今日不重复计新增。另记持续观察项：<code>netease-youdao/LobsterAI</code>（6,813★，MIT）、<code>vercel-labs/agent-desktop</code>（29.4K★，Apache-2.0）。</p>
+    <p>风险提醒：新出现的 <code>tu95/Skypro</code>（309★，MIT，Apple Silicon 内核虚拟 HID，宣称防目标 App 检测 AI 点击）与 <code>qybaihe/skyphone</code>（359★，无明确开源许可，将安卓投屏给 ChatGPT Skydive）涉及规避风控检测或第三方登录态投屏，存在账号风控与安全边界风险，<b>仅作观察索引、不作推荐</b>。</p>
+    <div class="links"><a class="ext-link" href="https://github.com/NVIDIA/NOCA" target="_blank" rel="noopener noreferrer">↗ GitHub：NVIDIA/NOCA</a><a class="ext-link" href="https://github.com/tu95/Skypro" target="_blank" rel="noopener noreferrer">↗ GitHub：tu95/Skypro（风险观察）</a></div>
+    <div class="why"><b>怎么读</b>防检测工具本质上是在削弱平台区分人机操作的能力，普通用户日常使用反而应优先选带清晰确认门禁的方案。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">⑤</span><h2>中国经济与化债</h2></div>
+  <p class="hint">严格按「政策信号 → 数据 → 市场与外部」排列，末尾固定附【化债专栏小结】。</p>
+  <article>
+    <h3>【政策信号】12 月 LPR 报价维持不变，连续 19 个月“按兵不动”平稳收官</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>全国银行间同业拆借中心 / 央视 / 东方财富（2026-12-21）</span></div>
+    <p>中国人民银行授权全国银行间同业拆借中心公布，2026 年 12 月 21 日贷款市场报价利率（LPR）：<b>1 年期为 3.0%</b>，<b>5 年期以上为 3.5%</b>，均与上月持平，至此已连续 19 个月按兵不动，2026 年全年 LPR 以平稳收官。</p>
+    <p>分析机构普遍指出，主要政策利率保持稳定、银行净息差持续承压，叠加年末宏观基本面保持平稳，是本月报价未做调整的主因。</p>
+    <div class="links"><a class="ext-link" href="https://www.pbc.gov.cn/" target="_blank" rel="noopener noreferrer">↗ 中国人民银行官网</a></div>
+    <div class="why"><b>怎么读</b>确认了年末信贷定价锚不变，后续降息窗口需观察明年一季度物价、社融与银行负债成本变化。</div>
+  </article>
+  <article>
+    <h3>【政策信号】核查“北京楼市新政”说法：21 日无新单行调控，系延续新模式框架解读</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>北京市住建委 / 新京报 / 多源财经核验（2026-12-21）</span></div>
+    <p>昨日部分港股地产服务股异动（如远洋服务早盘涨约 10%）并伴随“北京楼市新政”标题传播。经核查，<b>12 月 21 日北京并未出台新的独立单行楼市调控文件</b>；市场情绪主要承接中央经济工作会议及中央财办 20 日解读——将“构建房地产发展新模式”（项目公司制、主办银行制、现房销售制）首次纳入“推动经济转型发展”板块。</p>
+    <p>北京目前仍执行前期已落地的优化政策（如非京籍五环内社保满 2 年/五环外满 1 年、商贷利率不区分首二套等），请勿把盘面解读误作新出台救市细则。</p>
+    <div class="links"><a class="ext-link" href="https://www.beijing.gov.cn/" target="_blank" rel="noopener noreferrer">↗ 北京市人民政府官网</a></div>
+    <div class="why"><b>怎么读</b>先辨真伪再看行情，避免把政策吹风或旧规重提误读为当日新增刺激。</div>
+  </article>
+  <article>
+    <h3>【数据】海关总署 11 月有色金属分项：精炼铅进口大增、精炼锌出口显著回落</h3>
+    <div class="src"><span class="tag t-one">单一来源</span><span>上海有色金属网摘录海关总署数据（2026-12-21；未逐项回查海关总署原表）</span></div>
+    <p>据上海有色金属网整理的 11 月分项数据：精炼铅进口同比 <b>+288.90%</b>、氧化铝出口同比 <b>+76.67%</b>、铝合金进口 <b>+40.23%</b>、原铝进口 <b>+29.87%</b>、镍铁进口 <b>+18.89%</b>、精锡出口 <b>+1.32%</b>、精炼锌出口同比 <b>-67.25%</b>。</p>
+    <p>注：单月分项受基数与内外比价窗口波动影响较大，不宜直接外推为全年趋势。</p>
+    <div class="links"><a class="ext-link" href="https://www.customs.gov.cn/" target="_blank" rel="noopener noreferrer">↗ 海关总署官网</a></div>
+    <div class="why"><b>怎么读</b>为上游大宗周期与制造业原料成本提供高频边际观察。</div>
+  </article>
+  <article>
+    <h3>【市场与外部】美众议院 331–0 通过 AI 芯片出口管制法案；汇丰整合恒生投资部门</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Reuters / The Guardian / Bloomberg / Fidelity（2026-12-21）</span></div>
+    <p>继参议院一致通过后，美国众议院 12 月 21 日以 <b>331 票赞成、0 票反对</b>全票通过一揽子 AI 芯片出口管制立法（《出口管制现代化法案》），强化国会审批监督、要求高端芯片防走私追踪机制并施压盟友收紧光刻与维护设备出口，法案现已送交总统签署。</p>
+    <p>港股与金融侧，Reuters 报道汇丰将整合恒生投资部门（收购后首个重大整合步伐）；Bloomberg 称在整体市场放缓背景下，恒生科技指数衍生品成为今年香港期权市场亮点。</p>
+    <div class="links"><a class="ext-link" href="https://www.reuters.com/" target="_blank" rel="noopener noreferrer">↗ Reuters 国际频道</a><a class="ext-link" href="https://www.theguardian.com/" target="_blank" rel="noopener noreferrer">↗ The Guardian 报道</a></div>
+    <div class="why"><b>怎么读</b>两院全票通过意味美国对华高端算力出口管控已形成跨党派硬约束，后续关注白宫签署与细则落地。</div>
+  </article>
+  <article>
+    <h3>【化债专栏小结】今日无新增中央级化债政策公告，地方延续再融资债置换节奏</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>21财经 / 财政部 / 中国人民银行及地方发债公告核查（2026-12-21 至 22）</span></div>
+    <p>截至今日早间，<b>财政部与央行官网无新增特殊再融资债统一发行公告或化债政策新文件</b>。21 财经等主流媒体 12 月 21 日继续跟进中财办「地方隐性债务 2028 年底前清零、融资平台 2027 年 6 月底前退出」的时间节点。</p>
+    <p>地方执行层面，部分省份（如新疆等地）12 月中下旬按计划发行再融资债券以置换存量债务、优化期限结构。另注：X 上热传的“摩根士丹利 2027 中国经济展望”摘述属二手图文转引，未读原报告正文，不作为政策依据。</p>
+    <div class="links"><a class="ext-link" href="https://www.mof.gov.cn/" target="_blank" rel="noopener noreferrer">↗ 财政部官网</a><a class="ext-link" href="https://www.pbc.gov.cn/" target="_blank" rel="noopener noreferrer">↗ 中国人民银行官网</a></div>
+    <div class="why"><b>怎么读</b>节点已划清、中央今日无新动作；接下来盯 2027 年初各省地方债提前批发行节奏与城投退出清单。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">⑥</span><h2>其他值得留的</h2></div>
+  <p class="hint">汇总反腐官方通报（按中管→省管→领域排序）、重大国际与科技公共事件，以及今日 X 巡检附注与关注候选。</p>
+  <article>
+    <h3>【反腐 / 中管干部】易炼红被“双开”、岳普煜被公诉；华侨城原总经理刘凤喜被“双开”</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>中央纪委国家监委 / 最高人民检察院 / 财联社、人民网、联合早报（2026-12-21）</span></div>
+    <p><b>易炼红被“双开”</b>（二十届中央委员、全国人大财经委原副主任委员、浙赣两省原省委书记）：通报指其私阅有严重政治问题书籍、对抗组织审查、助长统计造假、家风不正，并在财政资金扶持、工程承揽及房地产规划调整等事项中受贿巨额财物，被开除党籍和公职、终止二十大代表资格并移送起诉。</p>
+    <p><b>岳普煜被提起公诉</b>（山西省人大常委会原党组成员、副主任）：经最高检指定由江苏省镇江市检察院依法以涉嫌受贿罪、利用影响力受贿罪提起公诉（涉及煤炭资源配置、工程承揽、设备采购及离职后谋利）。</p>
+    <p><b>刘凤喜被“双开”</b>（华侨城集团原党委副书记、总经理）：因盲目投资、致使企业发生系统性塌方式腐败及违规长期开展贸易造成国资重大损失等被开除党籍、政务开除并移送起诉（同日，华侨城原董事长段先念亦被开除党籍）。</p>
+    <div class="links"><a class="ext-link" href="https://www.ccdi.gov.cn/" target="_blank" rel="noopener noreferrer">↗ 中央纪委国家监委网站</a><a class="ext-link" href="https://www.spp.gov.cn/" target="_blank" rel="noopener noreferrer">↗ 最高人民检察院网站</a></div>
+  </article>
+  <article>
+    <h3>【反腐 / 行业领域】中国篮协两人同日接受审查调查：张密、纪泓序</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>国家体育总局官网 / 驻局纪检监察组 / 北京日报（2026-12-21）</span></div>
+    <p>12 月 21 日，国家体育总局官网及驻局纪检监察组通报：中国篮球协会技术部副部长<b>张密</b>涉嫌严重违纪违法、规划与法务部高级专员<b>纪泓序</b>涉嫌严重违法，正接受驻体育总局纪检监察组纪律审查（及）和浙江省衢州市衢江区监委监察调查。</p>
+    <p>注：本栏严格只记录官方通报的程序性结论，<b>剔除 X 帖中未经权威证实的“涉及某归化球员”媒体人传闻</b>，不推测案情。</p>
+    <div class="links"><a class="ext-link" href="https://www.sport.gov.cn/" target="_blank" rel="noopener noreferrer">↗ 国家体育总局官网</a></div>
+  </article>
+  <article>
+    <h3>【航天与国际】SpaceX 星舰第 16 飞成功捕获助推器；美中东东欧与关税多线动态</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Reuters / CTV / TradingView / Elon Musk 官方推文（2026-12-21）</span></div>
+    <p><b>SpaceX Starship Flight 16</b>：自得州星舰基地升空并搭载 24 颗下一代 Starlink V3 卫星，Super Heavy 一级助推器成功折返并被发射塔“筷子”机械臂捕获（一雪 Flight 15 落海前耻）；飞船按约 22 小时轨迹计划尝试首次上面级捕获回收。</p>
+    <p><b>国际与美国政策</b>：黑海无人机袭击升级，北约盟国向罗马尼亚部署反无人机力量；科威特军方称正应对敌对无人机与导弹威胁；特朗普宣布对美国无烟煤进口征收 <b>100% 关税</b>；美众议院通过禁止战争与恐怖主义相关预测市场的法案；Reuters 另报 SpaceX 与特朗普启动向美国儿童投资账户（Trump Accounts）分发股票。</p>
+    <div class="links"><a class="ext-link" href="https://x.com/elonmusk/status/2135124215925707195" target="_blank" rel="noopener noreferrer">↗ Elon Musk 官推：捕获助推器</a><a class="ext-link" href="https://www.reuters.com/" target="_blank" rel="noopener noreferrer">↗ Reuters 国际频道</a></div>
+  </article>
+  <article>
+    <h3>【公共政策】中国近千所高校推广实名白名单「国际学术资源访问通道」</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>BBC 中文 / 联合早报 / 星岛头条 / 维基百科词条（2026-12-21 交叉核实）</span></div>
+    <p>由教育部 CERNET 统一建设（入口 <code>scholar.edu.cn</code>），自 2026 年春试点并逐步铺开，截至年底已接入近千所高校。师生在校园网环境下经实名认证与专用浏览器，可访问约 90 个科研白名单站点（含 Google Scholar、GitHub、Hugging Face、Gmail 及部分过滤后的维基百科等）。</p>
+    <p>边界说明：全程采用白名单反向代理并留存访问日志，仅限教学科研用途，严禁用于娱乐或非科研外网，<b>并非“全面放开外网”</b>。</p>
+    <div class="links"><a class="ext-link" href="https://x.com/bbcchinese/status/2134974673465008495" target="_blank" rel="noopener noreferrer">↗ BBC 中文官方推文</a></div>
+    <div class="why"><b>怎么读</b>客观理解成「可控合规的科研专网通道」，避免被情绪化标题误导。</div>
+  </article>
+  <div class="grid">
+    <div class="mini"><h4>X 巡检趋势词</h4><p>美国区趋势：#TheFive、Kuwait、#NEPats、Lauren Boebert（Cameo, Resigned）；直播焦点：SpaceX Starship Flight 16（+148.8万）、Reuters 霍尔木兹海峡航运（+3.2万）。未见中国区趋势词。</p></div>
+    <div class="mini"><h4>检索范围与限流说明</h4><p>复用 @zh_micky 登录态，巡检「为你推荐」「正在关注」与 AI/科技/商业 3 个 Topic 及 13 组站内最新搜索，结束后已保留 x.com/home。GitHub Search API 触发 403 限流，已改直连仓库 API/README、HN 与搜索补核；已与 12-21 下午 free-feed 记录去重。</p></div>
+    <div class="mini"><h4>垃圾与谣言剔除</h4><p>全程只读零互动。剔除 VeniceAI 等广告卡片、节点代理教程（ur.io / free-home-line / altare.gg / cf-node-launcher）、强拉新邀请（Hey Momo）、需付费 $10 绑卡的推广帖、仿冒号 @0penBot，以及未经权威证实的篮协球员传闻。</p></div>
+  </div>
+  <article class="">
+    <ul class="plain">
+      <li>关注候选 1：@ClaudeDevs — Anthropic 官方开发者账号，一手发布 Claude Code 更新与节日 2× 额度活动。（确认后才关注）</li>
+      <li>关注候选 2：@OpenAIDevs — OpenAI 官方开发者账号，一手跟进 GPT-Ada、Voyager 及安全披露。（确认后才关注）</li>
+      <li>关注候选 3：@NVIDIAAI — NVIDIA 官方 AI 账号，直接跟踪 NOCA 等开源安全与电脑操控框架。（已关注 @Alibaba_Qwen、@Weixin_WeChat、@latepostnews，不再重复推荐。）</li>
+    </ul>
+  </article>
+</section>
+
+<footer>
+  <p><b>来源</b>：官方与一手来源：Anthropic（Opus/Sonnet 5.6、Holiday 2026 额度公告、14 天限速试点、宪法 v2、Claude Code CHANGELOG）、OpenAI（Voyager、GPT-Ada、GPT-6.2 Cyber）、Google Antigravity、Meta Muse、Keenable 官方定价文档、Lightning AI、Capy.ai、中央纪委国家监委、最高人民检察院、国家体育总局、中国人民银行、财政部、海关总署、北京市政府、Open Skydive / AnyDive / MiniSkydive / NVIDIA/NOCA / Lightpanda / NoModem / n8n Werk / SkillSpector GitHub 仓库。独立核查与媒体：JFrog Security Research、Hacker News、CommonTraces、晚点 LatePost、Reuters、Bloomberg、The Guardian、BBC 中文、联合早报、21财经、上海有色金属网、X 时间线与站内最新搜索。</p>
+  <p class="note">标签含义：<span class="tag t-ok">已核实</span> 官方或多源一致；<span class="tag t-one">单一来源</span> 只有一家或一位作者；<span class="tag t-unk">未独立核实</span> 仅为社交平台说法。本简报为公开信息整理，不构成投资建议。生成于 2026-12-22 08:25（北京时间）。</p>
+</footer>
+
+</div>
+</body>
+</html>

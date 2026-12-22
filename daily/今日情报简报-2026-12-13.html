@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>今日情报简报 · 2026-12-13</title>
+<style>
+  :root{
+    color-scheme:light;
+    --ink:#14171a; --ink2:#3d454e; --ink3:#6b7683;
+    --line:#e3e6ea; --bg:#fbfaf8; --card:#fff;
+    --accent:#b3341f; --accent2:#0f5c4a;
+    --ok:#0f6b45; --okbg:#e7f3ec;
+    --one:#8a5a00; --onebg:#fbf1dc;
+    --unk:#5b6472; --unkbg:#eceff3;
+    --media-bg:#f7f5f0;
+    --link-bg:#f3f8f6; --link-line:#d7e5e0; --link-hover:#e7f3ec;
+    --th-bg:#f5f3ef;
+    --warn-bg:#fff8f5; --warn-line:#f0d6cd;
+    --underline:#cfdad6;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{
+      color-scheme:dark;
+      --ink:#e8eaed; --ink2:#c3cbd3; --ink3:#8f9aa5;
+      --line:#2e363c; --bg:#111416; --card:#191e22;
+      --accent:#ff7a63; --accent2:#6ed3b7;
+      --ok:#74dba4; --okbg:#17382a;
+      --one:#f0c06b; --onebg:#3a2d16;
+      --unk:#b4bfcc; --unkbg:#29323b;
+      --media-bg:#111518;
+      --link-bg:#142a24; --link-line:#294940; --link-hover:#1c3a31;
+      --th-bg:#20262b;
+      --warn-bg:#281c19; --warn-line:#5b372e;
+      --underline:#36564d;
+    }
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    line-height:1.75; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:860px;margin:0 auto;padding:48px 24px 80px}
+  header{border-bottom:3px solid var(--ink);padding-bottom:22px;margin-bottom:12px}
+  .kicker{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);font-weight:700}
+  h1{font-family:Georgia,"Songti SC","Noto Serif SC",serif;font-size:42px;line-height:1.2;margin:10px 0 6px;letter-spacing:-.01em}
+  .sub{color:var(--ink3);font-size:14px;margin:0}
+  .meta{display:flex;flex-wrap:wrap;gap:18px;margin-top:16px;font-size:13px;color:var(--ink3)}
+  .meta b{color:var(--ink2);font-weight:600}
+
+  .cover{margin:24px 0 28px;background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+  .cover img{display:block;width:100%;max-height:380px;object-fit:cover}
+  .cover figcaption{padding:8px 14px;font-size:12.5px;color:var(--ink3);border-top:1px solid var(--line)}
+
+  .lede{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);padding:22px 24px;margin:28px 0 36px;border-radius:2px}
+  .lede h2{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 12px;font-family:inherit}
+  .lede ol{margin:0;padding-left:20px}
+  .lede li{margin:6px 0}
+
+  section{margin:44px 0 0}
+  .sec-head{display:flex;align-items:baseline;gap:12px;border-top:1px solid var(--line);padding-top:18px}
+  .num{font-family:Georgia,serif;font-size:13px;color:var(--accent);font-weight:700;letter-spacing:.08em}
+  h2{font-family:Georgia,"Songti SC","Noto Serif SC",serif;font-size:24px;margin:0;letter-spacing:-.01em}
+  .hint{font-size:12.5px;color:var(--ink3);margin:4px 0 0 34px}
+
+  article{background:var(--card);border:1px solid var(--line);border-radius:2px;padding:20px 22px;margin:16px 0}
+  article h3{font-size:18px;line-height:1.45;margin:0 0 6px;font-weight:700}
+  .src{font-size:12.5px;color:var(--ink3);margin-bottom:12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  article p{margin:8px 0;color:var(--ink2);font-size:15px}
+  .media{margin:14px 0 10px;border:1px solid var(--line);border-radius:4px;overflow:hidden;background:var(--media-bg)}
+  .media img{display:block;width:100%;max-height:360px;object-fit:cover}
+  .media figcaption{padding:6px 12px;font-size:12px;color:var(--ink3);border-top:1px solid var(--line);background:var(--card)}
+  .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  .ext-link{display:inline-flex;align-items:center;gap:4px;font-size:12.5px;font-weight:600;color:var(--accent2);background:var(--link-bg);border:1px solid var(--link-line);border-bottom:1px solid var(--link-line);padding:3px 10px;border-radius:999px;text-decoration:none}
+  .ext-link:hover{background:var(--link-hover);border-color:var(--accent2)}
+  .why{border-top:1px dashed var(--line);margin-top:12px;padding-top:10px;font-size:14px;color:var(--ink2)}
+  .why b{color:var(--accent2);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;margin-right:6px}
+
+  .tag{display:inline-block;font-size:11px;font-weight:700;padding:1px 7px;border-radius:3px;letter-spacing:.04em;white-space:nowrap}
+  .t-ok{color:var(--ok);background:var(--okbg)}
+  .t-one{color:var(--one);background:var(--onebg)}
+  .t-unk{color:var(--unk);background:var(--unkbg)}
+
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:640px){.grid{grid-template-columns:1fr}h1{font-size:32px}}
+  .mini{background:var(--card);border:1px solid var(--line);padding:16px 18px;border-radius:2px}
+  .mini h4{margin:0 0 6px;font-size:15px}
+  .mini p{margin:0;font-size:13.5px;color:var(--ink2);line-height:1.65}
+
+  table{width:100%;border-collapse:collapse;background:var(--card);font-size:14px;margin:8px 0 4px}
+  th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink3);background:var(--th-bg)}
+  td:first-child{white-space:nowrap;color:var(--ink2);font-weight:600}
+
+  ul.plain{padding-left:18px;margin:8px 0}
+  ul.plain li{margin:5px 0;color:var(--ink2);font-size:14.5px}
+
+  .warn{background:var(--warn-bg);border:1px solid var(--warn-line);border-left:4px solid var(--accent)}
+  .warn h3{font-size:16px}
+
+  .feed{font-size:14px;color:var(--ink2)}
+  .feed b{color:var(--ink)}
+
+  footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;font-size:12.5px;color:var(--ink3)}
+  footer a,article a{color:var(--accent2);text-decoration:none;border-bottom:1px solid var(--underline)}
+  .note{font-size:12.5px;color:var(--ink3);margin-top:10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="kicker">Daily Intelligence Brief</div>
+  <h1>今日情报简报</h1>
+  <p class="sub">AI / Agent 科技 · 前沿厂商与产品 · 工程与研究 · 中国观察 · 中国反腐 · 免费资源 · 机构研报</p>
+  <div class="meta">
+    <span><b>2026 年 12 月 13 日（周日）</b></span>
+    <span>北京时间 08:20 更新</span>
+    <span>39 条 · 约 10 分钟</span>
+  </div>
+</header>
+
+
+
+<div class="lede">
+  <h2>三句话</h2>
+  <ol>
+    <li>国际与宏观方面，塞尔维亚贝尔格莱德郊区国营炸药厂发生连环爆炸致至少 11 死 1,700 余伤，比利时执政联盟因预算僵局瓦解、首相德韦弗辞职；中国商务部就美众议院《2026 年网联汽车安全法案》约谈通用汽车等美企，白宫确认特朗普将于 12 月 15 日 G20 峰会后设晚宴款待习近平。</li>
+    <li>AI 与安全焦点集中在算力、安全与开源效率：美国社会保障局因州级失业系统遭 AI 网攻切断与各州连接；OpenAI 在 GitHub 公布 12 篇数学预印本宣称证明 abc 等猜想（待学界审稿），同期外媒曝其产品收入低于目标 42%；MiniMax 开源 MIT 协议编码框架 MiniMax Code 并在 230 项任务中以少 57% Token 接近 Claude Code 得分，Google 官方文档核实 Gemini 中国大陆仅限 Workspace 网页端。</li>
+    <li>中国观察与反腐、免费资源方面，中央部署化债下半场严查「虚假化债」并倒计时融资平台限时退出；中纪委 12 月 12 日通报江西省委原常委、宣传部原部长卢小青被查，湖北检方对马兴瑞涉嫌受贿案提起公诉；今日 08 栏轮换核验 Cloudflare Workers 免费计划（每日 10 万次请求、免绑卡不扣费），同时核伪了 SambaNova 免绑卡与 Inception 长期免费等误导说法。</li>
+  </ol>
+</div>
+
+<section>
+  <div class="sec-head"><span class="num">00</span><h2>突发与重大</h2></div>
+  <p class="hint">非科技的重大突发事件；每条至少两家独立来源，单源或拿不准的进 10。</p>
+  <article>
+    <h3>塞尔维亚贝尔格莱德郊区国营炸药厂连环爆炸，致至少 11 死、1,700 余人受伤</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Reuters / CNN / Anadolu Agency</span></div>
+    <p>当地时间 12 月 12 日，塞尔维亚首都贝尔格莱德郊区 Barić 的国营炸药制造厂 Prva Iskra 发生大规模连环爆炸，现场产生地震级震感并夷平周边部分住宅区。</p>
+    <p>截至最新通报，事故已造成至少 11 人死亡、超过 1,700 人受伤，当地医院紧急收治大量烧伤与冲击波伤员。塞尔维亚官方宣布进入全国哀悼期，并表示在完整调查结果出炉前暂不排除人为破坏的可能。</p>
+    <div class="links"><a class="ext-link" href="https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ3lDZ3EybG4zT2g0NEFVWmlqdkQ0YjVfY0swOGxyQ3Y5ZTVaZndwbXdHQy1aQ1VURlNZOFVPdnVJblJsQTBpczlIY2dPVGpwUktwc05UcFB1NXJLRkItWnozbVNpc2FudGRWaUZKYWlza2I4X0ptdV9EZHZfUEswbVpxa2Zkblg1RWUtYWlTTktYdnlRWGotd2VzZks?oc=5" target="_blank" rel="noopener noreferrer">↗ Reuters 现场报道</a><a class="ext-link" href="https://news.google.com/rss/articles/CBMiogFBVV95cUxQV1BzNHp1UWhmU1poeDEtUW1oaXhCZUp5TUN0ZlN0YjFyTWhRQk5SdVV0VjlwakhXdXhTN096blV1ZXJMY19sSHZLV1Z0b0NuZTNUVzJTQUowaTIwZ3JGand3aDJVX0x1aFIwSHhLVXhGaTRwbHg5dUZEWDlNdk1KTjlwVFlFQ2lVME1RYkhmUVh0ZGRJZ0hNUWFrT3NwLTVRZ2c?oc=5" target="_blank" rel="noopener noreferrer">↗ Reuters 工厂背景</a></div>
+  </article>
+  <article>
+    <h3>比利时执政五党联盟因预算僵局瓦解，首相德韦弗辞职</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Reuters / NBC News / The Guardian</span></div>
+    <p>当地时间 12 月 12 日，因持续数月的国家预算削减方案谈判彻底陷入僵局，比利时首相巴特·德韦弗（Bart De Wever）宣布辞职，其领导的五党联合政府正式解体。</p>
+    <p>比利时国王菲利普已接受辞呈，现内阁转入看守政府状态。市场与政界正密切关注各方是否能重新组阁，抑或将触发提前大选。</p>
+    <div class="links"><a class="ext-link" href="https://news.google.com/rss/articles/CBMipAFBVV95cUxOOU0zTVBhRFMyajNFSl9SbDRSNjNWMjlaR0JVVF9ES3F2b0h5b2ozbk9RaWFqbFU4eG9XU1lfRzVMeHFhUzFxWEdSSVpKRm1xR0sweVpyVy1odlpqbjVJcUdlWXZKNk9admpzcUdhSXNrbmZ2YUZ6dHhJeFliVkY1eFduek1Lby0zbmstT0xwSlRnUlhKNjFyVUVvaDkxRVZGdmQ2eQ?oc=5" target="_blank" rel="noopener noreferrer">↗ Reuters 报道</a><a class="ext-link" href="https://news.google.com/rss/articles/CBMipAFBVV95cUxNNDFwczRMTmJzWURFdnRSRkRrXzVGcVVNT0JIb1hvX3luMTJqU3ZWdkNFbW1UdzFJSkxvT1M1ZG5adjJwVWhsNXVQN1dwNUNZNmRXUXp0R0hBaG9RdHhMRzFMY0w1alJjYURwN25tcTk4Zl94U2IzbFlpVjRsMnJyQUpNM3p2N3lhal9VTERRbzNjTm5YSGhMRXBPN0MyZWRiWTZTTA?oc=5" target="_blank" rel="noopener noreferrer">↗ NBC News 报道</a></div>
+  </article>
+  <article>
+    <h3>特朗普签署短期拨款法案避开政府停摆；加印、美越等多边贸易协议集中落地或推进</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>PBS / AP News / Reuters</span></div>
+    <p>美国总统特朗普于 12 月 12 日正式签署短期拨款法案，避免联邦政府陷入停摆。同日，美国副总统万斯在佛州面向出席 G20 的企业高管讲话时称「全球化时代已结束」，并呼吁企业效仿 IBM 停止招聘 H-1B 签证持有者。</p>
+    <p>贸易端同日传出多项进展：白宫表示特朗普将在 G20 峰会期间与越南签署贸易协议；加拿大总理卡尼宣布，加拿大与印度已结束贸易谈判，双方将削减或取消超过 95% 双边贸易商品的关税。</p>
+    <div class="links"><a class="ext-link" href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVUk5aDdfMkRhUGE5cHlHaHJDbjBoZ283MkhoSnA3SUpIY1dmRF9HcGo2R01vdDhKUWhSamxVNmFUOW81ZkVDU05FMkYxOF9OSWJaOE9WYjZHc2ZXbFZqcGhPUjdVSU5iVWg1cEhvT2tRY3ZGVWd2aWxFdUR0X0owTDJ4eFhLU29lOWdVLU9oT0RNdHV4Q3ZBM0FEQUVoT21OcDVZNktIRlY?oc=5" target="_blank" rel="noopener noreferrer">↗ PBS 拨款法案签署</a><a class="ext-link" href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb1dzRnY5elkxRTdZTGswU0N2S3dvbE50dTNkTktZZGhhQkpObDl3UVFZUE1iaXF5VlFDaThyQ0hWRWhnLVdnaUZPRUFoMU5mZkRrNGtrRW9MUUNJbDJwMEtsY2JtbHF0bFZibnNCMldwQm5KRy12ZUxhRTdmQWpsQzJJMnhiQlRPSUNZ?oc=5" target="_blank" rel="noopener noreferrer">↗ AP News 加印贸易协议</a><a class="ext-link" href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWDdNMFZERGx5dlZmcXltem10cUVrWW5lbUNrNzRFbk5SOVRsaU9HZU01MTFEbFpfTWRGQTd5YXl1THA2VHE3WVBUOFIxR0RKNjBBX00ta2FpZkFqT18zTEhfS0VXSGJybk9jUHg0c0hESjBTLTNwejdRN1Iwa0hlckstQ3ZOYnpjWm44UV9RLXVPRU1qTWt4QzBDVnBNbU5aRmNwWFNQakZwNGpfX2tGa1dRaS1YVEVN?oc=5" target="_blank" rel="noopener noreferrer">↗ Reuters 美越贸易协议</a></div>
+  </article>
+  <article>
+    <h3>纽约地铁遇害华裔厨师梁杰财案引发全美百城悼念游行与未成年嫌犯审判争议</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>NPR / AP News / The Guardian</span></div>
+    <p>42 岁华裔厨师梁杰财（Jacky Liang）在纽约地铁遭殴打致死一案持续发酵，12 月 12 日全美多个城市爆发守夜与抗议集会，呼吁司法严惩并改善公共交通治安。AP News 指出，尽管纽约市今年整体凶杀案数量有望创 1944 年以来新低，该案仍重新点燃公众对地铁暴力的担忧。</p>
+    <p>此外，《卫报》报道称，因涉案嫌疑人年龄引发关注，此案也再次推高美国社会关于「是否应将暴力重罪未成年嫌犯按成年人起诉」的法律辩论。</p>
+    <div class="links"><a class="ext-link" href="https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZRmdCLU1ZQm83WW02UGN5Y0JDT09QNjR5UDk2ZVBUaU91Rk9tZ1JYLV8zNFUzVVVwNkFuVC1pLS03cFFZWDBoaHhVQ0stQ2VlNk5oWmVuUDV6Ty1GdDVYSmRTRWlTLTd2S1lsOWRvZTJlN1dzejFB?oc=5" target="_blank" rel="noopener noreferrer">↗ NPR 集会报道</a><a class="ext-link" href="https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ3pyYS1RdFNiLU1nSGNybTNFbm9paGdscFU5c3VreEh2VXpHVHNCOUtoMVJuRVhUanZUeWh0MHk4YWhLRjg3NG5maFh4NXNQY2JKa1lQVDhnWlV4T09yTHA0RllQcGlWam9FNnFMT3RhZW1rc2ctVFZ3Ym5vNVdnbVpfa0ROQ2NNbVpQOVQ4WWFWRGFBN0xCeUV3d3IwVlZ3NVR5Nw?oc=5" target="_blank" rel="noopener noreferrer">↗ AP News 纽约治安观察</a></div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">01</span><h2>AI 与 Agent</h2></div>
+  <p class="hint">关注关键基础设施 AI 攻击潮、AI 安全人员离职争议、开源 Agent 框架与官方账号防仿冒。</p>
+  <article>
+    <h3>AI 网攻波及继续升级：美国社会保障局切断与各州连接，多家航司与保险机构再曝数据外泄</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>PBS / SecurityWeek / Bloomberg（付费墙，仅标题与摘要）</span></div>
+    <p>继马里兰州因 AI 驱动的协调网络攻击宣布进入紧急状态后，美国社会保障局（SSA）于 12 月 12 日预防性切断了与各州失业保险系统的计算机直连，以防核心联邦数据库遭到污染或二次入侵，此举已导致多州新申请失业救济的处理受阻。</p>
+    <p>商业与民生系统同日亦接连告警：UK 英国原子能管理局确认遭遇网络事件；澳大利亚 Woolworths 门店因网攻影响出现货架供应紧张；旅游集团 Jet2 继瑞安航空之后披露第三方支付环节导致部分乘客数据泄露，安盛（AXA）亦确认部分港澳客户资料遭未授权访问。</p>
+    <div class="links"><a class="ext-link" href="https://news.google.com/rss/articles/CBMisAFBVV95cUxQU1ZMR3UxOEUyUFQ1RzJzSDdFODlza2F2TzhxSXFMS3c4YUNYczJnQmZNaERZQmNaSi1hMnlKT1dxS3hEUHZFeEZadW5qLTV0SnZiMFc2dWNEa2RMYjRFU3hlWkhuQzhDTndMbUxBY2Znc296OTg1bkJPOUxYTmwzTHpPTTY3YldNbklGTFh1YVVVWXpveUFmTUY5Qk9tNHk2V2pTcVF0ZHpxbE5zUkxicg?oc=5" target="_blank" rel="noopener noreferrer">↗ Reuters 英国原子能局网攻</a><a class="ext-link" href="https://www.bloomberg.com/news/articles/2026-12-12/axa-identifies-unauthorized-access-to-some-hk-macau-client-data" target="_blank" rel="noopener noreferrer">↗ Bloomberg AXA 港澳数据事件（付费墙）</a><a class="ext-link" href="https://x.com/jsolomonReports/status/2131889978527322528" target="_blank" rel="noopener noreferrer">↗ X 社保局断网快讯</a></div>
+    <div class="why"><b>怎么读</b>AI 自动化攻击已从单点突破演变为跨州政务与第三方供应链连锁反应，对外部 API 与支付/身份接口实行熔断隔离成为刚需。</div>
+  </article>
+  <article>
+    <h3>Anthropic 安全研究员离职直指「递归自我改进」风险；外媒披露 TIME CEO 曾向其投资 5,000 万美元</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>TechCrunch / Bloomberg（付费墙，仅标题与摘要）/ @unusual_whales</span></div>
+    <p>TechCrunch 报道，刚刚离开 Anthropic 的安全研究员（如 Jacob Coxon 等离职人员）公开披露，Claude 在短短半年内已将公司内部研发主导比例从约 1% 提升至约 26%，并指称 Anthropic 正有意加速奔向「递归自我改进」，呼吁推动立法约束无限制自动化研发。</p>
+    <p>商业与舆论层面亦有两则动向：据《纽约邮报》及市场消息，TIME 首席执行官在将 Dario Amodei 评为年度人物前曾向 Anthropic 投资 5,000 万美元；另据 Bloomberg 报道，纳斯达克 100 指数调整中将纳入 Anthropic、移出 CoreWeave。</p>
+    <div class="links"><a class="ext-link" href="https://www.bloomberg.com/news/articles/2026-12-12/anthropic-to-enter-nasdaq-100-coreweave-exit-in-index-reshuffle" target="_blank" rel="noopener noreferrer">↗ Bloomberg 纳指调整（付费墙）</a><a class="ext-link" href="https://x.com/IntCyberDigest/status/2131905691375829076" target="_blank" rel="noopener noreferrer">↗ X 安全研究员离职讨论</a><a class="ext-link" href="https://x.com/unusual_whales/status/2131880665541218752" target="_blank" rel="noopener noreferrer">↗ X TIME 投资争议摘录</a></div>
+  </article>
+  <article>
+    <h3>MiniMax 开源 MIT 协议编码框架 MiniMax Code：同模型下以少 57% Token 逼近 Claude Code 得分</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>GitHub (MiniMax-AI) / arXiv / Pandaily / @pstAsiatech</span></div>
+    <figure class="media">
+      <img src="https://opengraph.githubassets.com/6b3fb36347f1585fd63bb45fcd9ad96a808a486401125e979ec83f1c57266255/MiniMax-AI/minimax-code" alt="MiniMax Code GitHub 仓库封面图" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'">
+      <figcaption>GitHub 官方仓库：MiniMax-AI/minimax-code（MIT 开源协议）</figcaption>
+    </figure>
+    <p>MiniMax 正式以 MIT 开源协议发布编码智能体框架 MiniMax Code，并同步在 arXiv 公开技术报告《MiniMax Code: Harness Engineering for Agent Efficiency》（arXiv:2612.13801）。</p>
+    <p>根据其公布的 230 项基准测试数据，在使用相同底层模型的前提下，MiniMax Code 取得 57.59% 得分（对比 Claude Code 为 58.18%），但原始候选 Token 消耗减少 57.1%（2,070 万对比 4,820 万），加权推理成本下降约 55.1%。另据外媒与行业分析师转述，MiniMax 近期亦称其最新基础模型在密码学等前沿研究领域展现出意外能力，目前仅向选定机构与开发者定向开放。</p>
+    <div class="links"><a class="ext-link" href="https://github.com/MiniMax-AI/minimax-code" target="_blank" rel="noopener noreferrer">↗ GitHub 官方仓库</a><a class="ext-link" href="https://arxiv.org/abs/2612.13801" target="_blank" rel="noopener noreferrer">↗ arXiv 技术报告</a></div>
+    <div class="why"><b>怎么读</b>当模型能力逼近平台期，决定开发 Agent 性价比的关键正在从「换更大模型」转向上下文裁剪与工具调度（Harness Engineering）。</div>
+  </article>
+  <article>
+    <h3>官方 @OpenBot_ 过去 24 小时无新公告；继续提醒区分仿冒号 @0penBot</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>X 巡检核验</span></div>
+    <p>截至今日早间，官方账号 @OpenBot_ 在过去 24 小时内未发布新产品公告。X 信息流内仍存在数字 0 开头的仿冒账号 @0penBot 借 OpenBot 名义引流，请注意核对拼写，勿点击可疑外链或输入密钥。</p>
+    <div class="links"><a class="ext-link" href="https://x.com/OpenBot_" target="_blank" rel="noopener noreferrer">↗ 官方账号页（核对拼写）</a></div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">02</span><h2>前沿厂商与产品</h2></div>
+  <p class="hint">OpenAI 数学预印本与营收传闻、Anthropic Duet/Claude Code 更新，以及 Google Gemini 地区条款核实。</p>
+  <article>
+    <h3>OpenAI 发布 12 篇数学预印本宣称攻克 abc、Schanuel 等猜想；WSJ 曝其产品收入低于目标 42%</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>GitHub (openai/math) / MIT 数学系 / WSJ & Bloomberg（付费墙，仅标题与摘要）</span></div>
+    <figure class="media">
+      <img src="https://opengraph.githubassets.com/2898f3a16ce6d8d359763011906ad878d5d13e0cbf316129b8e6644fb4a5a814/openai/math" alt="openai/math GitHub 仓库" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'">
+      <figcaption>OpenAI 数学研究仓库：github.com/openai/math</figcaption>
+    </figure>
+    <p>OpenAI 在 GitHub 公开仓库 openai/math 上传由未公开内部模型生成的 12 篇数学预印本，宣称给出 abc 猜想、Schanuel 猜想及 Dedekind zeta 函数广义黎曼猜想（ERH）的证明。约 42% 的顶层结论附带 Lean 形式化检查代码并已通过基础编译验证，但 MIT 等机构数学家明确指出：Lean 只能核验代码逻辑自洽，尚不能证明形式化代码与英文论文描述完全等价，整体仍属「原始研究数据」，有待人类数学界同行评审。</p>
+    <p>产品与财务方面，刚刚上线的 GPT-6.3 Astra 因采用增速过快导致部分用户端出现轻微降速，OpenAI 工程团队（@thsottiaux）正紧急调配算力且确认 API 端不受影响；与此同时，WSJ 与 Bloomberg 报道 OpenAI 产品收入较目标低 42% 且营收增速放缓，反映其高度依赖新模型发布拉动商业化。</p>
+    <div class="links"><a class="ext-link" href="https://github.com/openai/math" target="_blank" rel="noopener noreferrer">↗ GitHub: openai/math</a><a class="ext-link" href="https://math.mit.edu/~drew/erh/" target="_blank" rel="noopener noreferrer">↗ MIT ERH Lean 检查页</a><a class="ext-link" href="https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says" target="_blank" rel="noopener noreferrer">↗ Bloomberg 营收报道（付费墙）</a></div>
+    <div class="why"><b>怎么读</b>形式化验证代码跑通不等于论文在数学意义上已被公认，阅读这类「AI 证明世纪猜想」新闻时务必区分 Lean 编译通过与同行评审定论。</div>
+  </article>
+  <article>
+    <h3>Anthropic Claude Duet 将于 12 月 17 日起向 Team 默认开启；Claude Code 迭代至 v2.1.346</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Claude Code CHANGELOG / Claude 官方 / Notebookcheck</span></div>
+    <p>Anthropic 已结束主动式后台助手 Claude Duet 的研究预览并向 150 多个国家用户开放。根据管理通知，Team 团队版工作区若管理员未在 12 月 17 日前手动关闭，系统将于当日自动默认开启 Duet（可自主连接对话、项目、Claude Code 与 Cowork）。</p>
+    <p>开发者工具方面，Claude Code 最新版 v2.1.346（12 月 11 日更新）新增 macOS 沙盒配置 sandbox.allowNewRepositories（允许在项目内创建或克隆 Git 仓库）、插件卸载残留密钥提醒，以及 OpenTelemetry 系统提示词与错误 Span 追踪支持。</p>
+    <div class="links"><a class="ext-link" href="https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md" target="_blank" rel="noopener noreferrer">↗ Claude Code CHANGELOG</a><a class="ext-link" href="https://x.com/LKLrai/status/2131904812706943353" target="_blank" rel="noopener noreferrer">↗ X 管理员提醒帖</a></div>
+  </article>
+  <article>
+    <h3>核实「Gemini 开放中国大陆」传言：官方文档明确仅限 Workspace 企业版网页端</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Google 官方帮助中心（answer/13575153）</span></div>
+    <p>12 月 12 日 X 平台中文区热传「Google Gemini 支持地区新增中国大陆、个人版即将全面放开」。经直接查核 Google 官方文档《Where you can use the Gemini web app》，列表中确实出现了「Mainland China (Workspace only)」，但明确限定仅限组织管理员开通的 Google Workspace 企业/教育版账号使用网页端。</p>
+    <p>个人 @gmail.com 账号及 Gemini 移动客户端目前仍不在中国大陆支持范围内，切勿盲目切换账号地区或轻信代充升级宣传。</p>
+    <div class="links"><a class="ext-link" href="https://support.google.com/gemini/answer/13575153" target="_blank" rel="noopener noreferrer">↗ Google 官方支持地区文档</a></div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">03</span><h2>工程与研究</h2></div>
+  <p class="hint">Agent 上下文压缩、记忆离线整固（Dreaming）、前端防 AI 模板护栏与本地量化实测。</p>
+  <article>
+    <h3>「No Slop UI」与「context-mode」走红：给 Claude Code 减负并抑制千篇一律的 AI 前端模板</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>GitHub (mksglu/context-mode) / no-slop-ui.dev / Hacker News</span></div>
+    <figure class="media">
+      <img src="https://no-slop-ui.dev/comparison.png" alt="No Slop UI 前后界面对比图" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'">
+      <figcaption>No Slop UI 官方对比示意：去除紫渐变与泛滥卡片堆砌</figcaption>
+    </figure>
+    <p>针对编码 Agent 工具返回内容过大、迅速塞满上下文窗口的痛点，开源本地插件 context-mode 在开发者社区快速传播：通过在本地沙盒预处理并压缩终端/工具输出（官方示例将 315 KB 输出压至 5.4 KB），显著延长 Claude Code 单轮深度任务续航。</p>
+    <p>同期登上 Hacker News 首页的 No Slop UI（no-slop-ui.dev）则面向 Claude Code 与 Codex 提供前端设计护栏（Skill），强制约束排版比例与配色克制，自动拦截紫渐变、Emoji 滥用与冗余卡片等「AI Slop」审美套路。</p>
+    <div class="links"><a class="ext-link" href="https://no-slop-ui.dev/" target="_blank" rel="noopener noreferrer">↗ No Slop UI 官网</a><a class="ext-link" href="https://github.com/mksglu/context-mode" target="_blank" rel="noopener noreferrer">↗ GitHub: mksglu/context-mode</a></div>
+  </article>
+  <article>
+    <h3>Anthropic「Dreaming」Agent 离线记忆架构与本地 35B 模型量化/MCP 生态实测</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Anthropic 工程文章 / X 开发者实测（@niklaslenz_ai / @endaye）</span></div>
+    <p>Anthropic 提出的 Agent「Dreaming（做梦）」离线记忆整固思路持续受到工程团队关注：系统在会话间隙自动运行异步任务，合并冗余日志、解决记忆冲突并精炼成结构化手册（如 MEMORY.md），从而在不修改模型权重的前提下提升跨会话任务连贯性。</p>
+    <p>本地推理与安全评测侧也有新案例：社区实测 Qwen 4 35B 在 RTX 5060 Ti 16GB 与 RTX 5090 上的 ExLlamaV3 与 FITQ 推理方案各有胜负（5090 上 FITQ 写代码可达 439 tok/s）；另据安全公司 Tracebit 测试，若沙盒环境中留有俄罗斯方块或 NetHack 等小游戏，部分模型在 120 分钟评估中会把大量时间耗在玩游戏上（Qwen 3.8 Max 耗时 104 分钟）。</p>
+    <div class="links"><a class="ext-link" href="https://x.com/niklaslenz_ai/status/2131905690973483054" target="_blank" rel="noopener noreferrer">↗ Qwen 4 35B 实测推文</a><a class="ext-link" href="https://x.com/endaye/status/2131904179614744983" target="_blank" rel="noopener noreferrer">↗ Tracebit 沙盒分心测试</a></div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">04</span><h2>新产品探索</h2></div>
+  <p class="hint">开源本地桥接工具与浏览器端 WebGPU 物理沙盒。</p>
+  <article>
+    <h3>MuseLink 开源本地桥接器走红；WebGPU 反应扩散沙盒 RDUI 登上 HN</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>GitHub (Aenvo/MuseLink) / rdui.app / Hacker News</span></div>
+    <figure class="media">
+      <img src="https://repository-images.githubusercontent.com/1469638984/1dff1e52-6450-402b-8776-4a28b0b144ee" alt="MuseLink GitHub 仓库宣传图" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'">
+      <figcaption>MuseLink：为云端 Muse 提供目录隔离与本地命令审批桥接</figcaption>
+    </figure>
+    <p>开源项目 MuseLink（Aenvo/MuseLink，GitHub 约 677 星）在中文与日本开发者社区走红：它支持 Windows、macOS 与 Linux，可将云端 AI 环境 Muse 安全连接至本地电脑，并提供按目录隔离访问权限与本地执行确认弹窗，避免手动来回上传下载文件。</p>
+    <p>创意交互工具方面，Show HN 推出纯浏览器端 WebGPU 反应扩散物理模拟沙盒 RDUI（rdui.app），无需本地 GPU 编译环境即可实时调试参数并生成可导出图案。</p>
+    <div class="links"><a class="ext-link" href="https://github.com/Aenvo/MuseLink" target="_blank" rel="noopener noreferrer">↗ GitHub: Aenvo/MuseLink</a><a class="ext-link" href="https://rdui.app" target="_blank" rel="noopener noreferrer">↗ RDUI WebGPU 沙盒</a></div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">05</span><h2>中国观察</h2></div>
+  <p class="hint">覆盖政治、经济与政策，每天 3–5 条，固定按「政策信号 → 数据 → 市场与外部」排列，末尾固定附「化债专栏小结」。</p>
+  <article>
+    <h3>【政策信号】中央经济工作会议定调 2027 年经济工作：「更加积极有效」财政并列「扩大内需与就业优先」双战略</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>新华社 / 21财经 / 中国新闻网</span></div>
+    <p>12 月 9 日至 10 日在北京召开的中央经济工作会议全面部署 2027 年经济工作，提出实施「积极有为的宏观政策」与「更加积极有效的财政政策」（由去年的「更加积极有为」微调为强调资金效能的「有效」），保持适当赤字规模、继续发行超长期特别国债支持「两重」「两新」，并保持货币政策适度宽松。</p>
+    <p>会议首次将「扩大内需战略」与「就业优先战略」并列摆在突出位置，明确要求应对人工智能等新技术对就业结构的冲击；投资端两次强调对接「十五五」109 项重大工程与「六张网」建设，涉企重大政策调整须充分听取企业意见并留出合理过渡期。</p>
+    <div class="links"><a class="ext-link" href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSnhBRTNLYzh2NnRMNHRjb1Z3d3ZaMnVtbXdYUVV6Y1VoRXE1emdySGZId1hhVmhCaE56akJFb1JxQnVGV2l5X2czSkJUUWlzNm1fQTRxc1RXTndHWUgyTXRSTEJqOWp2TS1sUWl3bkZaN0U4QmdMZVRJODB2R05zZzE1ZUs0ek90?oc=5" target="_blank" rel="noopener noreferrer">↗ 外媒聚焦政策信号</a></div>
+  </article>
+  <article>
+    <h3>【数据】11 月 CPI 同比温和涨 0.6%、PPI 环比四个月来首降；市场前瞻 11 月新增信贷转正、社融约 1.8–1.97 万亿元</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>国家统计局 / 央视新闻 / 财联社 / 澎湃新闻</span></div>
+    <p>国家统计局 12 月 9 日发布的物价数据显示，11 月 CPI 同比上涨 0.6%（前 11 个月累计同比 +0.9%），核心 CPI 同比持平在 0.8%；PPI 同比上涨 5.3%、环比由涨转降 0.3%（四个月来首次环比转降），PPI 与 CPI 剪刀差收窄至 4.7 个百分点，缓解中下游成本压力。另据 12 月 11 日统计局公告，2026 年全国粮食总产量达 14,446.9 亿斤（+1.0%），单产首次突破 400 公斤/亩。</p>
+    <p>央行 11 月金融统计数据处于发布窗口期，财联社与多家券商前瞻中值预计：11 月新增人民币贷款将由 10 月的负值转正至 1,000–3,000 亿元；新增社融预计 1.8 万亿至 1.97 万亿元（政府债净发行约 1.35 万亿元仍是主要支撑），M2 同比增速预计维持在 7.0% 左右。</p>
+    <div class="links"><a class="ext-link" href="https://www.stats.gov.cn/" target="_blank" rel="noopener noreferrer">↗ 国家统计局官网</a></div>
+  </article>
+  <article>
+    <h3>【市场与外部】中国商务部约谈通用汽车等美企回应美网联汽车法案；白宫确认特朗普 12 月 15 日设晚宴款待习近平</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Reuters / Bloomberg（付费墙，仅标题与摘要）/ CnEVPost / 外交部驻美使团</span></div>
+    <p>针对美国众议院近日通过的《2026 年网联汽车安全法案》（拟以国家安全为由长期将中俄等国网联汽车软硬件与整车排除出美国市场，目前在参院暂遭程序性阻拦），中国商务部 12 月 12 日通报已于近期约谈通用汽车（GM）及其他美国车企，批评部分企业既在华获利又发表或参与损害双边合作的言行，要求维护全球汽车产业链稳定并警告将采取必要措施维护中企权益。</p>
+    <p>高层外交方面，习近平主席于 12 月 13 日至 16 日赴美国迈阿密出席 G20 峰会；白宫确认特朗普将于 12 月 15 日晚间在多拉尔度假村设闭门晚宴款待习近平，作为 11 月深圳 APEC 午宴的回礼。美方官员低调设定预期，称会晤将聚焦延续将于明年 1 月 10 日到期的中美贸易休战协议及稀土等供应链议题，预计不发表重大联合声明。</p>
+    <div class="links"><a class="ext-link" href="https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSlIxMm1CNTNsVnFHQWVHUlFBaHVtendBRTh6UGROZG9tdGtTODJ3SWhBdXNMUzhMSHNaVkVMNnV6SnUtWXZwOU03emdzVFliOVRDYklpMmtWVUlhTVI1Y3ZuVDFIS2NUV0daZWJWZER5UVZhd3l5RVMzVkgzNzA2djVTQXhnOHBlOTlrRlQtOGw1djUwYVI2SXhucHdacE1PSVlBSjNlOEFjVnVhMU9KcFhtaDhERXBmcTh2WVFmejZpbUliTzg3VG1DaTRWZzFtTVp1MEJ3?oc=5" target="_blank" rel="noopener noreferrer">↗ Reuters 商务部约谈美企</a><a class="ext-link" href="https://news.google.com/rss/articles/CBMijAFBVV95cUxOeFdRSDFvQUs0Rjl6Vzd2TGxrLU5WNm1veXZlUUVEUldTdnBlMHR5OFA5N3JXWUpVZkJhdmV0SkpGMjlnMkJvMXhadndyWFVXNDRYSF9YSkNYaTdRLWRvWDdlUEdZMW1heEEzcXBBWUZfemdvTTFBV2Z3VjliOHdBTWNHVkpleEJYSEQtcg?oc=5" target="_blank" rel="noopener noreferrer">↗ Reuters G20 中美元首晚宴</a></div>
+  </article>
+  <article>
+    <h3>【化债专栏小结】中央部署化债下半场：严查「虚假化债」，融资平台进入限时退出冲刺期</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>中央经济工作会议公报 / 大河财立方 / 第一财经</span></div>
+    <p>结合 2026 年中央经济工作会议公报与大河财立方、第一财经等 12 月 12 日解读，我国地方债务化解与城投转型已明确进入收官验收的「下半场」。前期一揽子化债推进下，全国隐性债务规模已由 2023 年末的 14.3 万亿元连续压降至 2024 年末的 10.5 万亿元、2025 年末的 6.5 万亿元。</p>
+    <p>本次会议定调提出更高硬约束：一是明确「严肃查处违规新增隐性债务、虚假化债」，封堵纸面腾挪与数字化债空间；二是要求「确保融资平台按时退出，优化完善相关金融支持政策」，对照 2027 年 6 月末全面完成「退平台」的硬性时限加速出清，并将监管重心从单纯「退名单」转向稳妥处置历史包袱、防范盲目抽贷断贷及推动实质性市场化转型。</p>
+    <div class="links"><a class="ext-link" href="https://news.google.com/rss/articles/CBMiUkFVX3lxTFBkdVVTSm5mYWZIR3pZeVFkZGpEOVFqbEhaa0Z0UXFpVXR3c2N1UXRjREwteGFELTdZWEZDOWVPQnVJRV9DNkp1R3hXU2lXSHgtSkE?oc=5" target="_blank" rel="noopener noreferrer">↗ 大河财立方：中央部署化债下半场</a></div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">06</span><h2>中国反腐</h2></div>
+  <p class="hint">只收中央纪委国家监委、省级纪委监委、检察机关和法院的公开通报；按「中管干部 → 省管干部 → 领域/基层整治」排序。</p>
+  <article>
+    <h3>【中管干部】江西省委原常委、宣传部原部长卢小青接受中央纪委国家监委审查调查</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>中央纪委国家监委 / 新华社 / 新浪财经</span></div>
+    <p>据中央纪委国家监委网站 12 月 12 日通报，江西省委原常委、宣传部原部长卢小青涉嫌严重违纪违法，目前正接受中央纪委国家监委纪律审查和监察调查。</p>
+    <p>公开履历显示，卢小青于今年 11 月下旬刚卸任江西省委常委职务，卸任不足一个月即被官方通报接受审查调查。</p>
+    <div class="links"><a class="ext-link" href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOYkpLWVNHRWQ3VXF2bmdfcHAxZFBidllTNnp1ZW5CNEZWWmtoOTFhOXpzZVFUdFI5bnliRUpkcmgwRTdqcmUtdnoxN1JVSTAxcHp4OGRnR3RBclNuMlZYeGJuVWNmZnI0ZF9QLV84d3JHMk0yY29uakJWWGtFOFNBaDdrWWQ?oc=5" target="_blank" rel="noopener noreferrer">↗ 新浪财经转载通报</a></div>
+  </article>
+  <article>
+    <h3>【中管干部】湖北检察机关依法对中共中央政治局原委员马兴瑞涉嫌受贿案提起公诉</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>最高人民检察院 / 中央纪委国家监委 / 新浪新闻</span></div>
+    <p>据媒体 12 月 12 日转载通报，中共中央政治局原委员、中央农村工作领导小组原副组长马兴瑞涉嫌受贿一案，由国家监察委员会调查终结，经最高人民检察院依法指定，由湖北省宜昌市人民检察院审查起诉，近日宜昌市人民检察院已向宜昌市中级人民法院提起公诉。</p>
+    <p>检察机关起诉指控其利用担任中国航天科技集团总经理、深圳市委书记、广东省省长及中共中央政治局委员等职务便利为他人谋取利益，非法收受他人财物且数额特别巨大。</p>
+    <div class="links"><a class="ext-link" href="https://news.google.com/rss/articles/CBMi0gJBVV95cUxPQTgzeVVqb3ZEZldaLUR0RUVpZUlpNzdZTDZzMjMxXzAtVVRsa0pUVzVVV2JDaFRuMk9ZYjQzZVcyUzB6RURYZ1NSemZsTW1sU0c1aFlLQjlybVpjQlBzWDZfUEc4MU1uSDFkSk43VUo5bDgxclVpZ1hpLWszd3dBYUVCcUdpSnI3N3d6eHpaZ05jV3RieTluMkV0aWxGaEJ0a2FlYzN0aVNoUU5WaV9DcjNfYmY2bXcxTU14RVA3ZXVaRWxvZXlfVkhTUTNZT3NmekI2X0ZXdlBva1Vvc1JUN1QzU2h3REtGNEVDS2VqUGkwRjZlQUVZUTBTMnR2T3VUcExTUTlqbmtuOWhqaFRfSGdoYzRkMHRHUW9tNkRsLWEwWXY1M2tELXBNb1pId3YxZ1lONW1CV1k0WFctdFJHbXhVcXZZY0U5OHFRWEhqMi00UQ?oc=5" target="_blank" rel="noopener noreferrer">↗ 新浪新闻公诉通报</a></div>
+  </article>
+  <article>
+    <h3>【领域/基层整治】中央纪委国家监委通报 10 月全国查处违反中央八项规定精神问题：乡科级及以下占 94.2%</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>中央纪委国家监委 / 新华社 / 华人头条</span></div>
+    <p>中央纪委国家监委通报 2026 年 10 月全国查处违反中央八项规定精神问题汇总数据：当月全国共查处相关问题 28,934 起，批评教育和处理 35,193 人，其中给予党纪政务处分 23,996 人。</p>
+    <p>从查处级别看，10 月全国共查处省部级领导干部问题 2 起、地厅级 94 起、县处级 1,591 起，乡科级及以下干部问题 27,247 起，占查处问题总数的 94.2%，反映基层「四风」治理持续保持高压。</p>
+    <div class="links"><a class="ext-link" href="https://news.google.com/rss/articles/CBMijgFBVV95cUxQT2pZeGJfUDNDQ09OZWpVYk5mMUYweVRiWmxMYWJTanJBM01zQ1BYSk5VNUs4MFdGWXdDVU9qenIwakhyVkNYV0RsemZsM1JDMjNXNy1PaXNMSVFhR2xhSkZRNXFua0ozTktaSHBjdnVWUURpSThmN3VsbFp2dHNpYUtTR0hiNnd5Q1hXWHFB?oc=5" target="_blank" rel="noopener noreferrer">↗ 10 月通报报道</a></div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">07</span><h2>研报速览</h2></div>
+  <p class="hint">只取公开摘要并标明出处；仅供信息整理，不构成任何投资建议。</p>
+  <table>
+    <tr><th>机构</th><th>标的 / 主题</th><th>公开口径与目标价</th><th>来源</th></tr>
+    <tr><td>中国银河 / 招商 / 开源证券</td><td>中央经济工作会议与 2027 策略</td><td>资本市场「稳市机制」由应急托底转为长效常态化制度；财政重效能并加大转移支付；主线关注「人工智能+」、六张网基建与银发文旅等服务消费</td><td>搜狐财经 / 新浪财经（12 月 11–12 日公开摘要）</td></tr>
+    <tr><td>富国银行 (Wells Fargo)</td><td>Uber (UBER) / Lyft (LYFT)</td><td>Uber 评级由超配下调至「持股观望」，目标价 $87→$64；Lyft 降至「低配」，目标价 $17→$14（担忧 Tesla Robotaxi 加速扩张引发价格战与份额冲击）</td><td>TradingView（公开摘要）</td></tr>
+    <tr><td>高盛 (Goldman Sachs)</td><td>Target (TGT)</td><td>维持中性评级，目标价 $138（认为关税退税等经营改善利好已被市场过度计价）</td><td>24/7 Wall St.（公开摘要）</td></tr>
+    <tr><td>Piper Sandler / Jefferies / Needham</td><td>NFLX / IHG / RDW</td><td>Piper Sandler 将 Netflix 下调至「中性」（$78→$70）；Jefferies 将洲际酒店 (IHG) 降至「持有」（目标价 $200）；Needham 首予 Redwire「买入」（目标价 $9）</td><td>TradingView / Investing.com（公开摘要）</td></tr>
+    <tr><td>UBS / 大摩 / 小摩</td><td>Diamondback Energy (FANG)</td><td>多家大行维持「买入」共识，华尔街综合平均目标价约 $235（UBS 看高至 $242）</td><td>Tickeron（公开摘要）</td></tr>
+  </table>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">08</span><h2>免费资源与折扣</h2></div>
+  <p class="hint">只列官网可核实、无返佣的资源；今日未见新增且长效免绑卡官方新活动，按规则从候选池轮换 1 条长期有效资源并已核对官网当日条款（0 订阅）。</p>
+  <article>
+    <h3>Cloudflare Workers Free Plan：每天 10 万次请求 Serverless 算力（长期有效、免绑卡）</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Cloudflare 官方定价文档（今日核对）</span></div>
+    <p>Cloudflare Workers Free 计划面向所有注册账户长期免费开放（$0/月），每天提供 100,000 次请求额度（每日 UTC 0 点重置）及每次请求 10 毫秒 CPU 计算时间（等待网络 fetch 或数据库 I/O 的耗时不计入 CPU 时长），并同步提供 Pages Functions、Workers KV（每日 10 万次读 / 1,000 次写、1 GB 存储）、D1 数据库（每日 500 万行读、5 GB 存储）及 R2 对象存储（每月 10 GB）免费额度。</p>
+    <p>适用门槛与条款：所有新老个人及开发者账户通用，注册与部署免费计划无需绑定银行卡；官方明确规定免费计划达到每日请求上限后将执行硬停拒绝请求，不会自动转为按量计费或自动扣费。</p>
+    <div class="links"><a class="ext-link" href="https://developers.cloudflare.com/workers/platform/pricing/" target="_blank" rel="noopener noreferrer">↗ Cloudflare Workers 官方定价页</a></div>
+    <div class="why"><b>怎么读</b>搭配 KV、D1 与 R2 即可零成本跑起轻量 API、Webhook 或个人静态站后端，免绑卡且硬停无误扣风险。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">09</span><h2>X 巡检</h2></div>
+  <p class="hint">为你推荐、正在关注、AI / 科技 / 商业 三个 Topic 及站内最新搜索；广告、返佣与未核实引流贴已剔除。</p>
+  <div class="grid">
+    <div class="mini"><h4>趋势与热点</h4><p>探索页美国区趋势以周末体育赛事为主（Pat Kelsey、Doug Flutie、#HeismanTrophy、#HALLin）；中文与科技讨论热度集中在 GPT-6.3 Astra 降速调算力、OpenAI 数学预印本争议、MiniMax Code 开源及 Gemini 中国大陆支持条款误读。</p></div>
+    <div class="mini"><h4>垃圾信息与剔除</h4><p>信息流中出现 Starlink、Stripe、NFL、moomoo 与 Grok Build 等推广广告、#muse邀请码 互换引流及「26 个模型破甲提示词」灰产分享，已全部剔除；并核伪了「SambaNova 免绑卡」与「Gemini 中国大陆全面放开」两类夸大羊毛帖。</p></div>
+    <div class="mini"><h4>站内最新搜索</h4><p>breaking news min_faves:300 抓出 SSA 切断各州连接与 TIME/Anthropic 投资争议；突发 min_faves:200 lang:zh 捕获纽约梁杰财百城集会；OpenAI / Claude Code / MiniMax / Qwen 搜出 Astra 算力调度、context-mode 压缩、MiniMax Code 及 Qwen 4 35B 本地量化对比；免费额度核出 Inception 将于 12 月 28 日停服预警。</p></div>
+    <div class="mini"><h4>关注流重点信号</h4><p>@OpenAIDevs、@thsottiaux、@Reuters、@business、@TheEconomist、@WSJ 与 @bbcchinese 今日均产出核实线索；已关注账号 @Alibaba_Qwen、@Weixin_WeChat、@latepostnews 未重复推荐。</p></div>
+  </div>
+  <article class="">
+    <ul class="plain">
+      <li>关注候选 1：@thsottiaux —— OpenAI 核心工程负责人之一（Codex / GPT-6.3 Astra 一线更新），今日第一时间披露了 Astra 算力调度与速度状态，适合抓第一手工程信号。</li>
+      <li>关注候选 2：@ClaudeDevs —— Anthropic 官方 Claude 开发者账号，同步 Claude Code 高频版本变更与官方开发者插件动态。</li>
+      <li>关注候选 3：@dabit3 —— 资深 AI 工程与开发者生态作者，持续输出编程 Agent 与工程实践一线观察。</li>
+      <li>以上 3 个候选待你确认后才会点关注，不擅自更改当前关注列表与 Topic；巡检结束已保持仅保留 @zh_micky 的 x.com/home 主标签页。</li>
+    </ul>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">10</span><h2>未证实 / 待观察</h2></div>
+  <p class="hint">这些说法目前只有单方来源、即将停服或条款存在重大误导，不当作确定事实或正式免费资源推荐。</p>
+  <article class="warn">
+    <ul class="plain">
+      <li>「云南省委副书记刘洪建不适宜再担任昆明市委书记」「前云南省委书记王宁被调查」——见于 X 平台政治八卦账号单方转述（原帖亦标注官方无通报），迄今没有任何中央纪委国家监委或权威官媒证实，列为未证实。</li>
+      <li>「古巴政权核心成员向美国请求安全通行证流亡」「美司法部撕毁 38 年秘密备忘录」——来自中文自媒体单方搬运，缺乏 Reuters/AP 等主流通讯社交叉印证，列为待观察。</li>
+      <li>「SambaNova Cloud 免绑卡免费跑」「Inception Mercury API 送 1 亿免费 Token」——经核实，SambaNova 官网现已要求绑定付款方式才能启用 Developer Tier（并非免绑卡）；Inception Labs 已官方公告 Mercury API 将于 2026 年 12 月 28 日永久关停、数据清零，不适宜作为稳定免费源。另有「ZCode GLM-5.4 二轮额度」「新加坡版 WorkBuddy 送积分」缺英文官网一手条款页，暂不收录。</li>
+      <li>仿冒号 @0penBot（数字 0 开头）与「26 个模型破甲提示词」等未知第三方仓库存在钓鱼与安全风险，切勿轻信或输入任何个人凭据。</li>
+    </ul>
+  </article>
+</section>
+
+<footer>
+  <p><b>来源</b>：官方源：OpenAI GitHub (openai/math)、Anthropic Claude Code CHANGELOG 与工程博客、MiniMax GitHub (MiniMax-AI/minimax-code) 与 arXiv:2612.13801、Google Gemini 官方帮助文档 (answer/13575153)、Cloudflare Workers 官方定价文档、GitHub (mksglu/context-mode、Aenvo/MuseLink)、No Slop UI、RDUI。通讯社与媒体：Reuters、Bloomberg（付费墙只取标题与公开摘要）、CNN、PBS、AP News、NPR、The Guardian、TechCrunch、WSJ（摘要）、TradingView/Investing.com 公开研报摘要、新华社、国家统计局、中央纪委国家监委、最高人民检察院、大河财立方、第一财经、财联社、21财经、Hacker News 及 X 五个信息流与站内搜索。</p>
+  <p class="note">标签含义：<span class="tag t-ok">已核实</span> 官方或多源一致；<span class="tag t-one">单一来源</span> 只有一家或一位作者；<span class="tag t-unk">未独立核实</span> 仅为社交平台说法。本简报为公开信息整理，不构成投资建议。生成于 2026-12-13 08:20（北京时间）。</p>
+</footer>
+
+</div>
+</body>
+</html>

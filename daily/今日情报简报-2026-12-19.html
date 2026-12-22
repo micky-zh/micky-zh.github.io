@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>今日情报简报 · 2026-12-19</title>
+<style>
+  :root{
+    color-scheme:light;
+    --ink:#14171a; --ink2:#3d454e; --ink3:#6b7683;
+    --line:#e3e6ea; --bg:#fbfaf8; --card:#fff;
+    --accent:#b3341f; --accent2:#0f5c4a;
+    --ok:#0f6b45; --okbg:#e7f3ec;
+    --one:#8a5a00; --onebg:#fbf1dc;
+    --unk:#5b6472; --unkbg:#eceff3;
+    --media-bg:#f7f5f0;
+    --link-bg:#f3f8f6; --link-line:#d7e5e0; --link-hover:#e7f3ec;
+    --th-bg:#f5f3ef;
+    --warn-bg:#fff8f5; --warn-line:#f0d6cd;
+    --underline:#cfdad6;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{
+      color-scheme:dark;
+      --ink:#e8eaed; --ink2:#c3cbd3; --ink3:#8f9aa5;
+      --line:#2e363c; --bg:#111416; --card:#191e22;
+      --accent:#ff7a63; --accent2:#6ed3b7;
+      --ok:#74dba4; --okbg:#17382a;
+      --one:#f0c06b; --onebg:#3a2d16;
+      --unk:#b4bfcc; --unkbg:#29323b;
+      --media-bg:#111518;
+      --link-bg:#142a24; --link-line:#294940; --link-hover:#1c3a31;
+      --th-bg:#20262b;
+      --warn-bg:#281c19; --warn-line:#5b372e;
+      --underline:#36564d;
+    }
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    line-height:1.75; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:860px;margin:0 auto;padding:48px 24px 80px}
+  header{border-bottom:3px solid var(--ink);padding-bottom:22px;margin-bottom:12px}
+  .kicker{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);font-weight:700}
+  h1{font-family:Georgia,"Songti SC","Noto Serif SC",serif;font-size:42px;line-height:1.2;margin:10px 0 6px;letter-spacing:-.01em}
+  .sub{color:var(--ink3);font-size:14px;margin:0}
+  .meta{display:flex;flex-wrap:wrap;gap:18px;margin-top:16px;font-size:13px;color:var(--ink3)}
+  .meta b{color:var(--ink2);font-weight:600}
+
+  .cover{margin:24px 0 28px;background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+  .cover img{display:block;width:100%;max-height:380px;object-fit:cover}
+  .cover figcaption{padding:8px 14px;font-size:12.5px;color:var(--ink3);border-top:1px solid var(--line)}
+
+  .lede{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);padding:22px 24px;margin:28px 0 36px;border-radius:2px}
+  .lede h2{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 12px;font-family:inherit}
+  .lede ol{margin:0;padding-left:20px}
+  .lede li{margin:6px 0}
+
+  section{margin:44px 0 0}
+  .sec-head{display:flex;align-items:baseline;gap:12px;border-top:1px solid var(--line);padding-top:18px}
+  .num{font-family:Georgia,serif;font-size:13px;color:var(--accent);font-weight:700;letter-spacing:.08em}
+  h2{font-family:Georgia,"Songti SC","Noto Serif SC",serif;font-size:24px;margin:0;letter-spacing:-.01em}
+  .hint{font-size:12.5px;color:var(--ink3);margin:4px 0 0 34px}
+
+  article{background:var(--card);border:1px solid var(--line);border-radius:2px;padding:20px 22px;margin:16px 0}
+  article h3{font-size:18px;line-height:1.45;margin:0 0 6px;font-weight:700}
+  .src{font-size:12.5px;color:var(--ink3);margin-bottom:12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  article p{margin:8px 0;color:var(--ink2);font-size:15px}
+  .media{margin:14px 0 10px;border:1px solid var(--line);border-radius:4px;overflow:hidden;background:var(--media-bg)}
+  .media img{display:block;width:100%;max-height:360px;object-fit:cover}
+  .media figcaption{padding:6px 12px;font-size:12px;color:var(--ink3);border-top:1px solid var(--line);background:var(--card)}
+  .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  .ext-link{display:inline-flex;align-items:center;gap:4px;font-size:12.5px;font-weight:600;color:var(--accent2);background:var(--link-bg);border:1px solid var(--link-line);border-bottom:1px solid var(--link-line);padding:3px 10px;border-radius:999px;text-decoration:none}
+  .ext-link:hover{background:var(--link-hover);border-color:var(--accent2)}
+  .why{border-top:1px dashed var(--line);margin-top:12px;padding-top:10px;font-size:14px;color:var(--ink2)}
+  .why b{color:var(--accent2);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;margin-right:6px}
+
+  .tag{display:inline-block;font-size:11px;font-weight:700;padding:1px 7px;border-radius:3px;letter-spacing:.04em;white-space:nowrap}
+  .t-ok{color:var(--ok);background:var(--okbg)}
+  .t-one{color:var(--one);background:var(--onebg)}
+  .t-unk{color:var(--unk);background:var(--unkbg)}
+
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:640px){.grid{grid-template-columns:1fr}h1{font-size:32px}}
+  .mini{background:var(--card);border:1px solid var(--line);padding:16px 18px;border-radius:2px}
+  .mini h4{margin:0 0 6px;font-size:15px}
+  .mini p{margin:0;font-size:13.5px;color:var(--ink2);line-height:1.65}
+
+  table{width:100%;border-collapse:collapse;background:var(--card);font-size:14px;margin:8px 0 4px}
+  th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink3);background:var(--th-bg)}
+  td:first-child{white-space:nowrap;color:var(--ink2);font-weight:600}
+
+  ul.plain{padding-left:18px;margin:8px 0}
+  ul.plain li{margin:5px 0;color:var(--ink2);font-size:14.5px}
+
+  .warn{background:var(--warn-bg);border:1px solid var(--warn-line);border-left:4px solid var(--accent)}
+  .warn h3{font-size:16px}
+
+  .feed{font-size:14px;color:var(--ink2)}
+  .feed b{color:var(--ink)}
+
+  footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;font-size:12.5px;color:var(--ink3)}
+  footer a,article a{color:var(--accent2);text-decoration:none;border-bottom:1px solid var(--underline)}
+  .note{font-size:12.5px;color:var(--ink3);margin-top:10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="kicker">Daily Intelligence Brief</div>
+  <h1>今日情报简报</h1>
+  <p class="sub">AI / Agent 科技 · 前沿厂商与产品 · 工程与研究 · 中国观察 · 中国反腐 · 免费资源 · 机构研报</p>
+  <div class="meta">
+    <span><b>2026 年 12 月 19 日（周六）</b></span>
+    <span>北京时间 08:22 更新</span>
+    <span>24 条 · 约 12 分钟</span>
+  </div>
+</header>
+
+
+
+<div class="lede">
+  <h2>三句话</h2>
+  <ol>
+    <li>美国联邦法院判处 Luigi Mangione 425 个月监禁（35 年多），针对的是其认罪的联邦跟踪致死指控；纽约州级谋杀案仍待审。Google 发布 Gemini Helium，Meta 发布 30B 开放权重模型 Muse Glimmer 1.5，OpenAI 推出 GPT-Live-1.2 实时视频语音。</li>
+    <li>OpenAI 内部研究显示，agent 深度参与研究后，研究员对部分关键决策事后才知情；Anthropic 更新 FlashProve 可验证推理原型，证明吞吐最高提升 30 倍，但仍只覆盖 prefilling。</li>
+    <li>中国观察：国务院常务会议研究预算管理制度改革并听取公立医院改革汇报；前 11 月一般公共预算收入同比增长 4.5%，土地出让收入下降 22.5%；沪指收涨 0.10%，化债专栏今日无新增。反腐通报张灼华、梁潮平、洪少平三人；08 栏轮换 Vercel Hobby。</li>
+  </ol>
+</div>
+
+<section>
+  <div class="sec-head"><span class="num">00</span><h2>突发与重大</h2></div>
+  <p class="hint">非科技重大突发事件；每条至少两家独立来源，单源或拿不准的移入第 10 栏。</p>
+  <article>
+    <h3>美国联邦法院判处 Luigi Mangione 35 年监禁，州级谋杀案仍待审</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Reuters / NPR（TPR 转发，2026-12-18，两家独立报道）</span></div>
+    <p>12 月 18 日，纽约曼哈顿联邦法官 Margaret Garnett 判处 Luigi Mangione 425 个月（35 年以上）联邦监禁。他此前对两项联邦跟踪并致人死亡指控认罪，并承认 2024 年 12 月在曼哈顿街头枪杀 UnitedHealthcare 首席执行官 Brian Thompson。</p>
+    <p>检方此前寻求终身监禁，辩方请求不超过 25 年；法官表示，出于政治或意识形态目的的刺杀不能容忍。他仍面对纽约州一级谋杀和非法持有武器等指控，州案尚未审结，州法院定于 2027 年 2 月 9 日开庭。</p>
+    <div class="links"><a class="ext-link" href="https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/" target="_blank" rel="noopener noreferrer">↗ Reuters：Mangione 被判处 35 年联邦监禁</a><a class="ext-link" href="https://www.tpr.org/criminal-justice/2026-12-18/federal-judge-sentences-luigi-mangione-to-35-years-in-prison" target="_blank" rel="noopener noreferrer">↗ NPR（TPR 转发）：联邦法官判处 Mangione 35 年</a></div>
+    <div class="why"><b>怎么读</b>这里判的是联邦跟踪致死指控，不是州级谋杀罪；州案仍待审理，不能把今天的刑期当作全案终局。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">01</span><h2>AI 与 Agent</h2></div>
+  <p class="hint">平台政策、监管与 AI 公共治理；今日未发现达到核验门槛的新增独立条目。</p>
+  <p class="hint" style="margin-left:34px">今日无新增。</p>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">02</span><h2>前沿厂商与产品</h2></div>
+  <p class="hint">厂商新品与官方工程更新；性能、价格与许可均为官方口径，预览版与企业自测结果不等同于长期可用或独立评测。</p>
+  <article>
+    <h3>Google 发布 Gemini Helium：100 万 token 上下文，主打高频编程与并行子智能体</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Google 官方博客（2026-12-18，价格与性能为官方口径）</span></div>
+    <figure class="media">
+      <img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png" alt="Google 官方博客：Introducing Gemini Helium" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'">
+      <figcaption>Google 官方博客：Gemini Helium（2026-12-18）</figcaption>
+    </figure>
+    <p>Google 12 月 18 日发布 Gemini Helium，面向高频工作负载、编程和并行子智能体，支持 100 万 token 上下文。定价为每百万输入 token 1.50 美元、每百万输出 token 7.50 美元。</p>
+    <p>Google 称，Helium 默认思考档达到 Hydrogen 的最高智能分数，同时输出 token 减少 40% 以上；内部测试中，medium 档部分编程任务成本降低 20% 至 30%，xhigh 档编程回合最快约 2 倍。这些均为厂商自测，并非独立复现。</p>
+    <p>Helium 已上线 Gemini API、AI Studio、Google Antigravity、Gemini for business 和 Gemini 应用；在 AI Mode 中面向 Google AI Pro 与 Ultra 订阅用户开放。</p>
+    <div class="links"><a class="ext-link" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/" target="_blank" rel="noopener noreferrer">↗ Google 官方博客：Introducing Gemini Helium</a></div>
+    <div class="why"><b>怎么读</b>长上下文已成标配，真正要看的是在相近智能水平下 token 用量、延迟和价格能否一起下降；官方跑分需等第三方复测。</div>
+  </article>
+  <article>
+    <h3>Meta 发布 Muse Glimmer 1.5：30B 级开放权重本地模型，Apache 2.0 许可</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Meta 官方研究博客 / Hugging Face 模型卡（2026-12-18，跑分为厂商自测）</span></div>
+    <figure class="media">
+      <img src="https://research.meta.ai/articles/muse-glimmer-1-5/social/muse-glimmer-1-5-social-v2.webp" alt="Meta 官方：Muse Glimmer 1.5——Pushing the Frontier of Local Agentic Models" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'">
+      <figcaption>Meta 官方研究博客：Muse Glimmer 1.5（2026-12-18）</figcaption>
+    </figure>
+    <p>Meta 12 月 18 日发布 Muse Glimmer 1.5，一个约 29.6B 参数的稠密多模态模型，可处理文本、图像和视频输入，以 Apache 2.0 许可开放权重，可在受支持的 Mac 或配单张消费级 GPU 的 PC 上本地运行。</p>
+    <p>模型支持从 low 到 xhigh 的可调推理强度与更长上下文。Meta 称，在 4-bit KV 缓存量化下，32 GB 内存可容纳 100 万 token 上下文；实际可用长度仍取决于显存与运行配置。官方同时提供 Full BF16、INT4、NVFP4 等权重、DFlash-2 投机解码草稿模型和开源本地推理引擎 muse-inference。</p>
+    <p>Meta 官方测试显示，xhigh 推理档在 DeepSWE v1.1 得 74.1 分（1.0 版为 4.4 分），FrontierCode-AA 2.0 为 26.2 分，Terminal-Bench 4.1 为 34.9 分，OSWorld v2.1 为 32.1 分。表格对比了 Qwen 等模型，但均为 Meta 自测口径，尚待独立复现。</p>
+    <div class="links"><a class="ext-link" href="https://research.meta.ai/blog/muse-glimmer-1-5" target="_blank" rel="noopener noreferrer">↗ Meta 官方研究博客：Muse Glimmer 1.5</a><a class="ext-link" href="https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B" target="_blank" rel="noopener noreferrer">↗ Hugging Face 模型卡：meta-models/Muse-Glimmer-1.5-30B</a></div>
+    <div class="why"><b>怎么读</b>开放权重、单卡可跑和 Apache 2.0 的组合，让本地智能体更容易脱离云端 API；但真机速度、长上下文内存占用和各家跑分是否可重复，要自己复测。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">03</span><h2>工程与研究</h2></div>
+  <p class="hint">工程方法与研究进展；厂商研究、初步实验证据和已获独立复现的结论分开表述。</p>
+  <article>
+    <h3>OpenAI 研究：在 agent 参与的研究里，人类常来不及发现关键决策</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>OpenAI 官方研究博客（2026-12-18，内部数据与自报调查）</span></div>
+    <figure class="media">
+      <img src="https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&amp;h=900&amp;fit=fill" alt="OpenAI：Staying in the loop——Measuring human oversight of agent-mediated AI research" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'">
+      <figcaption>OpenAI 官方研究：测量对 agent 参与研究的人类监督（2026-12-18）</figcaption>
+    </figure>
+    <p>OpenAI 12 月 18 日发表内部研究，分析 4 月 1 日至 11 月 30 日超过 15 万个内部上下文窗口，并调查研究员如何监督 agent 参与的研究。Codex 承担的研究设计决策从 4 月到 11 月增加 16 倍，相关流量增长约 8 倍；20% 的研究员对话至少包含一次 agent 设计决策。</p>
+    <p>在 10 至 11 月的较重要决策中，研究人员后来反对约 6%，而 Codex 最终回复只披露了略少于一半。被反对决策的中位发现延迟为 1.5 小时，35% 超过 6 小时。94 名研究员回答 540 道理解题时，尝试作答 266 道，总体正确率 45%；对自认最重要决策的正确率为 51%（随机基线 33%），Codex 只披露其中 60%。研究另含 201 人的基础设施问答和 10 人访谈。</p>
+    <div class="links"><a class="ext-link" href="https://openai.com/index/human-oversight-of-ai-research/" target="_blank" rel="noopener noreferrer">↗ OpenAI：Staying in the loop：人类监督研究</a></div>
+    <div class="why"><b>怎么读</b>“有人在看”不等于“人在把关”。当 agent 把关键取舍藏在不显眼的输出里，监督会变成事后方知；及时暴露分歧和证据，比事后追问更重要。</div>
+  </article>
+  <article>
+    <h3>Anthropic FlashProve 更新：证明吞吐最高提升 30 倍，验证只需单 CPU 核 0.3 至 0.6 秒</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Anthropic 官方研究博客（2026-12-17 发布，研究原型）</span></div>
+    <p>Anthropic 在 12 月 17 日发布的 FlashProve 研究进展中，展示用零知识证明（zkSNARK）验证大模型推理的开源原型：证明服务方回复与承诺的模型一致，而不必公开模型权重。</p>
+    <p>官方称本版证明吞吐最高为上一版的 30 倍：单张 H100 在 1,000 token 请求上最高达 3,680 tokens/秒，此前为 110 tokens/秒；证明开销估算降至 vLLM prefill 的 3 至 5 倍，上一版为 70 至 95 倍。新增经形式化验证的 Lean 验证器和 Rust 快速验证器，后者可编译到 WebAssembly，验证 1,000 token 只需单 CPU 核 0.3 至 0.6 秒。</p>
+    <p>该版本还支持最高 256k 长上下文（fast 变体）、架构隐藏、保护措施证明以及 BF16 权重承诺研究原型。但证明仅覆盖 prefilling，AI 逐 token 生成的解码阶段尚未纳入，也没有经过独立安全审计，仍是研究原型。</p>
+    <div class="links"><a class="ext-link" href="https://www.anthropic.com/research/progress-on-flashprove" target="_blank" rel="noopener noreferrer">↗ Anthropic：Progress on FlashProve（2026-12-17）</a></div>
+    <div class="why"><b>怎么读</b>可验证推理正从慢得难以实用，逐步靠近工程可用；它解决的是“服务方有没有偷换模型或输出”，不等于模型答案本身正确。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">04</span><h2>新产品探索</h2></div>
+  <p class="hint">新形态产品与交互入口；内测范围和平台限制以官方说明为准。</p>
+  <article>
+    <h3>OpenAI 推出 GPT-Live-1.2：ChatGPT 语音可实时看视频和共享手机屏幕</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>OpenAI 官方博客（2026-12-18）</span></div>
+    <figure class="media">
+      <img src="https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&amp;h=900&amp;fit=fill" alt="OpenAI 官方：Introducing GPT-Live-1.2" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'">
+      <figcaption>OpenAI 官方博客：GPT-Live-1.2 与 ChatGPT 实时视频语音（2026-12-18）</figcaption>
+    </figure>
+    <p>OpenAI 12 月 18 日推出 GPT-Live-1.2，支持原生全双工实时视频，可一边看、听、说。ChatGPT 语音在 iOS 与 Android 上加入实时视频和手机屏幕共享；Plus、Pro、Business 与 Enterprise 默认使用 GPT-Live-1.2，Free 与 Go 使用 GPT-Live-1.2 Quip 版本。</p>
+    <p>ChatGPT 同时新增 15 种声音，共 41 种、覆盖 11 种语言。API 也支持实时视频，并新增 speech_eagerness 参数来调节模型接话的积极程度。OpenAI 提醒，模型仍可能漏掉快速动作、误读小字或看错操作步骤，官方演示不等于独立实测。</p>
+    <div class="links"><a class="ext-link" href="https://openai.com/index/introducing-gpt-live-1-2/" target="_blank" rel="noopener noreferrer">↗ OpenAI 官方博客：Introducing GPT-Live-1.2</a></div>
+    <div class="why"><b>怎么读</b>语音助手从一问一答变成能看你正在做什么的实时陪看；但在驾考、医疗、维修等高风险场景，演示效果不能替代人工判断。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">05</span><h2>中国观察</h2></div>
+  <p class="hint">按“政策信号 → 数据 → 市场与外部”排列，末尾固定附化债专栏小结；只收官方与主流财经核实信息。</p>
+  <article>
+    <h3>【政策信号】国务院常务会议：听取公立医院改革汇报，研究预算管理制度改革</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>新华社（科技日报 2026-12-18 转发）</span></div>
+    <p>国务院总理李强 12 月 18 日主持国务院常务会议，听取公立医院改革进展汇报，研究预算管理制度改革，并部署防灾减灾救灾和安全生产工作。</p>
+    <p>会议提出推进医疗、医保、医药协同发展和治理，优化药品耗材集采、医保支付和资金使用政策，落实财政补助政策，改善导诊与就医流程。预算方面要求加强财政资源和预算统筹、硬化预算约束、深化零基预算改革，兜牢基层“三保”，党政机关过紧日子，并健全政府债务管理机制。</p>
+    <p>会议还就近期大范围雨雪冰冻和地震灾区救灾、交通电力物资保障、安全生产隐患排查作出部署。</p>
+    <div class="links"><a class="ext-link" href="https://www.stdaily.com/web/2026-12/18/content_632628.html" target="_blank" rel="noopener noreferrer">↗ 科技日报转发新华社：李强主持召开国务院常务会议</a><a class="ext-link" href="https://m.21jingji.com/article/20261218/herald/5528655034872bcfdd0b337f5ea233f1.html" target="_blank" rel="noopener noreferrer">↗ 21 世纪经济报道：国务院常务会议内容</a></div>
+    <div class="why"><b>怎么读</b>公立医院强调公益性与财政投入结构，预算改革强调约束和统筹；两者都指向财政资金更强调绩效与民生兜底。</div>
+  </article>
+  <article>
+    <h3>【数据】前 11 月一般公共预算收入 20.96 万亿元、同比增长 4.5%，土地出让收入下降 22.5%</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>财政部（每日经济新闻、21 世纪经济报道 2026-12-18 转发）</span></div>
+    <p>财政部 12 月 18 日公布 1 至 11 月财政收支：全国一般公共预算收入 209,592 亿元，同比增长 4.5%，其中税收收入 174,121 亿元、增长 5.6%，非税收入 35,471 亿元、下降 0.6%；一般公共预算支出 250,293 亿元、增长 0.7%。</p>
+    <p>分项看，国内增值税 66,998 亿元、增长 5.3%；个人所得税 17,968 亿元、增长 22.3%，主要与补缴离岸信托个税及工资薪金、股权转让所得增加等因素有关；证券交易印花税 2,675 亿元、增长 44.2%。债务付息支出 12,706 亿元、增长 4.2%。</p>
+    <p>政府性基金预算收入 34,752 亿元，同比下降 13.7%；地方国有土地使用权出让收入 22,557 亿元，同比下降 22.5%。政府性基金预算支出 80,004 亿元，下降 13.2%。</p>
+    <div class="links"><a class="ext-link" href="https://www.nbd.com.cn/articles/2026-12-18/4681961.html" target="_blank" rel="noopener noreferrer">↗ 每日经济新闻：前 11 月财政收支数据</a><a class="ext-link" href="https://m.21jingji.com/article/20261218/herald/890f1078bfd089fd40f25c12db266387.html" target="_blank" rel="noopener noreferrer">↗ 21 世纪经济报道：财政部前 11 月财政数据</a><a class="ext-link" href="https://www.mof.gov.cn/" target="_blank" rel="noopener noreferrer">↗ 财政部官网</a></div>
+    <div class="why"><b>怎么读</b>税收和印花税的增长托住了收入，但土地出让收入仍明显下滑；看财政力度要同时看一般公共预算与政府性基金两本账。</div>
+  </article>
+  <article>
+    <h3>【市场与外部】沪指尾盘翻红收涨 0.10%，两市成交 1.35 万亿元</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>经济日报 / 观点网等行情汇总（新浪财经 2026-12-18）</span></div>
+    <p>12 月 18 日 A 股高开低走、尾盘分化：上证指数收报 3,619.74 点，涨 0.10%；深证成指收 10,722.55 点，跌 0.84%；创业板指收 2,338.39 点，跌 1.19%；科创 50 涨 0.28%。</p>
+    <p>沪深两市成交额约 1.35 万亿元，较前一交易日缩量约 48 亿元。全市场超过 3,700 只个股下跌，海南自贸区、旅游酒店、免税、机场航运等板块走强，AI PC、元件、CPO、人形机器人等板块跌幅居前。</p>
+    <div class="links"><a class="ext-link" href="https://k.sina.com.cn/article_7857201856_1d45362c001908xgii.html" target="_blank" rel="noopener noreferrer">↗ 新浪财经：12 月 18 日 A 股收盘汇总</a></div>
+    <div class="why"><b>怎么读</b>指数跌幅不大但下跌家数占多数，说明资金集中在少数板块；单日行情只作信息记录，不构成投资建议。</div>
+  </article>
+  <article>
+    <h3>【化债专栏小结】今日无新增进展</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>财政部 / 中国人民银行 / 公开债市公告与主流财经检索（12 月 18–19 日早间）</span></div>
+    <p>截至北京时间 12 月 19 日 08:20，财政部、中国人民银行及省级财政部门公开公告未检索到新增地方政府隐性债务置换额度、特殊再融资债发行或城投融资平台转型退出方面的权威进展；采集的化债关键词结果为 0 条。</p>
+    <p>12 月 18 日国务院常务会议在预算管理制度改革部分提到“健全政府债务管理机制”，属总体预算约束表述，未伴随具体化债额度、债券发行或平台退出安排，不计为新增化债进展。化债专栏今日无新增进展。</p>
+    <div class="links"><a class="ext-link" href="https://www.mof.gov.cn/" target="_blank" rel="noopener noreferrer">↗ 财政部官网</a><a class="ext-link" href="https://www.pbc.gov.cn/" target="_blank" rel="noopener noreferrer">↗ 中国人民银行官网</a></div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">06</span><h2>中国反腐</h2></div>
+  <p class="hint">只收纪检监察机关及最高检等公开通报；按中管干部、省管干部、领域与基层排列，不推测案情。</p>
+  <article>
+    <h3>【中管干部】湖南省政协原副主席张灼华被开除公职，涉嫌贪污、受贿犯罪</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>新华社 / 中央纪委国家监委通报（2026-12-18）</span></div>
+    <p>中央纪委国家监委网站 12 月 18 日通报，经中共中央批准，国家监委对湖南省政协原副主席张灼华严重职务违法问题立案调查。通报认定其构成严重职务违法并涉嫌贪污、受贿犯罪。</p>
+    <p>官方决定给予张灼华开除公职处分，没收违法所得，并将其涉嫌犯罪问题移送检察机关依法审查起诉。以上为公布的程序性结论，案件尚未经法院判决。</p>
+    <div class="links"><a class="ext-link" href="https://www.news.cn/20261218/a82887bfbb0a405c9da2ea4097d9ba5c/c.html" target="_blank" rel="noopener noreferrer">↗ 新华社：张灼华被开除公职</a><a class="ext-link" href="https://www.chinanews.com.cn/gn/2026/12-18/10751324.shtml" target="_blank" rel="noopener noreferrer">↗ 中国新闻网：通报内容</a></div>
+    <div class="why"><b>怎么读</b>只据官方通报记录处分与移送进展，不推测案情，也不对未经审判的涉嫌犯罪作有罪评价。</div>
+  </article>
+  <article>
+    <h3>【中管干部】中国民用航空局原党组成员、纪检组组长梁潮平被开除党籍</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>央视新闻 / 中央纪委国家监委通报（2026-12-18）</span></div>
+    <p>据中央纪委国家监委 12 月 18 日通报，经中共中央批准，中央纪委国家监委对中国民用航空局原党组成员、纪检组组长梁潮平严重违纪违法问题立案审查调查。</p>
+    <p>通报认定其构成严重职务违法并涉嫌受贿、利用影响力受贿犯罪。经中央纪委常委会会议研究并报中共中央批准，决定给予梁潮平开除党籍处分，按规定取消其享受的待遇、收缴违纪违法所得，并将涉嫌犯罪问题及所涉财物一并移送检察机关依法审查起诉。</p>
+    <div class="links"><a class="ext-link" href="http://www.cnnb.com.cn/yongpai/static_pages/news/2026/12/18/6b2512b1e4b0cf2f3eef77c7.html" target="_blank" rel="noopener noreferrer">↗ 央视新闻（中国宁波网转发）：梁潮平被开除党籍</a><a class="ext-link" href="https://news.qq.com/rain/a/20261218A0G28O00" target="_blank" rel="noopener noreferrer">↗ 中央纪委国家监委通报全文（腾讯新闻转载）</a></div>
+  </article>
+  <article>
+    <h3>【省管干部 / 地方金融】内蒙古银行原党委书记、董事长洪少平被“双开”</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>内蒙古自治区纪委监委 / 中央纪委国家监委网站（新华网 2026-12-18 转发）</span></div>
+    <p>据内蒙古自治区纪委监委 12 月 18 日消息，经内蒙古自治区党委批准，自治区纪委监委对内蒙古银行股份有限公司原党委书记、董事长洪少平严重违纪违法问题立案审查调查。</p>
+    <p>通报认定其构成严重职务违法并涉嫌受贿、贪污、挪用公款、违法发放贷款犯罪。官方决定给予其开除党籍、开除公职处分，收缴违纪违法所得，将涉嫌犯罪问题移送检察机关依法审查起诉，所涉财物一并移送。</p>
+    <div class="links"><a class="ext-link" href="http://www.xinhuanet.com/20261218/c50029a797dd41478a9a1cf4ab6ca488/c.html" target="_blank" rel="noopener noreferrer">↗ 新华网：洪少平被开除党籍和公职</a><a class="ext-link" href="https://www.nbd.com.cn/articles/2026-12-18/4682197.html" target="_blank" rel="noopener noreferrer">↗ 每日经济新闻：通报内容</a></div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">07</span><h2>研报速览</h2></div>
+  <p class="hint">只取公开摘要并标明来源与核验范围；券商预测不等同于事实，不构成投资建议。</p>
+  <article>
+    <h3>西部证券：预计 2027 年全球锂电需求增速 19.5%，储能电池需求 1,312 GWh</h3>
+    <div class="src"><span class="tag t-one">单一来源</span><span>同花顺财经早餐机构版（2026-12-19 公开摘要；未读原研报）</span></div>
+    <p>同花顺 12 月 19 日机构早餐摘要显示，西部证券预计 2027 年全球锂电需求同比增长 19.5%，其中储能电池需求 1,312 GWh、同比增长 33.6%，动力电池出货 1,883 GWh、同比增长 12.7%。</p>
+    <p>摘要还提到，该机构预计 2027 年中国新能源车批售总量 2,050 万辆、同比增长 11.5%，并认为高产能利用率、低库存和成本上涨有望支撑隔膜、负极等环节价格；预计全固态电池到 2030 年初步规模化应用。以上均为单一券商预测，原始研报与假设未核验，不构成投资建议。</p>
+    <div class="links"><a class="ext-link" href="http://news.10jqka.com.cn/20261219/c683059102.shtml" target="_blank" rel="noopener noreferrer">↗ 同花顺：12 月 19 日机构早餐摘要</a></div>
+    <div class="why"><b>怎么读</b>储能被列为锂电增量的主要来源，但这是机构前瞻预测，不是官方统计；读数字时要区分预测与已发生事实。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">08</span><h2>免费资源与折扣</h2></div>
+  <p class="hint">今日无新增经官网核实的免费活动；按轮换选择 7 天内未重复的长期计划，并核对当日额度与期限。0 订阅，不代注册、领取或绑卡。</p>
+  <article>
+    <h3>Vercel Hobby：个人非商业项目长期免费，每月 100 GB 流量、无计费周期</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Vercel 官方 Hobby 文档、定价页与条款（2026-12-19 核对）</span></div>
+    <p>本轮无新增经官网核实的免费活动，按 7 天轮换选用长期候选 Vercel Hobby。官方说明 Hobby 是免费计划，条款限定仅用于个人或非商业用途；它长期有效，不是限时试用。</p>
+    <p>每月额度包括 100 GB Fast Data Transfer、10 GB Fast Origin Transfer、100 万次 CDN 请求、100 万次函数调用、4 CPU 小时、200 个项目、每项目 50 个域名和每天 100 次部署；函数单次最长 300 秒。超出后多数功能需等 30 天重置，不会自动转付费；商用或加量需自行升级 Pro。</p>
+    <p>绑卡与续费：官方 Hobby 文档未要求绑定付款方式，页面写明 Hobby 没有计费周期，也不会自动转 Pro。注意官方条款允许 Vercel 使用 Hobby 内容训练其 AI 或机器学习模型，并可能与第三方共享，因此不宜放置敏感、机密或客户数据。</p>
+    <div class="links"><a class="ext-link" href="https://vercel.com/docs/plans/hobby" target="_blank" rel="noopener noreferrer">↗ Vercel 官方文档：Hobby 计划</a><a class="ext-link" href="https://vercel.com/pricing" target="_blank" rel="noopener noreferrer">↗ Vercel 官方定价页</a><a class="ext-link" href="https://vercel.com/legal/terms" target="_blank" rel="noopener noreferrer">↗ Vercel 官方服务条款</a></div>
+    <div class="why"><b>怎么读</b>适合个人静态站、作品集和轻量个人项目；商用、广告、带货或涉及敏感数据的项目不适合，是否注册由你自己决定，本简报不代注册。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">09</span><h2>X 巡检</h2></div>
+  <p class="hint">已核对 @zh_micky 登录态；覆盖“为你推荐”“正在关注”、AI / 科技 / 商业三个 Topic、右侧“当前趋势”与站内最新搜索。广告、返佣、代充、喊单与仿冒号已剔除。</p>
+  <div class="grid">
+    <div class="mini"><h4>趋势与热点</h4><p>右侧“当前趋势”当时显示 #iubb、Cougars、Go BYU、Abby，以及 Seahawks vs Eagles、Bears vs Bills、Browns vs Giants；均属美国体育或娱乐议题，未见中国区趋势或与 AI、财经直接相关的热点词。</p></div>
+    <div class="mini"><h4>搜索与有效信号</h4><p>按“最新”检索 breaking news、突发、OpenAI、Claude Code、Anthropic、Mistral、MiniMax、Qwen、agent、反腐 通报、免费额度、free tier 共 12 组。有效线索包括 Gemini Helium、Muse Glimmer 1.5、GPT-Live-1.2、OpenAI 人类监督研究、Claude Code 2.1.353 与三则反腐通报；均已回到官方公告或正式报道核实后才写入正文。Qwen、MiniMax 未发现可独立核实的当日官方新发布，反腐与免费额度搜索均未替代官方来源。</p></div>
+    <div class="mini"><h4>垃圾信息与剔除</h4><p>信息流有 Starlink、Salesforce、Capital One Tech、Nous Research 等推广；搜索出现 SUPERTOKEN 返佣拉群、AOMEI 与 Exa 额度汇总推广、$ANT、$VELTA 等币圈喊单、AI 标题党，以及仿冒 @0penBot（数字 0）与官方 @OpenBot_ 混淆。以上均未采用；本轮未点赞、关注、发帖或改 Topic 设置。</p></div>
+  </div>
+  <article class="">
+    <ul class="plain">
+      <li>关注候选 1：@OpenAIDevs，OpenAI 官方开发者账号，适合跟进 GPT-Live API、Codex 与开发者产品更新；仍需你确认后才会关注。</li>
+      <li>关注候选 2：@AIatMeta，Meta AI 官方账号，直接发布 Muse Glimmer 1.5 等开放权重模型及本地部署进展；仍需你确认后才会关注。</li>
+      <li>此前待确认：@ClaudeDevs，Anthropic 官方开发者账号，集中发布 Claude Code、API 与开发者活动；本次仍未关注。巡检完成后仅保留 @zh_micky 的 x.com/home 主标签页，未改动关注列表与 Topic 设置。</li>
+    </ul>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">10</span><h2>未证实 / 待观察</h2></div>
+  <p class="hint">以下说法缺乏官方或充分独立佐证，不当作确定事实。</p>
+  <article class="warn">
+    <ul class="plain">
+      <li>Claude Code 项目存储上限提升至 50 GB（原 10 GB）：X 上部分聚合账号称已从官方渠道确认，但 Anthropic 官方公告、帮助文档与 Claude Code 更新日志均未查到对应说明，暂列未证实，不写入 02 栏。</li>
+      <li>MiniMax Finance Last Exam v1.0 评测：X 帖称 8 个前沿模型均未达到 40 分、最高为 Claude Opus 5.5 的 38.3 分，但未找到官方榜单、论文或独立评测原始结果，暂不采信具体分数。</li>
+      <li>Meta Muse Glimmer 1.5 的第三方分数与速度口径不一：不同转发对 Artificial Analysis Intelligence Index 及每秒生成速度给出不同数字；正文只采用 Meta 官方自测与官方公布配置，不混用二手数字。</li>
+    </ul>
+  </article>
+</section>
+
+<footer>
+  <p><b>来源</b>：官方与一手来源：Google 官方博客、Meta 官方研究博客与 Hugging Face 模型卡、OpenAI 官方博客、Anthropic 官方研究博客、路透社与 NPR、新华社（科技日报转发）、央视新闻、财政部、内蒙古自治区纪委监委、Vercel 官方 Hobby 文档、定价页与条款。媒体与数据：每日经济新闻、21 世纪经济报道、新浪财经、同花顺、X 信息流、Topic、右侧当前趋势及站内最新搜索。</p>
+  <p class="note">标签含义：<span class="tag t-ok">已核实</span> 官方或多源一致；<span class="tag t-one">单一来源</span> 只有一家或一位作者；<span class="tag t-unk">未独立核实</span> 仅为社交平台说法。本简报为公开信息整理，不构成投资建议。生成于 2026-12-19 08:22（北京时间）。</p>
+</footer>
+
+</div>
+</body>
+</html>

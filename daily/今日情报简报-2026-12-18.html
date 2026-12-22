@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>今日情报简报 · 2026-12-18</title>
+<style>
+  :root{
+    color-scheme:light;
+    --ink:#14171a; --ink2:#3d454e; --ink3:#6b7683;
+    --line:#e3e6ea; --bg:#fbfaf8; --card:#fff;
+    --accent:#b3341f; --accent2:#0f5c4a;
+    --ok:#0f6b45; --okbg:#e7f3ec;
+    --one:#8a5a00; --onebg:#fbf1dc;
+    --unk:#5b6472; --unkbg:#eceff3;
+    --media-bg:#f7f5f0;
+    --link-bg:#f3f8f6; --link-line:#d7e5e0; --link-hover:#e7f3ec;
+    --th-bg:#f5f3ef;
+    --warn-bg:#fff8f5; --warn-line:#f0d6cd;
+    --underline:#cfdad6;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{
+      color-scheme:dark;
+      --ink:#e8eaed; --ink2:#c3cbd3; --ink3:#8f9aa5;
+      --line:#2e363c; --bg:#111416; --card:#191e22;
+      --accent:#ff7a63; --accent2:#6ed3b7;
+      --ok:#74dba4; --okbg:#17382a;
+      --one:#f0c06b; --onebg:#3a2d16;
+      --unk:#b4bfcc; --unkbg:#29323b;
+      --media-bg:#111518;
+      --link-bg:#142a24; --link-line:#294940; --link-hover:#1c3a31;
+      --th-bg:#20262b;
+      --warn-bg:#281c19; --warn-line:#5b372e;
+      --underline:#36564d;
+    }
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    line-height:1.75; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:860px;margin:0 auto;padding:48px 24px 80px}
+  header{border-bottom:3px solid var(--ink);padding-bottom:22px;margin-bottom:12px}
+  .kicker{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);font-weight:700}
+  h1{font-family:Georgia,"Songti SC","Noto Serif SC",serif;font-size:42px;line-height:1.2;margin:10px 0 6px;letter-spacing:-.01em}
+  .sub{color:var(--ink3);font-size:14px;margin:0}
+  .meta{display:flex;flex-wrap:wrap;gap:18px;margin-top:16px;font-size:13px;color:var(--ink3)}
+  .meta b{color:var(--ink2);font-weight:600}
+
+  .cover{margin:24px 0 28px;background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+  .cover img{display:block;width:100%;max-height:380px;object-fit:cover}
+  .cover figcaption{padding:8px 14px;font-size:12.5px;color:var(--ink3);border-top:1px solid var(--line)}
+
+  .lede{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);padding:22px 24px;margin:28px 0 36px;border-radius:2px}
+  .lede h2{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 12px;font-family:inherit}
+  .lede ol{margin:0;padding-left:20px}
+  .lede li{margin:6px 0}
+
+  section{margin:44px 0 0}
+  .sec-head{display:flex;align-items:baseline;gap:12px;border-top:1px solid var(--line);padding-top:18px}
+  .num{font-family:Georgia,serif;font-size:13px;color:var(--accent);font-weight:700;letter-spacing:.08em}
+  h2{font-family:Georgia,"Songti SC","Noto Serif SC",serif;font-size:24px;margin:0;letter-spacing:-.01em}
+  .hint{font-size:12.5px;color:var(--ink3);margin:4px 0 0 34px}
+
+  article{background:var(--card);border:1px solid var(--line);border-radius:2px;padding:20px 22px;margin:16px 0}
+  article h3{font-size:18px;line-height:1.45;margin:0 0 6px;font-weight:700}
+  .src{font-size:12.5px;color:var(--ink3);margin-bottom:12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  article p{margin:8px 0;color:var(--ink2);font-size:15px}
+  .media{margin:14px 0 10px;border:1px solid var(--line);border-radius:4px;overflow:hidden;background:var(--media-bg)}
+  .media img{display:block;width:100%;max-height:360px;object-fit:cover}
+  .media figcaption{padding:6px 12px;font-size:12px;color:var(--ink3);border-top:1px solid var(--line);background:var(--card)}
+  .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  .ext-link{display:inline-flex;align-items:center;gap:4px;font-size:12.5px;font-weight:600;color:var(--accent2);background:var(--link-bg);border:1px solid var(--link-line);border-bottom:1px solid var(--link-line);padding:3px 10px;border-radius:999px;text-decoration:none}
+  .ext-link:hover{background:var(--link-hover);border-color:var(--accent2)}
+  .why{border-top:1px dashed var(--line);margin-top:12px;padding-top:10px;font-size:14px;color:var(--ink2)}
+  .why b{color:var(--accent2);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;margin-right:6px}
+
+  .tag{display:inline-block;font-size:11px;font-weight:700;padding:1px 7px;border-radius:3px;letter-spacing:.04em;white-space:nowrap}
+  .t-ok{color:var(--ok);background:var(--okbg)}
+  .t-one{color:var(--one);background:var(--onebg)}
+  .t-unk{color:var(--unk);background:var(--unkbg)}
+
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:640px){.grid{grid-template-columns:1fr}h1{font-size:32px}}
+  .mini{background:var(--card);border:1px solid var(--line);padding:16px 18px;border-radius:2px}
+  .mini h4{margin:0 0 6px;font-size:15px}
+  .mini p{margin:0;font-size:13.5px;color:var(--ink2);line-height:1.65}
+
+  table{width:100%;border-collapse:collapse;background:var(--card);font-size:14px;margin:8px 0 4px}
+  th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink3);background:var(--th-bg)}
+  td:first-child{white-space:nowrap;color:var(--ink2);font-weight:600}
+
+  ul.plain{padding-left:18px;margin:8px 0}
+  ul.plain li{margin:5px 0;color:var(--ink2);font-size:14.5px}
+
+  .warn{background:var(--warn-bg);border:1px solid var(--warn-line);border-left:4px solid var(--accent)}
+  .warn h3{font-size:16px}
+
+  .feed{font-size:14px;color:var(--ink2)}
+  .feed b{color:var(--ink)}
+
+  footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;font-size:12.5px;color:var(--ink3)}
+  footer a,article a{color:var(--accent2);text-decoration:none;border-bottom:1px solid var(--underline)}
+  .note{font-size:12.5px;color:var(--ink3);margin-top:10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="kicker">Daily Intelligence Brief</div>
+  <h1>今日情报简报</h1>
+  <p class="sub">AI / Agent 科技 · 前沿厂商与产品 · 工程与研究 · 中国观察 · 中国反腐 · 免费资源 · 机构研报</p>
+  <div class="meta">
+    <span><b>2026 年 12 月 18 日（周五）</b></span>
+    <span>北京时间 08:30 更新</span>
+    <span>25 条 · 约 13 分钟</span>
+  </div>
+</header>
+
+
+
+<div class="lede">
+  <h2>三句话</h2>
+  <ol>
+    <li>美国国会以众议院 415 比 5、参议院 98 比 1 推翻特朗普否决，二次《爱泼斯坦档案透明法》正式生效；欧盟另以成瘾式设计重罚 TikTok 19.1 亿欧元。</li>
+    <li>Mistral 发布 422B 与 95B 两款开放权重预览模型，Claude Code 更新堆叠分支审查；Anthropic 开放生物学“猜想库”并配最高 1 亿美元资助，强调仍待实验验证。</li>
+    <li>中国观察：13 部门印发核技术应用产业意见，11 月不含在校生 16–24 岁失业率 16.7%，沪指收跌 0.17%；反腐收录李峰、张伟两则官方通报；08 栏轮换 AWS Free Tier，化债专栏今日无新增进展。</li>
+  </ol>
+</div>
+
+<section>
+  <div class="sec-head"><span class="num">00</span><h2>突发与重大</h2></div>
+  <p class="hint">非科技重大突发事件；每条至少两家独立来源，单源或拿不准的移入第 10 栏。</p>
+  <article>
+    <h3>美国国会推翻特朗普否决，二次《爱泼斯坦档案透明法》生效</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>ABC News / NBC News（2026-12-17，两家独立报道）</span></div>
+    <figure class="media">
+      <img src="https://i.abcnewsfe.com/a/d4d0f928-7ef0-40d9-8fe9-068ad07e3eda/epstein-6-ht-gmh-261217_1797534613339_hpMain_16x9.jpg?w=1600" alt="ABC News：美国国会推翻特朗普对二次爱泼斯坦档案透明法的否决" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'">
+      <figcaption>ABC News：国会推翻否决，法案成为法律（2026-12-17）</figcaption>
+    </figure>
+    <p>12 月 17 日，美国众议院以 415 比 5、参议院以 98 比 1 推翻总统特朗普对二次《爱泼斯坦档案透明法》（Epstein Files Transparency Act II）的否决，法案正式成为法律。NBC News 指出，投票发生在特朗普否决后不到一天，共和党控制的国会罕见地集体否决了总统。</p>
+    <p>法案允许受害者、州检察官、获授权官员和国会议员在司法部未遵守公开要求时向联邦法院起诉。它本身没有另行设定固定的文件公布截止日。司法部长 Todd Blanche 表示，司法部计划就其中部分条款提出宪法诉讼；这属于已宣布的诉讼计划，不是法院裁决。</p>
+    <div class="links"><a class="ext-link" href="https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561" target="_blank" rel="noopener noreferrer">↗ ABC News：国会推翻二次法案否决</a><a class="ext-link" href="https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136" target="_blank" rel="noopener noreferrer">↗ NBC News：众议院 415 比 5、参议院 98 比 1</a><a class="ext-link" href="https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html" target="_blank" rel="noopener noreferrer">↗ CNBC：特朗普此前否决与司法部表态</a></div>
+    <div class="why"><b>怎么读</b>这是一次罕见的跨党派否决推翻，但“法案生效”不等于文件会立即全部公开；接下来要看司法部执行和法院是否受理其宪法挑战。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">01</span><h2>AI 与 Agent</h2></div>
+  <p class="hint">平台政策、监管与 AI 公共治理；企业自报数据和执法程序分别标明，不把指控或计划当作裁决。</p>
+  <article>
+    <h3>欧盟以“成瘾式设计”重罚 TikTok 19.1 亿欧元，限 2027 年 5 月底前整改</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>欧盟委员会（2026-12-17）/ The Guardian / NPR</span></div>
+    <p>欧盟委员会 12 月 17 日宣布对 TikTok 罚款 19.1 亿欧元，认定其无限滚动、自动播放、短视频和高度个性化推荐强化强迫性使用，未充分评估对未成年人及脆弱成年人身心健康的风险，违反《数字服务法》（DSA）。</p>
+    <p>欧委会要求 TikTok 调整设计、设置有效使用边界与保护措施，并在 2027 年 5 月底前提交整改计划，否则可能面临周期性罚款。TikTok 表示强烈不同意并将上诉；罚款不等于最终司法定论。</p>
+    <div class="links"><a class="ext-link" href="https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act" target="_blank" rel="noopener noreferrer">↗ 欧盟委员会：对 TikTok 罚款 19.1 亿欧元</a><a class="ext-link" href="https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission" target="_blank" rel="noopener noreferrer">↗ The Guardian：成瘾式设计与创纪录罚款</a><a class="ext-link" href="https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok" target="_blank" rel="noopener noreferrer">↗ NPR：欧盟罚款与 TikTok 回应</a></div>
+    <div class="why"><b>怎么读</b>监管开始直接审查推荐算法和交互设计本身，不只是删除有害内容；若整改落地，会影响欧洲用户的默认体验。</div>
+  </article>
+  <article>
+    <h3>OpenAI 发布 2026 全球选举报告：周内 6.46 亿次政治对话，近万账号因干预选举被禁</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>OpenAI 官方报告（2026-12-17，企业自报口径）</span></div>
+    <figure class="media">
+      <img src="https://images.ctfassets.net/kftzwdyauwt9/74vlTnjmA6cU4vDZbt1CYN/4008eb2179983156071aa79a59e80706/global-post-election-report-social.png?w=1600&amp;h=900&amp;fit=fill" alt="OpenAI：2026 年全球选举报告官方配图" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'">
+      <figcaption>OpenAI 官方：Global post-election report（2026-12-17）</figcaption>
+    </figure>
+    <p>OpenAI 12 月 17 日发布 2026 年全球选举报告。公司称，美国中期选举前一周，ChatGPT 在全球处理了超过 6.46 亿次涉及选举或政治话题的对话，其中美国超过 5,900 万次；通过 Democracy Works 核验信息回应了逾 2,000 万个选民登记与流程问题，选举日借助美联社实时计票回应了近 1,500 万个问题。</p>
+    <p>OpenAI 还称，选举前后两周将超过 100 万张敏感选举相关生成图片做“卡通化”处理，上线以来累计近 300 万张；因试图干预选举或相关网络活动，全球封禁近 1 万个账号，多数在美国以外；平台禁止政治广告。以上均为 OpenAI 自报数据，尚非独立审计。</p>
+    <div class="links"><a class="ext-link" href="https://openai.com/index/global-post-election-report/" target="_blank" rel="noopener noreferrer">↗ OpenAI：2026 Global post-election report</a><a class="ext-link" href="https://mlq.ai/news/openai-logs-646m-weekly-global-political-chats-cartoonifies-3m-images/" target="_blank" rel="noopener noreferrer">↗ MLQ：报告数据摘要</a></div>
+    <div class="why"><b>怎么读</b>选举防护越来越像一整套内容与账号治理系统，而非单一模型过滤器；但透明度仍取决于第三方能否复核平台自己的数字。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">02</span><h2>前沿厂商与产品</h2></div>
+  <p class="hint">厂商新品与官方工程更新；性能、价格与许可均为官方口径，预览版与企业自测结果不等同于长期可用或独立评测。</p>
+  <article>
+    <h3>Mistral 5 Flash 与 Nano 预览版开放权重发布：最高 422B 参数、支持 1M 上下文</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Mistral AI 官方公告 / 模型文档（2026-12-17）</span></div>
+    <figure class="media">
+      <img src="https://mistral.ai/cms-media/api/media/file/Property%201%3DLandscape.jpg" alt="Mistral AI：Mistral 5 Nano and Flash 官方配图" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'">
+      <figcaption>Mistral AI 官方：Mistral 5 Nano and Flash（2026-12-17）</figcaption>
+    </figure>
+    <p>Mistral 12 月 17 日发布 Mistral 5 Flash 与 Nano 两个预览模型，分别有 422B（激活 24B）和 95B（激活 7B）参数，采用与 NVIDIA 及 Nemotron Coalition 联合预训练、Mistral 后训练的 MoE 架构，支持文本和图像输入、最高 100 万 token 上下文。</p>
+    <p>官方 API 预览价为每百万 token 输入、缓存输入、输出：Flash 0.21、0.025、0.60 美元，Nano 0.105、0.0125、0.30 美元。权重已上 Hugging Face，但采用修改版 MIT 的 Mistral Ecosystem Open-Weight 5 许可：模型托管服务商和大型企业需另行商业协议，因此是“开放权重”，不是无限制开源。</p>
+    <div class="links"><a class="ext-link" href="https://mistral.ai/news/mistral-5/" target="_blank" rel="noopener noreferrer">↗ Mistral AI：Mistral 5 Nano and Flash</a><a class="ext-link" href="https://docs.mistral.ai/models/mistral-5-flash" target="_blank" rel="noopener noreferrer">↗ Mistral 官方文档：Mistral 5 Flash</a><a class="ext-link" href="https://docs.mistral.ai/inference/pricing" target="_blank" rel="noopener noreferrer">↗ Mistral 官方定价</a><a class="ext-link" href="https://huggingface.co/collections/mistralai/mistral-5" target="_blank" rel="noopener noreferrer">↗ Hugging Face：Mistral 5 模型合集</a></div>
+    <div class="why"><b>怎么读</b>参数效率与“开放权重”许可同时推进，是欧洲厂商争夺本地部署与企业客户的核心路线；预览版价格和模型卡仍可能调整。</div>
+  </article>
+  <article>
+    <h3>Claude Code 2.1.352：整套堆叠分支一次审查，可按单个 MCP 参数设规则</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Anthropic 官方 GitHub 发布说明（2026-12-17）</span></div>
+    <figure class="media">
+      <img src="https://opengraph.githubassets.com/bb4f62d2c1de8c89fad461385fad4c6a034c1d8de13b000a83c2a75e9d819c5c/anthropics/claude-code/releases/tag/v2.1.352" alt="GitHub：Claude Code v2.1.352 发布页" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'">
+      <figcaption>GitHub：Claude Code v2.1.352（2026-12-17）</figcaption>
+    </figure>
+    <p>Claude Code 2.1.352 新增 /code-review --stack，可一次审查当前分支及其堆叠分支，按分支分组列出问题；加 --comment 可将每条问题分别发到对应分支的拉取请求。设置现在支持对单个 MCP 工具的指定参数设置拒绝或询问规则。</p>
+    <p>更新还加入 pluginRedirects 管理设置，可把用户从某个插件重定向到已批准的市场版本；在 Google Cloud 上的部分 Claude 模型可用 /fast 模式（不适用于 Desktop，被拒时回退标准速度）；并增加只记录 MCP、skill、plugin 名称而不记录输入内容的 OTEL_LOG_TOOL_NAMES。其余修复集中在后台 agent、worktree、压缩记录与登录会话。</p>
+    <div class="links"><a class="ext-link" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.352" target="_blank" rel="noopener noreferrer">↗ GitHub：Claude Code v2.1.352 发布说明</a><a class="ext-link" href="https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md" target="_blank" rel="noopener noreferrer">↗ Claude Code 官方更新日志</a></div>
+    <div class="why"><b>怎么读</b>权限控制细到单个 MCP 参数，代码审查开始覆盖“分支叠分支”的真实工作流；这些都是团队采用编码 agent 时最容易卡住的环节。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">03</span><h2>工程与研究</h2></div>
+  <p class="hint">工程方法与研究进展；厂商研究、初步实验证据和已获独立复现的结论分开表述。</p>
+  <article>
+    <h3>Anthropic 开放“Claude Conjectures”生物学猜想库，配最高 1 亿美元验证资助</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Anthropic 官方公告（2026-12-17）/ Fortune</span></div>
+    <figure class="media">
+      <img src="https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg" alt="Anthropic：Claude Conjectures 官方配图" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'">
+      <figcaption>Anthropic 官方：Introducing Claude Conjectures（2026-12-17）</figcaption>
+    </figure>
+    <p>Anthropic 12 月 17 日公布 Claude Conjectures：团队让 Claude agent 检索公开基因组与蛋白结构数据约两个月，整理出数万个候选线索，并将数百条装入公开目录供科学家验证。官方明确强调这些只是“猜想”而非已证实发现，有些可能错误，有些可能早已为人所知。</p>
+    <p>Anthropic 同时承诺最高 1 亿美元资助学术或非营利机构研究者验证。每个入选项目初始为 12 万美元现金（含最高 2 万美元间接费）加 10 万美元 Claude 额度，需机构批准并具备 Claude Enterprise 或 Team 使用权限；6 个月内公开进展可申请追加。申请已开放、无固定截止日，1 月第一周开始评审。Anthropic 另开源蛋白形状匹配工具 VIA-align，并公开数据库连接器 mgdb。</p>
+    <p>Anthropic 称自有实验室已取得初步证据支持其中四项，包括新的 RNA 引导 DNA 切割酶家族；这属于公司及合作者的初步技术报告，仍需独立实验重复。</p>
+    <div class="links"><a class="ext-link" href="https://www.anthropic.com/conjectures" target="_blank" rel="noopener noreferrer">↗ Anthropic：Introducing Claude Conjectures</a><a class="ext-link" href="https://conjectures.claude.com/" target="_blank" rel="noopener noreferrer">↗ Claude Conjectures 公开目录</a><a class="ext-link" href="https://www.anthropic.com/document/scaling-agentic-discovery-reveals-anomalous-biological-phenomena" target="_blank" rel="noopener noreferrer">↗ Anthropic 配套技术论文</a><a class="ext-link" href="https://fortune.com/2026/12/17/anthropic-claude-ai-agents-biology-discoveries-conjectures-100-million-grants/" target="_blank" rel="noopener noreferrer">↗ Fortune：资助计划与科学争议</a></div>
+    <div class="why"><b>怎么读</b>值得关注的是资助机制和验证流程，不是“AI 已经发现新生物学定律”；结果归实验室、允许公开阴性结果，是判断它是否科学的关键。</div>
+  </article>
+  <article>
+    <h3>Claude Code 最佳实践转向：少堆 MUST 提示词，多配权限、沙箱与 CI</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>claude.dev 工程博客（经 Claude 开发者官方账号 @ClaudeDevs 分享，2026-12-16 至 12-17）</span></div>
+    <p>claude.dev 12 月 16 日发表《Rethinking Claude Code best practices》，并在 12 月 17 日由 @ClaudeDevs 分享。文章认为，随着模型能长时间自主工作，旧式“在 CLAUDE.md 堆 IMPORTANT、MUST、think hard 和逐步指令”的做法边际收益下降，甚至可能让模型过度泛化、偏离任务。</p>
+    <p>文章建议把重点转到环境：定期删除过时的目录说明和旧修复规则；把不可逆操作改成真实 deny 规则、沙箱、hooks 和 CI 检查；让独立 reviewer agent 先审拉取请求；让一个会话编排其他会话，并把可验证检查放进自动化，而不是只靠口头提醒。</p>
+    <div class="links"><a class="ext-link" href="https://claude.dev/blog/rethinking-claude-code-best-practices/" target="_blank" rel="noopener noreferrer">↗ claude.dev：Rethinking Claude Code best practices</a><a class="ext-link" href="https://x.com/ClaudeDevs/status/2133677663692947473" target="_blank" rel="noopener noreferrer">↗ @ClaudeDevs 官方分享</a><a class="ext-link" href="https://code.claude.com/docs/en/best-practices" target="_blank" rel="noopener noreferrer">↗ Claude Code 官方最佳实践文档</a></div>
+    <div class="why"><b>怎么读</b>可靠性的上限越来越取决于沙箱、权限与自动检查，而不是提示词有多严厉；这比再抄一份万能提示模板更有用。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">04</span><h2>新产品探索</h2></div>
+  <p class="hint">新形态产品与交互入口；内测范围和平台限制以官方说明为准。</p>
+  <article>
+    <h3>Claude Desktop 内测 Quick Write：按住一个键，在几乎任何应用里口述或改写</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Anthropic Claude 官方帮助中心（2026-12-17 核对）</span></div>
+    <figure class="media">
+      <img src="https://downloads.intercomcdn.com/i/o/lupk8zyo/792494/717b10d3ebd874823db64841659b/76f3062d78ebbb04863fb1de3ef9cca0.png" alt="Anthropic：Claude Desktop Quick write 官方示意图" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'">
+      <figcaption>Anthropic 官方：Quick write in Claude Desktop（2026-12-17）</figcaption>
+    </figure>
+    <p>Claude Desktop 正在 Free、Pro、Max 与 Ultra 计划中测试 Quick Write。用户启用“Dictate anywhere”后，在 macOS 按住右 Command、在 Windows 或 Linux 按住右 Ctrl，即可在大多数应用的文本框中口述，也能先选中文字再让 Claude 改写；需桌面版 19.28495.0 及以上，支持 macOS 14+、Windows 和 Linux X11，暂不支持 Wayland。</p>
+    <p>官方说明称，音频不会保存；请求和整理后的听写在聊天记录中不显示，但计入用量。口述与请求不会用于训练，除非被安全审查标记。它不会输入终端、密码管理器或安全字段，也不能截图；会先请求权限才读取未选中的窗口文字。</p>
+    <div class="links"><a class="ext-link" href="https://support.claude.com/en/articles/18981055-use-quick-write-in-claude-desktop" target="_blank" rel="noopener noreferrer">↗ Claude 官方帮助：Use quick write in Claude Desktop</a></div>
+    <div class="why"><b>怎么读</b>这是把 Claude 从聊天窗口推到系统级输入层，但“跨应用可用”也意味着环境和周围语音可能被拾取；处理敏感信息时仍要看权限与所在应用。</div>
+  </article>
+  <article>
+    <h3>OpenCode Desktop 2.6.0 弃用 Electron：改用 Rust 与 Rune 原生重写</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>OpenCode 官方更新日志 / GitHub 公开问题（2026-12-17）</span></div>
+    <figure class="media">
+      <img src="https://opencode.ai/og/changelog-release-f93d336273.png" alt="OpenCode：Goodbye Electron 官方配图" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'">
+      <figcaption>OpenCode 官方：v2.6.0 Goodbye Electron（2026-12-17）</figcaption>
+    </figure>
+    <p>OpenCode 12 月 17 日发布 Desktop 2.6.0，把桌面端和内置网页界面从 Electron 与 SolidJS 重写为 Rust 与 Rune，支持 macOS 13+、Windows 10 1803+ 和 Linux glibc 2.31+；官方称启动不再拉起 Chromium，内置浏览器改为按需下载独立引擎，安装包最高缩小约 40%。</p>
+    <p>同版还增加两级子 agent、可热重载的 Psychoscript GUI 插件、隔离的内置浏览器媒体播放、Delta 更新和 AppImage 自动更新。升级有明显破坏性变化：旧 Electron GUI 插件需迁移到 Psychoscript，部分默认布局和链接打开行为也改变。社区同日报告重写后的屏幕阅读器回归，维护者表示已推进分阶段修复；使用辅助技术的用户宜暂缓升级或先确认版本。</p>
+    <div class="links"><a class="ext-link" href="https://opencode.ai/changelog/v2.6.0" target="_blank" rel="noopener noreferrer">↗ OpenCode：v2.6.0 更新日志</a><a class="ext-link" href="https://github.com/anomalyco/opencode/issues/72299" target="_blank" rel="noopener noreferrer">↗ GitHub Issue：2.6 重写后的屏幕阅读器回归</a></div>
+    <div class="why"><b>怎么读</b>摆脱 Electron 是性能和包体的大工程，但原生自绘界面也容易丢掉网页的无障碍语义；升级前先看插件兼容和辅助功能。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">05</span><h2>中国观察</h2></div>
+  <p class="hint">按“政策信号 → 数据 → 市场与外部”排列，末尾固定附化债专栏小结；只收官方与主流财经核实信息。</p>
+  <article>
+    <h3>【政策信号】十三部门发布《核技术应用产业发展指导意见》，划 2030 与 2035 两阶段目标</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>国家原子能机构等十三部门（国防科工局网站 2026-12-17 发布）</span></div>
+    <p>国家原子能机构、国家发展改革委等十三部门 12 月 17 日公开《核技术应用产业发展指导意见》（文件落款 12 月 8 日）。意见提出到 2030 年基础供给稳定自主可控、部分关键技术达国际领先，到 2035 年基本建成高水平现代化产业体系；重点覆盖核医疗、放射性药物、高端射线装备、安检、农业辐照、环保和芯片制造等应用。</p>
+    <p>文件还提出支持多模态、智能体等技术在全产业链应用，建设“云边端”协同算力；通过首台套、首批次、首版次政策、政府采购、投资补助、贷款贴息和产业基金等支持，并鼓励长三角、粤港澳、成渝、环渤海、海南、西北差异化布局。文件是产业指导意见，具体项目、资金规模和实施细则仍待各部门与地方落地。</p>
+    <div class="links"><a class="ext-link" href="https://www.sastind.gov.cn/n10086167/n10086221/c10828123/content.html" target="_blank" rel="noopener noreferrer">↗ 国家国防科工局：核技术应用产业发展指导意见</a></div>
+    <div class="why"><b>怎么读</b>把核技术从传统核工程扩展到医疗、半导体和安检等民用产业，同时把 AI、智能体与云边端算力写进产业任务；后续要看准入、医保支付和融资细则。</div>
+  </article>
+  <article>
+    <h3>【数据】11 月城镇不含在校生 16–24 岁失业率 16.7%，25–29 岁 7.4%</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>国家统计局（界面新闻 2026-12-17 转发）</span></div>
+    <p>国家统计局 12 月 17 日发布 2026 年 11 月分年龄组失业率：全国城镇调查失业率 5.1%；不包含在校生的 16–24 岁劳动力失业率 16.7%，25–29 岁 7.4%，30–59 岁 3.9%。</p>
+    <p>这组数据只反映进入劳动力市场、正在求职或就业的青年；与包含在校生的口径不可直接比较。国家统计局自 2023 年 12 月起调整发布方式，目的在更准确反映毕业后求职青年的就业压力。</p>
+    <div class="links"><a class="ext-link" href="https://www.jiemian.com/article/15459580.html" target="_blank" rel="noopener noreferrer">↗ 界面新闻：国家统计局发布 11 月分年龄组失业率</a><a class="ext-link" href="https://www.stats.gov.cn/sj/zxfb/202401/t20240117_1946641.html" target="_blank" rel="noopener noreferrer">↗ 国家统计局：关于完善分年龄组调查失业率的说明</a></div>
+    <div class="why"><b>怎么读</b>青年失业率按“是否真正进入劳动力市场”单独观察更有意义；把它和整体 5.1% 混在一起谈，会掩盖结构性压力。</div>
+  </article>
+  <article>
+    <h3>【市场与外部】沪指冲高回落收跌 0.17%，两市成交缩至 1.35 万亿元</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>每日经济新闻（2026-12-17）/ 新浪财经行情</span></div>
+    <p>12 月 17 日，A 股主要指数高开后冲高回落。截至收盘，上证指数跌 0.17% 报 3616.04 点，深证成指涨 0.07% 报 10813.23 点，创业板指涨 0.31% 报 2366.47 点，科创 50 跌 0.27%；全市场超 2700 只个股上涨，沪深两市成交额约 1.35 万亿元，较前一日缩量 503 亿元。</p>
+    <p>盘面上，机器人、消费电子、网络安全、通信设备等活跃，光伏、煤炭、汽车整车走弱；上证指数在 7 连阳后首次收阴。行情数据仅作信息记录，不构成投资建议。</p>
+    <div class="links"><a class="ext-link" href="https://finance.sina.com.cn/roll/2026-12-17/doc-inkemqfs0972695.shtml" target="_blank" rel="noopener noreferrer">↗ 每日经济新闻：7 连阳后沪指收阴</a></div>
+    <div class="why"><b>怎么读</b>指数缩量回落但题材活跃，说明资金在存量里轮动；看成交额和板块扩散，比只看一个指数点位更能理解当天的市场。</div>
+  </article>
+  <article>
+    <h3>【化债专栏小结】今日无新增进展</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>财政部 / 中国人民银行 / 公开债市公告与主流财经检索（12 月 17–18 日早间）</span></div>
+    <p>截至北京时间 12 月 18 日 08:30，财政部、中国人民银行及省级财政部门公开公告未检索到新增地方政府隐性债务置换额度、特殊再融资债发行或城投融资平台转型退出方面的权威进展。</p>
+    <p>采集结果中“新增专项债限额内额度基本收官、全年总规模有望达 4.65 万亿元”的财联社报道实为 11 月 25 日旧稿，不计作今日新增；化债专栏今日无新增进展。</p>
+    <div class="links"><a class="ext-link" href="https://www.mof.gov.cn/" target="_blank" rel="noopener noreferrer">↗ 财政部官网</a><a class="ext-link" href="https://www.pbc.gov.cn/" target="_blank" rel="noopener noreferrer">↗ 中国人民银行官网</a></div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">06</span><h2>中国反腐</h2></div>
+  <p class="hint">只收纪检监察机关及最高检等公开通报；按中管干部、省管干部、领域与基层排列，不推测案情。</p>
+  <article>
+    <h3>【省管干部 / 地方金融】原甘肃省农信联社党委副书记、主任李峰接受审查调查</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>甘肃省纪委监委（中新网 2026-12-17 转发）</span></div>
+    <p>中新网 12 月 17 日援引甘肃省纪委监委消息：原甘肃省农村信用社联合社党委副书记、主任李峰涉嫌严重违纪违法，目前正接受甘肃省纪委监委纪律审查和监察调查。</p>
+    <div class="links"><a class="ext-link" href="https://www.chinanews.com.cn/gn/2026/12-17/10750189.shtml" target="_blank" rel="noopener noreferrer">↗ 中新网：原甘肃省农信联社主任李峰接受审查调查</a></div>
+  </article>
+  <article>
+    <h3>【省管干部 / 市县】平顶山市卫东区委原书记张伟被“双开”并移送检察机关</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>河南省纪委监委“清风中原”（中新网 2026-12-17 转发）</span></div>
+    <p>中新网 12 月 17 日援引河南纪委监委“清风中原”消息：经河南省委批准，平顶山市卫东区委原书记张伟被开除党籍、开除公职，违纪违法所得被收缴，涉嫌犯罪问题移送检察机关依法审查起诉。</p>
+    <p>通报认定，张伟对抗组织审查，违规收受礼品、借用管理服务对象车辆，不按规定报告个人有关事项，利用职权为他人谋取人事利益并收受财物，通过民间借贷获取大额回报，并在工程承揽、工程款拨付、职务调整等方面为他人谋利、非法收受巨额财物，构成严重职务违法并涉嫌受贿犯罪。是否构成犯罪及最终刑责仍须由司法机关依法认定。</p>
+    <div class="links"><a class="ext-link" href="https://www.chinanews.com.cn/gn/2026/12-17/10750184.shtml" target="_blank" rel="noopener noreferrer">↗ 中新网：平顶山市卫东区委原书记张伟被“双开”</a></div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">07</span><h2>研报速览</h2></div>
+  <p class="hint">只取公开摘要并标明来源与核验范围；券商预测不等同于事实，不构成投资建议。</p>
+  <article>
+    <h3>招商证券：电网投资有望继续高增，特高压是最快方向之一</h3>
+    <div class="src"><span class="tag t-one">单一来源</span><span>同花顺财经早餐机构版（2026-12-17 公开摘要；未读原研报）</span></div>
+    <p>同花顺 12 月 17 日机构早餐摘要提到，招商证券认为“十五五”期间电网投资有望保持较高增长，特高压是景气度最高的方向之一；摘要称报告预计 2026 年国家电网特高压设备招标额约 580 亿元，同比增长约 160%。</p>
+    <p>以上内容来自公开摘要，原始研报与完整假设未核验，数字为券商预测而非官方统计，也不构成投资建议。</p>
+    <div class="links"><a class="ext-link" href="http://news.10jqka.com.cn/20261217/c682965336.shtml" target="_blank" rel="noopener noreferrer">↗ 同花顺：12 月 17 日机构早餐摘要</a></div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">08</span><h2>免费资源与折扣</h2></div>
+  <p class="hint">今日无新增经官网核实的免费活动；按轮换选择 7 天内未重复的长期计划，并核对当日额度与期限。0 订阅，不代注册、领取或绑卡。</p>
+  <article>
+    <h3>AWS Free Tier：新客户最高 200 美元额度、最长 6 个月，免费计划不会自动转付费</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>AWS 官方 Free Tier 页面与条款（2026-12-17 核对）</span></div>
+    <p>本轮无新增官网可核实免费活动，按 7 天轮换选用 AWS Free Tier。AWS 现行官方说明：新客户加入 Free Plan 可立即获得 100 美元额度，完成指定探索任务最多再得 100 美元，共最高 200 美元；额度可用最长 6 个月或直到用完，以先到者为准。部分服务另有 Always Free 额度，另一些功能仍需升级 Paid Plan。</p>
+    <p>门槛与付款：仅限符合条件的新 AWS 客户，且不能用多个账号重复领取；大多数新客户起步无需银行卡，但 AWS 可能因风控要求验证付款方式，并可能暂扣 1 美元 3 至 5 天。留在 Free Plan 不会产生费用；6 个月到期或额度耗尽后，免费计划到期，不会自动转为付费，若要继续使用需自行升级 Paid Plan，逾期账户可能被关闭并删除资源。</p>
+    <p>官方条款还说明，促销额度不可与其他优惠叠加、不可用于加密货币挖矿，且 AWS 可调整或终止具体优惠；金额、资格和适用区域以注册时控制台与官网为准。</p>
+    <div class="links"><a class="ext-link" href="https://aws.amazon.com/free/" target="_blank" rel="noopener noreferrer">↗ AWS Free Tier 官方页面</a><a class="ext-link" href="https://aws.amazon.com/free/terms/" target="_blank" rel="noopener noreferrer">↗ AWS Free Tier 官方条款</a><a class="ext-link" href="https://aws.amazon.com/start-here/" target="_blank" rel="noopener noreferrer">↗ AWS 官方：Free Plan 起步与常见问题</a></div>
+    <div class="why"><b>怎么读</b>适合短期验证云架构或课程项目，不适合把长期生产服务建在 6 个月额度上；尤其要留意额度耗尽后的资源删除和需要 Paid Plan 的功能。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">09</span><h2>X 巡检</h2></div>
+  <p class="hint">已核对 @zh_micky 登录态；覆盖“为你推荐”“正在关注”、AI / 科技 / 商业三个 Topic、探索趋势与站内最新搜索。广告、返佣、代充与喊单已剔除。</p>
+  <div class="grid">
+    <div class="mini"><h4>趋势与热点</h4><p>右侧“当前趋势”当时显示 Yokoyama、Blanche、Epstien（页面拼写）、Bob Gibson、julie plec、Shiner、Abigail Adams、Demond、Steve Rogers、Stranger Than Heaven、ApesHaveFun、Teamsters，主要集中在美国娱乐、体育和政治；其中 Blanche 与司法部对爱泼斯坦档案法的表态有关，其余大多与 AI 或中国议题无直接关系。</p></div>
+    <div class="mini"><h4>搜索与有效信号</h4><p>按“最新”检索 breaking news、突发、OpenAI、Claude Code、Anthropic、Mistral、MiniMax、Qwen、agent、反腐 通报、免费额度、free tier。有效信号集中在 Mistral 5 预览权重、Claude Code 新版本与最佳实践、OpenCode 原生桌面重写、Claude Quick Write 和 Anthropic Conjectures；未发现可独立核实的当日 Qwen、MiniMax 官方新发布。反腐搜索未替代官方通报核验，免费额度搜索未发现可核实的官方新增活动。</p></div>
+    <div class="mini"><h4>垃圾信息与剔除</h4><p>信息流与搜索中剔除了 t.me 返佣拉群、腾讯 Token 与 CloudBase 转售、国家超算 Token 营销、Firecrawl 未附官方依据的免费宣传、Muse 插件带货、虚拟币与穿搭引流及 $TICKER 喊单；仿冒账号 @0penBot（数字 0）未采用。</p></div>
+  </div>
+  <article class="">
+    <ul class="plain">
+      <li>关注候选 1：@MistralAI，Mistral 官方账号，直接发布开放权重模型、API 价格与许可变化，适合跟进欧洲开放模型路线；仍需你确认后才会关注。</li>
+      <li>关注候选 2：@opencode，OpenCode 官方产品账号，集中发布桌面端、CLI 与插件更新；仍需你确认后才会关注。</li>
+      <li>此前待确认：@ClaudeDevs，Anthropic 官方开发者账号，适合跟进 Claude Code、API 与开发者活动；本次仍未关注。巡检完成后仅保留 @zh_micky 的 x.com/home 主标签页，未改动关注列表与 Topic 设置。</li>
+    </ul>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">10</span><h2>未证实 / 待观察</h2></div>
+  <p class="hint">以下说法缺乏官方或充分独立佐证，不当作确定事实。</p>
+  <article class="warn">
+    <ul class="plain">
+      <li>Firecrawl 免费且免 Key、免注册：X 上多条推广帖如此宣称，但在官方定价页或官方账号未找到可核实公告，暂不写入 08 栏。</li>
+      <li>OpenAI 新图像模型传闻：部分 X 帖仅凭模糊转发或账号动态推测即将发布，OpenAI 没有正式公告或型号说明，暂不作为已发布产品。</li>
+    </ul>
+  </article>
+</section>
+
+<footer>
+  <p><b>来源</b>：官方与一手来源：白宫与美国国会相关报道（ABC News、NBC News、CNBC）、欧盟委员会、OpenAI、Mistral AI 官方公告及模型文档、Anthropic 官方公告与帮助中心、Claude Code GitHub、claude.dev 工程博客、OpenCode 官方更新日志、国防科工局、国家统计局、财政部、中国人民银行、甘肃省与河南省纪委监委（中新网转发）、AWS 官方免费计划与条款。媒体与数据：The Guardian、NPR、Fortune、界面新闻、每日经济新闻、新浪财经、同花顺、Hacker News 与 X 信息流、Topic 及站内最新搜索。</p>
+  <p class="note">标签含义：<span class="tag t-ok">已核实</span> 官方或多源一致；<span class="tag t-one">单一来源</span> 只有一家或一位作者；<span class="tag t-unk">未独立核实</span> 仅为社交平台说法。本简报为公开信息整理，不构成投资建议。生成于 2026-12-18 08:30（北京时间）。</p>
+</footer>
+
+</div>
+</body>
+</html>
