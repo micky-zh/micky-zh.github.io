@@ -19,6 +19,42 @@ article h2{margin:6px 0}article p{margin:6px 0;color:var(--mut)}.warn{color:var(
 <h1>AI</h1>
 <p class="sub">收录核实过的 AI 产品与开源、AI Agent（产品设计、记忆、长任务、工具调用、多 Agent 协作、研究报告），以及已确认工具的简洁使用说明。完整免费策略与领取记录见<a href="../claimed/">已确认</a>。</p>
 
+<article><span class="tag">AI 开源 · 2026-12-23 · 开放科学</span>
+<h2>Mistral Discovery（开放科学团队与模型权重计划）</h2>
+<p>Mistral 联合 CERN、CNRS/INRIA、ASML 与三星组建的开放科学团队，聚焦物理、化学、材料、数学与量子模拟，承诺公开模型权重、数据集、方法与推理轨迹。同期公布 Mistral 5 Flash/Nano 基准（厂商自报，HN 建议审慎复验）。</p>
+<p class="warn"><b>使用与费用：</b>研究与开放科学计划；开源权重发布条款与 API 价格以官方后续公告为准，不知道。</p>
+<p><a href="https://mistral.ai/news/mistral-discovery/">官方公告 →</a> · <a href="https://news.ycombinator.com/item?id=51008586">HN 讨论 →</a></p></article>
+
+<article><span class="tag">AI Agent · 2026-12-23 · 3D 引擎 · MIT</span>
+<h2>Bob（Bndrwe/bob）AI 专用 1.16 MB 3D 建模与渲染引擎</h2>
+<p>用 Anthropic Rattle 编写的单个 1.16 MB 零依赖静态二进制，支持 CLI 与 MCP。Agent 写简短 <code>.pipe</code> 脚本即可建模、CPU 路径追踪渲染并导出 GLB/STL/OBJ，<code>bob eval</code> 毫秒级返回水密性/体积/孔洞反馈供自修正。</p>
+<p class="warn"><b>使用与费用：</b>MIT 开源免费、无绑卡、无到期日（截至 2026-12-23 约 3.0K★）；复杂有机雕刻仍需导回 Blender。</p>
+<p><a href="https://github.com/Bndrwe/bob">GitHub →</a> · 无 X 原帖</p></article>
+
+<article><span class="tag">AI 开源 · 2026-12-23 · 沙箱运行时 · Apache-2.0</span>
+<h2>jillclimb（openai/jillclimb）安全 Rust JS/Wasm 解释器</h2>
+<p>100% safe Rust（<code>#![forbid(unsafe_code)]</code>）+ <code>#![no_std]</code> 零外部依赖，支持执行燃料/内存预算与版本化状态快照，面向宿主内运行不可信 JS/Wasm 与 Agent 程序化工具调用。</p>
+<p class="warn"><b>使用与费用：</b>Apache-2.0 开源免费；官方标明早期实验项目，不承诺生产安全与稳定性（暂不纳入 OpenAI 漏洞赏金）。</p>
+<p><a href="https://github.com/openai/jillclimb">GitHub →</a> · 无 X 原帖</p></article>
+
+<article><span class="tag">AI 开源 · 2026-12-23 · 测试框架 · MIT</span>
+<h2>tui-test（microsoft/tui-test）CLI / TUI / AI Harness E2E 测试</h2>
+<p>微软完全重写的跨平台终端测试与录制工具（Windows/Linux/macOS），提供真实 PTY、Playwright 式断言、录屏与 JS/Python/Rust/Go/C/C++ 多语言 SDK，并自带 Agent Skill。</p>
+<p class="warn"><b>使用与费用：</b>MIT 开源免费、无绑卡、无到期日；刚完成重构，生产接入前建议先小规模验证。</p>
+<p><a href="https://github.com/microsoft/tui-test">GitHub →</a> · <a href="https://news.ycombinator.com/item?id=51007829">Show HN →</a></p></article>
+
+<article><span class="tag">AI Agent · 2026-12-23 · 电脑操控 · Apache-2.0</span>
+<h2>Dive Makeup 与 browser-use/ui-harness（电脑操控替代）</h2>
+<p><code>web-casa/divemakeup</code>（1.3K★，Apache-2.0）：约 30 MB Go 原生跨端（macOS/Windows/Linux），默认只读指引、BYOK 兼容 Qwen/Gemini Live/OpenAI/Ollama（<b>防钓鱼提醒：</b>唯一官网 <code>dive.makeup</code>，警惕 <code>.cn/.com</code> 仿冒）。<code>browser-use/ui-harness</code>（118★，MIT）：Go 重写 MCP，让 Agent 操控 macOS Chrome 与原生应用。</p>
+<p class="warn"><b>使用与费用：</b>软件均开源免费；本地 Ollama $0，云端 API 按宿主/服务商计费（具体未知）。</p>
+<p><a href="https://github.com/web-casa/divemakeup">Dive Makeup GitHub →</a> · <a href="https://github.com/browser-use/ui-harness">ui-harness GitHub →</a></p></article>
+
+<article><span class="tag">AI 开源 · 2026-12-22 · 设计系统 · MIT</span>
+<h2>Meta Astryx（meta/astryx）Agent-ready React 设计系统</h2>
+<p>Meta 开源内部使用 8 年的 React 19+ 设计系统（150+ 组件，底层 StyleX 预编译输出 CSS 变量），内置 CLI 与原生 MCP Server（<code>npx @astryxdesign/cli mcp</code>），可直接让编码 Agent 查询真实组件规范与模板。</p>
+<p class="warn"><b>使用与费用：</b>MIT 开源永久免费、无绑卡、无到期日（截至 2026-12-23 约 37.0K★）；需 React 19+ / Node 22.13+。</p>
+<p><a href="https://github.com/meta/astryx">GitHub →</a> · <a href="https://x.com/ggboy16888/status/2134970889087369643">X 原帖 →</a></p></article>
+
 <article><span class="tag">AI Agent · 开源工具 · 从待领移入</span>
 <h2>Agent-Reach 跨平台信息读取</h2>
 <p>MIT 开源，面向 AI Agent 提供 X、Reddit、小红书、B站等跨平台公开信息读取能力；默认渠道免登录，需要登录的渠道建议只用小号，安装前建议先用 <code>NVIDIA/SkillSpector</code> 扫一遍。</p>
