@@ -19,6 +19,30 @@ article h2{margin:6px 0}article p{margin:6px 0;color:var(--mut)}.warn{color:var(
 <h1>AI</h1>
 <p class="sub">收录核实过的 AI 产品与开源、AI Agent（产品设计、记忆、长任务、工具调用、多 Agent 协作、研究报告），以及已确认工具的简洁使用说明。完整免费策略与领取记录见<a href="../claimed/">已确认</a>。</p>
 
+<article><span class="tag">AI Agent · 2026-12-23 · 旅行 MCP · Apache-2.0</span>
+<h2>Trip.com 携程官方 trip-deals-plugin（免 Key 远程 MCP）</h2>
+<p>携程集团官方开源 Agent 插件与远程 MCP（<code>https://ext-agent-api.trip.com/mcp</code>），免 API Key、免注册账号、免部署即可查询酒店、机票、火车票与租车参考价（2026-12-23 实测返回 <code>Trip.com v2</code>）。仅发送搜索条件，返回带返佣归因的 Trip.com 跳转链接，下单仍在官网。</p>
+<p class="warn"><b>使用与费用：</b>Apache-2.0 开源免费（334★），免绑卡；共享端点有限速，机票为缓存票价，实际订票按订单付费。</p>
+<p><a href="https://github.com/Trip-com-Group/trip-deals-plugin">GitHub →</a> · <a href="https://x.com/777iiikk/status/2135339714626433167">X 原帖 →</a> · <a href="https://x.com/Jackmudr/status/2135566503311548549">X 原帖 2 →</a></p></article>
+
+<article><span class="tag">AI 开源 · 2026-12-23 · 浏览器 MCP · BSD-3-Clause</span>
+<h2>ChromeDevTools/chrome-devtools-mcp（Google 官方 Chrome 操控 MCP）</h2>
+<p>Chrome 官方团队开源的 MCP Server 与 CLI，让编码 Agent 直接操控与调试最新版 Chrome（自动化点击、网络/控制台/性能 trace 与截图）。仅正式支持 Google Chrome 与 Chrome for Testing。</p>
+<p class="warn"><b>使用与费用：</b>BSD-3-Clause 开源免费（64.1K★），免绑卡；注意 MCP 客户端可读取浏览器实例内数据，勿暴露敏感登录态；性能工具可能向 CrUX API 发送 trace URL。</p>
+<p><a href="https://github.com/ChromeDevTools/chrome-devtools-mcp">GitHub →</a> · <a href="https://developer.chrome.com/docs/devtools/agents">官方文档 →</a> · <a href="https://x.com/hchuao/status/2135590722552131883">X 原帖 →</a></p></article>
+
+<article><span class="tag">AI Agent · 2026-12-23 · 官方 Skills · Apache-2.0</span>
+<h2>Cloudflare 官方 Agent Skills（cloudflare/skills）</h2>
+<p>Cloudflare 官方维护的 Agent Skills 集合，覆盖 Workers、Agents SDK 与开发者平台，支持 Codex、Claude Code、VS Code、Cursor 及 <code>npx skills</code>，原生插件模式可同时接入指引与 Cloudflare MCP Server。</p>
+<p class="warn"><b>使用与费用：</b>Apache-2.0 开源免费（3.8K★），免绑卡；操作自有域名与 Workers 需授权本人账号，云资源按自身档位计费。</p>
+<p><a href="https://github.com/cloudflare/skills">GitHub →</a> · <a href="https://x.com/hgg1668/status/2135425634876756183">X 原帖 →</a></p></article>
+
+<article><span class="tag">AI 开源 · 2026-12-23 · 实验性端点 · 未正式文档化</span>
+<h2>Google Search Console 官方远程 MCP 端点</h2>
+<p>SEO 社区发现的未公告端点 <code>https://searchconsole.googleapis.com/mcp</code>（2026-12-23 实测 POST <code>tools/list</code> 返回 HTTP 200 及只读 <code>searchanalytics.query</code> 工具定义），可查点击/展示/CTR/排名并支持 AI Overviews/AI Mode 维度。</p>
+<p class="warn"><b>使用与费用：</b>尚未列入 Google 官方 MCP 文档目录，按实验性能力对待；查询自有站点数据需 OAuth 鉴权，暂未见额外收费。</p>
+<p><a href="https://searchconsole.googleapis.com/mcp">MCP 端点 →</a> · <a href="https://x.com/fabienr34/status/2135464623382184244">X 原帖 →</a></p></article>
+
 <article><span class="tag">AI 开源 · 2026-12-23 · 开放科学</span>
 <h2>Mistral Discovery（开放科学团队与模型权重计划）</h2>
 <p>Mistral 联合 CERN、CNRS/INRIA、ASML 与三星组建的开放科学团队，聚焦物理、化学、材料、数学与量子模拟，承诺公开模型权重、数据集、方法与推理轨迹。同期公布 Mistral 5 Flash/Nano 基准（厂商自报，HN 建议审慎复验）。</p>

@@ -160,6 +160,14 @@
     <div class="links"><a class="ext-link" href="https://www.workbuddy.ai/pricing" target="_blank" rel="noopener noreferrer">↗ WorkBuddy 官方定价页</a><a class="ext-link" href="https://x.com/WorkBuddy_AI/status/2135409449728946422" target="_blank" rel="noopener noreferrer">↗ @WorkBuddy_AI 官方推文</a></div>
     <div class="why"><b>怎么读</b>腾讯系官方桌面办公 Agent，签到白嫖门槛低，注意签到积分月底清零、别为了凑天数浪费时间。</div>
   </article>
+  <article>
+    <h3>【下午 16:40 补充】Kaggle 免费 GPU 算力（每周 30 小时双 T4）+ Elements of AI 免费官方证书</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Kaggle 官方文档 / kaggle-cli / elementsofai.com / @soybean_ai / @routeking_（2026-12-23 下午）</span></div>
+    <p><b>Kaggle 免费 GPU 算力</b>：Google 旗下 Kaggle 提供每周约 <b>30 小时 GPU</b>（T4×2，合计 32GB 显存；原 P100 已退役）及约 20 小时 TPU，每周六 00:00 UTC 重置、不跨周累计（30h×52 约 1,560h/年），单会话最长 12 小时。<b>免费策略</b>：长期免费 $0，无续费，<b>免绑卡、无自动续费，但须绑定手机号验证</b>才能开启 GPU 与联网；到期日不知道（政策可调整）。配套官方 CLI <code>Kaggle/kaggle-cli</code>（Apache-2.0，7,764★，2026-12-22 活跃）。</p>
+    <p><b>Elements of AI 免费课程与证书</b>：芬兰赫尔辛基大学与 MinnaLearn 联合推出的零基础 6 章在线 AI 课程，完成 ≥90% 练习且正确率 ≥50% 可领免费数字结业证书（非学位；ECTS 学分须按学期另行注册）。<b>免费策略</b>：长期免费 $0，无续费，免绑卡、无自动续费，到期日不知道。</p>
+    <p><b>排雷备注（不入 /free/）</b>：① <b>AgentPhone $5 额度</b>（<code>@JHH9396</code>）：<code>agentphone.ai/pricing</code> 号码项明写 <code>Card on file, auto-recharge</code> 且技能仓无开源许可；② <b>Google Cloud 新客赠金（$387 + Conversational Agents $600/$1000）</b>（<code>@peijiancc</code>）：需绑卡开 Billing，超额/升级扣卡；③ <b>Northwest 免费 .com 脚本</b>（<code>@Lovislexus</code>）：绑定企业服务框架且需填卡；④ <b>OpenAI Voyager / GPT-Ada</b>（<code>@sanzhijimo</code>）：实核仅面向企业/研究机构，无个人自助通道。</p>
+    <div class="links"><a class="ext-link" href="https://www.kaggle.com/docs/notebooks" target="_blank" rel="noopener noreferrer">↗ Kaggle 官方文档</a><a class="ext-link" href="https://github.com/Kaggle/kaggle-cli" target="_blank" rel="noopener noreferrer">↗ kaggle-cli</a><a class="ext-link" href="https://x.com/soybean_ai/status/2135562266615697575" target="_blank" rel="noopener noreferrer">↗ Kaggle X 原帖</a><a class="ext-link" href="https://www.elementsofai.com/" target="_blank" rel="noopener noreferrer">↗ Elements of AI</a><a class="ext-link" href="https://x.com/routeking_/status/2135581411109163189" target="_blank" rel="noopener noreferrer">↗ 证书 X 原帖</a></div>
+  </article>
 </section>
 
 <section>
@@ -216,6 +224,13 @@
     <div class="links"><a class="ext-link" href="https://github.com/microsoft/tui-test" target="_blank" rel="noopener noreferrer">↗ GitHub：microsoft/tui-test</a><a class="ext-link" href="https://news.ycombinator.com/item?id=51007829" target="_blank" rel="noopener noreferrer">↗ Show HN 讨论</a></div>
     <div class="why"><b>怎么读</b>相比满屏刷新的 Agent 套壳仓库，真正补齐「终端 Agent 自动化回归测试」基础设施的工具更耐看。</div>
   </article>
+  <article>
+    <h3>【下午 16:40 补充】Chrome DevTools 官方 MCP（64.1K★）与 Google Search Console 未公告 MCP 端点</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>GitHub API / 端点实测 / @hchuao / @fabienr34（2026-12-23 下午）</span></div>
+    <p><b>ChromeDevTools/chrome-devtools-mcp</b>（<b>64,112★ / BSD-3-Clause / 2026-12-23 活跃</b>）：Chrome 官方团队维护的 MCP Server 与 CLI，让编码 Agent 直接操控和调试最新版 Chrome（自动化、网络/控制台/性能 trace 与截图）。仅正式支持 Google Chrome 与 Chrome for Testing；官方提醒 MCP 客户端可读取浏览器实例内数据，勿挂载敏感登录态，性能工具可能向 CrUX API 发送 trace URL。</p>
+    <p><b>Google Search Console 未公告远程 MCP 端点</b>（<code>https://searchconsole.googleapis.com/mcp</code>）：2026-12-23 实测 POST <code>tools/list</code> 返回 HTTP 200 JSON-RPC 工具列表（含只读 <code>searchanalytics.query</code>，支持 AI Overviews / AI Mode 维度）。但尚未列入 Google 官方 MCP 文档目录，按实验性能力对待，查询自身数据需 OAuth 鉴权。</p>
+    <div class="links"><a class="ext-link" href="https://github.com/ChromeDevTools/chrome-devtools-mcp" target="_blank" rel="noopener noreferrer">↗ chrome-devtools-mcp</a><a class="ext-link" href="https://developer.chrome.com/docs/devtools/agents" target="_blank" rel="noopener noreferrer">↗ Chrome 官方文档</a><a class="ext-link" href="https://x.com/hchuao/status/2135590722552131883" target="_blank" rel="noopener noreferrer">↗ @hchuao 原帖</a><a class="ext-link" href="https://x.com/fabienr34/status/2135464623382184244" target="_blank" rel="noopener noreferrer">↗ @fabienr34 原帖</a></div>
+  </article>
 </section>
 
 <section>
@@ -252,6 +267,14 @@
     <p><b>单一来源待复核</b>：X 关注信息流中 <code>@bot</code>（2026-12-22 23:02 UTC）发帖称「所有 Grok Bot 用户周额度翻倍至 1 月 4 日」；因本轮浏览遇到 X 单帖接口空载且搜索引擎尚未索引该公告，暂标<b>单一来源</b>，未列入 ① 免费薅羊毛，建议相关付费用户直接在客户端用量页核实。</p>
     <div class="links"><a class="ext-link" href="https://x.com/OpenBot_/status/2135322900638912983" target="_blank" rel="noopener noreferrer">↗ @OpenBot_ 发布推文</a><a class="ext-link" href="https://x.com/Muse/status/2135389912715370580" target="_blank" rel="noopener noreferrer">↗ @Muse Instacart 公告</a><a class="ext-link" href="https://x.com/bot/status/2135511441415491678" target="_blank" rel="noopener noreferrer">↗ @bot 推文（待复核）</a></div>
     <div class="why"><b>怎么读</b>Agent 产品正在加速往「真实交易闭环（Instacart）」与「跨平台迁移（ZIP 导入）」方向补课。</div>
+  </article>
+  <article>
+    <h3>【下午 16:40 补充】Trip.com 携程官方免 Key 远程 MCP、Cloudflare Skills 与两款社区工具</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>GitHub API / MCP 端点实测 / @777iiikk / @Jackmudr / @hgg1668（2026-12-23 下午）</span></div>
+    <p><b>Trip-com-Group/trip-deals-plugin</b>（<b>334★ / Apache-2.0 / 2026-12-22 活跃</b>）：携程集团官方 Agent 插件与远程 MCP（<code>https://ext-agent-api.trip.com/mcp</code>），免 API Key、免账号、免部署即可查询酒店、机票、火车票与租车参考价（2026-12-23 实测返回 <code>Trip.com v2</code>）。仅传搜索条件，返回带返佣归因的 Trip.com 跳转链接；共享端点有限速，机票为缓存价。</p>
+    <p><b>cloudflare/skills</b>（<b>3,765★ / Apache-2.0 / 2026-12-17 活跃</b>）：Cloudflare 官方 Agent Skills 集合，覆盖 Workers、Agents SDK 与开发者平台，支持 Codex、Claude Code、VS Code、Cursor 及 <code>npx skills</code>，原生插件模式附带 Cloudflare MCP Server。</p>
+    <p><b>其余社区项目记录</b>：① <b>yb2460/Harness-Anything</b>（3,663★ / MIT / 最近推送 2026-10-09，逾 2 个月未更新）：仅限 Windows COM 驱动 WPS/MS Office/Photoshop/Zotero，非跨平台；② <b>shuo4476-ship-it/muse-active-learning</b>（559★ / MIT / 2026-12-11）：主动学习 Skill，但 README 含 QQ 群二维码且安装会改动全局 <code>AGENTS.md</code>，须先人工审查。</p>
+    <div class="links"><a class="ext-link" href="https://github.com/Trip-com-Group/trip-deals-plugin" target="_blank" rel="noopener noreferrer">↗ Trip.com 插件仓库</a><a class="ext-link" href="https://x.com/777iiikk/status/2135339714626433167" target="_blank" rel="noopener noreferrer">↗ @777iiikk 原帖</a><a class="ext-link" href="https://github.com/cloudflare/skills" target="_blank" rel="noopener noreferrer">↗ cloudflare/skills</a><a class="ext-link" href="https://x.com/hgg1668/status/2135425634876756183" target="_blank" rel="noopener noreferrer">↗ @hgg1668 原帖</a><a class="ext-link" href="https://github.com/yb2460/Harness-Anything" target="_blank" rel="noopener noreferrer">↗ Harness-Anything</a></div>
   </article>
 </section>
 
@@ -341,7 +364,7 @@
 
 <footer>
   <p><b>来源</b>：官方与一手来源：Mistral AI（Discovery）、OpenAI（ChatGPT for Financial Services / GPT-6.3 Astra、Safety Cases、jillclimb）、Anthropic（OSS Scanner 首期报告、Covered Models 强制数据留存文档）、MegaSeek 定价与隐私页、Ghostdock 官网、Tencent WorkBuddy 定价页、Apple 安全公告、最高人民检察院、财政部、上海证券交易所、Bndrwe/bob、microsoft/tui-test、web-casa/divemakeup、PycKamil/skyfall、browser-use/ui-harness、NVIDIA/NOCA、meta/astryx GitHub 仓库。独立核查与媒体：Reuters、Bloomberg、METR、The Hacker News、Hacker News、Product Hunt、Gary Gitton、DW、《瞭望》、财联社、界面新闻、36Kr、X 时间线。</p>
-  <p class="note">标签含义：<span class="tag t-ok">已核实</span> 官方或多源一致；<span class="tag t-one">单一来源</span> 只有一家或一位作者；<span class="tag t-unk">未独立核实</span> 仅为社交平台说法。本简报为公开信息整理，不构成投资建议。生成于 2026-12-23 08:25（北京时间）。</p>
+  <p class="note">标签含义：<span class="tag t-ok">已核实</span> 官方或多源一致；<span class="tag t-one">单一来源</span> 只有一家或一位作者；<span class="tag t-unk">未独立核实</span> 仅为社交平台说法。本简报为公开信息整理，不构成投资建议。生成于 2026-12-23 08:25（北京时间）；下午 16:40 轮次补充见各节「下午 16:40 补充」。</p>
 </footer>
 
 </div>
