@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>今日情报简报 · 2026-12-24</title>
+<style>
+  :root{
+    color-scheme:light;
+    --ink:#14171a; --ink2:#3d454e; --ink3:#6b7683;
+    --line:#e3e6ea; --bg:#fbfaf8; --card:#fff;
+    --accent:#b3341f; --accent2:#0f5c4a;
+    --ok:#0f6b45; --okbg:#e7f3ec;
+    --one:#8a5a00; --onebg:#fbf1dc;
+    --unk:#5b6472; --unkbg:#eceff3;
+    --media-bg:#f7f5f0;
+    --link-bg:#f3f8f6; --link-line:#d7e5e0; --link-hover:#e7f3ec;
+    --th-bg:#f5f3ef;
+    --warn-bg:#fff8f5; --warn-line:#f0d6cd;
+    --underline:#cfdad6;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{
+      color-scheme:dark;
+      --ink:#e8eaed; --ink2:#c3cbd3; --ink3:#8f9aa5;
+      --line:#2e363c; --bg:#111416; --card:#191e22;
+      --accent:#ff7a63; --accent2:#6ed3b7;
+      --ok:#74dba4; --okbg:#17382a;
+      --one:#f0c06b; --onebg:#3a2d16;
+      --unk:#b4bfcc; --unkbg:#29323b;
+      --media-bg:#111518;
+      --link-bg:#142a24; --link-line:#294940; --link-hover:#1c3a31;
+      --th-bg:#20262b;
+      --warn-bg:#281c19; --warn-line:#5b372e;
+      --underline:#36564d;
+    }
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    line-height:1.75; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:860px;margin:0 auto;padding:48px 24px 80px}
+  header{border-bottom:3px solid var(--ink);padding-bottom:22px;margin-bottom:12px}
+  .kicker{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);font-weight:700}
+  h1{font-family:Georgia,"Songti SC","Noto Serif SC",serif;font-size:42px;line-height:1.2;margin:10px 0 6px;letter-spacing:-.01em}
+  .sub{color:var(--ink3);font-size:14px;margin:0}
+  .meta{display:flex;flex-wrap:wrap;gap:18px;margin-top:16px;font-size:13px;color:var(--ink3)}
+  .meta b{color:var(--ink2);font-weight:600}
+
+  .cover{margin:24px 0 28px;background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+  .cover img{display:block;width:100%;max-height:380px;object-fit:cover}
+  .cover figcaption{padding:8px 14px;font-size:12.5px;color:var(--ink3);border-top:1px solid var(--line)}
+
+  .lede{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);padding:22px 24px;margin:28px 0 36px;border-radius:2px}
+  .lede h2{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 12px;font-family:inherit}
+  .lede ol{margin:0;padding-left:20px}
+  .lede li{margin:6px 0}
+
+  section{margin:44px 0 0}
+  .sec-head{display:flex;align-items:baseline;gap:12px;border-top:1px solid var(--line);padding-top:18px}
+  .num{font-family:Georgia,serif;font-size:13px;color:var(--accent);font-weight:700;letter-spacing:.08em}
+  h2{font-family:Georgia,"Songti SC","Noto Serif SC",serif;font-size:24px;margin:0;letter-spacing:-.01em}
+  .hint{font-size:12.5px;color:var(--ink3);margin:4px 0 0 34px}
+
+  article{background:var(--card);border:1px solid var(--line);border-radius:2px;padding:20px 22px;margin:16px 0}
+  article h3{font-size:18px;line-height:1.45;margin:0 0 6px;font-weight:700}
+  .src{font-size:12.5px;color:var(--ink3);margin-bottom:12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  article p{margin:8px 0;color:var(--ink2);font-size:15px}
+  .media{margin:14px 0 10px;border:1px solid var(--line);border-radius:4px;overflow:hidden;background:var(--media-bg)}
+  .media img{display:block;width:100%;max-height:360px;object-fit:cover}
+  .media figcaption{padding:6px 12px;font-size:12px;color:var(--ink3);border-top:1px solid var(--line);background:var(--card)}
+  .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  .ext-link{display:inline-flex;align-items:center;gap:4px;font-size:12.5px;font-weight:600;color:var(--accent2);background:var(--link-bg);border:1px solid var(--link-line);border-bottom:1px solid var(--link-line);padding:3px 10px;border-radius:999px;text-decoration:none}
+  .ext-link:hover{background:var(--link-hover);border-color:var(--accent2)}
+  .why{border-top:1px dashed var(--line);margin-top:12px;padding-top:10px;font-size:14px;color:var(--ink2)}
+  .why b{color:var(--accent2);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;margin-right:6px}
+
+  .tag{display:inline-block;font-size:11px;font-weight:700;padding:1px 7px;border-radius:3px;letter-spacing:.04em;white-space:nowrap}
+  .t-ok{color:var(--ok);background:var(--okbg)}
+  .t-one{color:var(--one);background:var(--onebg)}
+  .t-unk{color:var(--unk);background:var(--unkbg)}
+
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:640px){.grid{grid-template-columns:1fr}h1{font-size:32px}}
+  .mini{background:var(--card);border:1px solid var(--line);padding:16px 18px;border-radius:2px}
+  .mini h4{margin:0 0 6px;font-size:15px}
+  .mini p{margin:0;font-size:13.5px;color:var(--ink2);line-height:1.65}
+
+  table{width:100%;border-collapse:collapse;background:var(--card);font-size:14px;margin:8px 0 4px}
+  th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink3);background:var(--th-bg)}
+  td:first-child{white-space:nowrap;color:var(--ink2);font-weight:600}
+
+  ul.plain{padding-left:18px;margin:8px 0}
+  ul.plain li{margin:5px 0;color:var(--ink2);font-size:14.5px}
+
+  .warn{background:var(--warn-bg);border:1px solid var(--warn-line);border-left:4px solid var(--accent)}
+  .warn h3{font-size:16px}
+
+  .feed{font-size:14px;color:var(--ink2)}
+  .feed b{color:var(--ink)}
+
+  footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;font-size:12.5px;color:var(--ink3)}
+  footer a,article a{color:var(--accent2);text-decoration:none;border-bottom:1px solid var(--underline)}
+  .note{font-size:12.5px;color:var(--ink3);margin-top:10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="kicker">Daily Intelligence Brief</div>
+  <h1>今日情报简报</h1>
+  <p class="sub">免费薅羊毛 · AI产品与开源 · AI Agent · 中国经济与化债 · 其他值得留的</p>
+  <div class="meta">
+    <span><b>2026 年 12 月 24 日（周四）</b></span>
+    <span>北京时间 08:05 更新</span>
+    <span>23 条 · 约 12 分钟</span>
+  </div>
+</header>
+
+
+
+<div class="lede">
+  <h2>三句话</h2>
+  <ol>
+    <li>① 免费薅羊毛今日无新增活动，按规则轮换官网复核的 Oracle Cloud Always Free：AMD 2 台 1/8 OCPU、1 GB 微实例；Arm Ampere A1 现为每月 1,500 OCPU 小时 + 9,000 GB 小时，约 2 核 12 GB，旧教程的 4 核 24 GB 已超额；注册需银行卡验证，闲置实例可能被回收。② AI 产品与开源：智谱 GLM-5.4 开放约 754B 参数权重但采用自定义许可，Kimi K3.2 Flash 公布低价而 API/权重尚待开放；OpenAI 展示仅限 Voyager 的 GPT-Ada 可编辑动画预览。开源精选 Microsoft FreeHand（MIT、Alpha、无沙箱）与 Inferrax（Apple Silicon 原生 Rust 推理引擎，性能自报、早期）。</li>
+    <li>③ AI Agent：Anthropic 公布约 7,700 万行 Lean 4 量子拓扑形式化库，但尚无正式同行评审、公开版也未能一次统一构建；DeepSeek Harness v0.4.0-alpha.1 改善 CUA 键鼠授权与多工作区；Claude Opus 5.6 / Sonnet 5.6 的 Structured Outputs v2 不再保证响应匹配 Schema。</li>
+    <li>④ 中国经济与化债：央行在港发行 600 亿元央票，境内公开市场净回笼 1,300 亿元，10 年期国债约 1.511%；美方宣布中美贸易休战延长 6 个月至 2027-07-10，中方未即时确认，稀土新限制传闻仍属匿名信源。⑤ 其他：重庆原市长胡衡华被开除党籍和公职；Altman 倡议美国设联邦 AI 监管机构；Cloudflare 删除“不训练 LLM”旧表述，但尚不能证明客户数据已被用于训练。</li>
+  </ol>
+</div>
+
+<section>
+  <div class="sec-head"><span class="num">①</span><h2>免费薅羊毛</h2></div>
+  <p class="hint">只收官网可核实、写明费用/绑卡/续费/到期日的候选。今日无新增活动，按规则从常青清单轮换 1 条并复核当天官方条款；0 订阅，不代注册、不领取、不绑卡。</p>
+  <article>
+    <h3>【常青轮换】Oracle Cloud Always Free：AMD 微型机 2 台，Arm A1 现为 2 核 12 GB（需卡验证）</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Oracle Cloud Free Tier 官方资源文档与 FAQ（2026-12-24 复核）</span></div>
+    <p>免费策略与当天条款：<b>免费多久</b>：Always Free 长期有效，新账号另送 30 天 US$300 试用额度，试用结束不手动升级也仍保留 Always Free；<b>是否付费</b>：Always Free 档 $0；<b>续费多少</b>：无月费、无自动续费；<b>适用门槛</b>：支持地区的新账户；<b>绑卡与自动续费</b>：<b>注册必须用信用卡或可当信用卡用的借记卡做身份验证</b>，可能产生临时预授权并在数日内退回，不接受带 PIN 的借记卡、虚拟卡、单次卡或预付卡；不会自动升级付费，升级 Pay As You Go 需手动；<b>到期日</b>：Always Free 无固定到期日（政策可调整），但闲置算力可能被回收。</p>
+    <p>额度与旧教程纠偏：<b>AMD</b> 最多 2 台 <code>VM.Standard.E2.1.Micro</code>，每台 1/8 OCPU、1 GB 内存、公网最高 50 Mbps；<b>Arm Ampere A1</b> 官方文档已改为每月 1,500 OCPU 小时 + 9,000 GB 小时，折合 Always Free <b>2 OCPU、12 GB 内存</b>，可开 1 台 2 核 12G 或 2 台 1 核 6G，<b>不是旧教程常写的 4 核 24 GB</b>。块存储合计 200 GB（含启动盘，每盘最低 47 GB）、外网流量每月 10 TB。热门区域常无库存；若 7 天内 CPU 95 分位、网络利用率（A1 另看内存）均低于 20%，空闲实例可能被 Oracle 收回。</p>
+    <div class="links"><a class="ext-link" href="https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier_topic-Always_Free_Resources.htm" target="_blank" rel="noopener noreferrer">↗ Oracle Always Free 官方文档</a><a class="ext-link" href="https://www.oracle.com/cloud/free/faq" target="_blank" rel="noopener noreferrer">↗ Oracle Free Tier 官方 FAQ</a><a class="ext-link" href="https://www.oracle.com/cloud/free/" target="_blank" rel="noopener noreferrer">↗ Oracle Cloud Free Tier 入口</a></div>
+    <div class="why"><b>怎么读</b>很多人还在按旧教程的 4 核 24G 找机器，先把新额度和绑卡验证/闲置回收条件看清；重视长期稳定业务时，不建议把免费额度当唯一方案。无 X 原帖（常青候选轮换）。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">②</span><h2>AI产品与开源</h2></div>
+  <p class="hint">前沿模型发布、官方产品预览与 0–3 个经 README、许可和社区反馈实核的开源项目；性能数字区分厂商自报与独立复测。</p>
+  <article>
+    <h3>智谱 GLM-5.4 开放约 754B 参数权重：Loop Transformer、1M 上下文，采用自定义许可</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Hugging Face 模型卡 / GLM-5.4 License / Z.ai 官方博客 / HN 328 分（2026-12-23）</span></div>
+    <p>发布内容：<b>GLM-5.4</b> 是智谱首个 Loop Transformer 旗舰，官方称 28 层循环两次、支持 <b>1M 上下文、128K 输出</b>与 24 层视觉编码器，并自报“达到 2T–3T 参数模型智能水平”（厂商自述，非独立复测）。Hugging Face 元数据列总参数 <b>753,985,860,610</b>（约 754B）：MXFP8 仓库合计约 780.25 GB、282 个分片，BF16 版本约 1,507.99 GB，普通个人设备难以本地全量部署。</p>
+    <p>许可与门槛：不是 MIT/Apache，而是自定义 <b>GLM-5.4 License</b>。权重、推理与训练代码允许免费使用、修改、分发和微调；若被许可方或关联方经营“模型即服务（MaaS）”且任意连续 12 个月合计收入超过 <b>10 亿美元</b>，商业使用前需通过 Z.ai 安全审查。仅将能力嵌入终端产品，或单纯转发请求至他人托管模型，不落入该 MaaS 定义。</p>
+    <div class="links"><a class="ext-link" href="https://huggingface.co/zai-org/GLM-5.4" target="_blank" rel="noopener noreferrer">↗ Hugging Face：GLM-5.4</a><a class="ext-link" href="https://huggingface.co/zai-org/GLM-5.4-BF16" target="_blank" rel="noopener noreferrer">↗ BF16 权重仓库</a><a class="ext-link" href="https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">↗ GLM-5.4 License 原文</a><a class="ext-link" href="https://z.ai/blog/glm-5.4" target="_blank" rel="noopener noreferrer">↗ Z.ai 官方博客</a></div>
+    <div class="why"><b>怎么读</b>规模仍是数据中心级，真正值得先看的是循环架构与新许可的收入门槛，不要被“开源”二字带成无条件商用。</div>
+  </article>
+  <article>
+    <h3>Kimi K3.2 Flash：1M 上下文、原生图像/视频输入，公布 $0.30/$1.20 计划价</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Kimi 官方博客与 API 文档 / HN 470 分 / Product Hunt（2026-12-23）</span></div>
+    <p>定位与能力：月之暗面首个 Flash 模型，提供 <b>1M 上下文</b>、原生图片/视频输入，面向高频低延迟、成本敏感任务，也可为 K3.1 Pro 跑并行子代理。官方称已上线 Kimi Work、Kimi Code、Kimi.ai 与 App（推送最多约 12 小时），同时承认 K3.1 Pro 在更难任务上更强、与前沿模型仍有差距；评测为厂商自报。</p>
+    <p>价格与可用性：API 文档列出 <b>$0.30/百万输入 Token、$1.20/百万输出、$0.006/百万缓存输入</b>；但官方博客写明面向 API 与权重“未来几周内”开放，中文快速入门页目前也未上线公开 API。不要把它当成已普遍可调用的 $0.30 模型，更不是免费资源。</p>
+    <div class="links"><a class="ext-link" href="https://www.kimi.ai/blog/kimi-k3-2-flash" target="_blank" rel="noopener noreferrer">↗ Kimi K3.2 Flash 官方博客</a><a class="ext-link" href="https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart" target="_blank" rel="noopener noreferrer">↗ Kimi API 快速入门</a><a class="ext-link" href="https://news.ycombinator.com/item?id=51019176" target="_blank" rel="noopener noreferrer">↗ HN 讨论（470 分）</a></div>
+    <div class="why"><b>怎么读</b>价格和速度定位很激进，但先确认所在渠道是否已开放，别按媒体标题提前接入生产。</div>
+  </article>
+  <article>
+    <h3>OpenAI 展示 GPT-Ada「Animating worlds」可编辑动画预览，仅限 Voyager 获选机构</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>OpenAI 官方博客（2026-12-23）</span></div>
+    <p>演示内容：GPT-Ada 可编写代码并操作专业 3D 工具，把角色、环境、镜头与光照拆成可分别编辑的资产；艺术家既能用对话让模型修改，也可随时接管手动调整。这是模型与专业动画工作流的深度预览，不是一键生成成片的消费级产品。</p>
+    <p>可用范围：仅面向 OpenAI <b>Voyager</b> 计划的获选公司与研究机构；官方未公布公开定价、个人申请入口或正式一般可用日期。第三方所谓“个人申请链接”不可当作官方入口。</p>
+    <div class="links"><a class="ext-link" href="https://openai.com/index/animating-worlds" target="_blank" rel="noopener noreferrer">↗ OpenAI：Animating worlds</a></div>
+    <div class="why"><b>怎么读</b>对专业创作流程的意义是「可拆分、可回改、可接管」，而非一句话产完整电影；普通用户今天还用不上。</div>
+  </article>
+  <article>
+    <h3>【精选开源 1/2】Microsoft FreeHand：约 200 字提示 + 一个 bash 工具的极简 Agent 框架</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>microsoft/FreeHand（14.4K★，MIT，Alpha）/ 项目页 / arXiv:2612.02442（2026-12-23）</span></div>
+    <p>具体强在哪：不给模型堆复杂工作流，只给约 <b>200 字运行时说明与一个 <code>bash</code> 工具</b>，让模型自行写代码、调工具、管理上下文。项目论文自报在 5 个领域、3 族模型、11 组设置中取得最高分且成本最低（相对 Codex、Claude Code、Gemini CLI 等平均高 5.1 分、成本低 45%）；这些是作者自报，且只适合强模型，弱模型上传统 harness 往往仍更好，需独立复测。</p>
+    <p>安全与成熟度：MIT 许可、项目明标 <b>Alpha</b>，并且<b>没有沙箱、没有命令审批</b>，模型命令直接以当前用户权限运行。只能在容器或虚拟机里测试不可信任务；Windows 原生支持仍是预览、部分环境需源码构建。借鉴其极简设计可以，不应直接拿来跑生产或不可信模型。</p>
+    <div class="links"><a class="ext-link" href="https://github.com/microsoft/FreeHand" target="_blank" rel="noopener noreferrer">↗ GitHub：microsoft/FreeHand</a><a class="ext-link" href="https://microsoft.github.io/FreeHand" target="_blank" rel="noopener noreferrer">↗ 项目主页</a><a class="ext-link" href="https://arxiv.org/abs/2612.02442" target="_blank" rel="noopener noreferrer">↗ 论文 arXiv:2612.02442</a><a class="ext-link" href="https://pypi.org/project/freehand-ai/" target="_blank" rel="noopener noreferrer">↗ PyPI：freehand-ai</a></div>
+    <div class="why"><b>怎么读</b>把上下文与工具预算交给模型是重要研究信号，但“无沙箱”这一条足以让普通用户先远观，别被高分截图带去裸机运行。</div>
+  </article>
+  <article>
+    <h3>【精选开源 2/2】Inferrax（erfanzar/inferrax）：Apple Silicon 原生 Rust + Metal 4.1 推理引擎</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>GitHub / Show HN 293 分 / README（2026-12-23）</span></div>
+    <p>具体强在哪：用 Rust + Metal 4.1 从零实现，直接以只读 <code>mmap</code> 读取 MLX SafeTensors，不依赖 Python、MLX 运行时或 <code>llama.cpp</code>，提供 OpenAI/Anthropic 兼容接口，可接 Claude Code 等客户端。MIT 许可，12 月 22 日刚建仓，增长很快。</p>
+    <p>性能口径与坑：README 自报在 64 GB M5 Max 上让 <b>Mistral Large 5 95B-A7B MoE</b> 以约 <b>23.19 GiB</b> 峰值内存运行（结合 MXFP4 量化与选择性专家驻留），但属作者自测，依赖硬件、量化与投机解码，尚无独立复现；项目仅支持 Apple Silicon、文本输入，发布当天已有崩溃与 M1 Pro 加载失败等 issue，早期不宜当生产引擎。</p>
+    <div class="links"><a class="ext-link" href="https://github.com/erfanzar/inferrax" target="_blank" rel="noopener noreferrer">↗ GitHub：erfanzar/inferrax</a><a class="ext-link" href="https://news.ycombinator.com/item?id=51022963" target="_blank" rel="noopener noreferrer">↗ Show HN 讨论（293 分）</a></div>
+    <div class="why"><b>怎么读</b>相对 MLX 的差异是“原生、无 Python、可控内存”，适合当研究基线与内存优化样本，不要被 23 GiB 标题带成通用生产承诺。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">③</span><h2>AI Agent</h2></div>
+  <p class="hint">涵盖 Agent 产品设计、记忆、长任务、工具调用、多 Agent 协作、形式化研究与开发接口变化；原电脑操控方向已并入本类。</p>
+  <article>
+    <h3>Anthropic 与数学家公开约 7,700 万行 Lean 4 量子拓扑形式化库，但尚无正式同行评审</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Anthropic 官方客座文 / quantum-topology 仓库 / FrameSignal 独立核查（2026-12-23）</span></div>
+    <p>项目规模：数学家 David Jordan 与 Anthropic 工程师合作，把量子拓扑与配边理论的大块内容形式化为 Lean 4。官方与仓库列出约 <b>7,700 万行 Lean</b>、<b>356,248 个文件</b>、<b>24,957 个定义</b>、<b>1,819 条已证结果</b>、<b>421 个 pinnacles</b>（385 个 landmark theorems 与 36 个猜想陈述）；这是 Claude 大规模协作生成/整理并用工具检查的长期科研工程，不是 Anthropic 正式支持的产品。</p>
+    <p>核验边界：独立 FrameSignal 指出，仓库自述只有部分经人工复核、多数审计由 AI 完成，<b>无人正式同行评审</b>，公开版本也未能一次统一构建验证；若干 pinnacle 仍只是猜想。它能展示形式化工具链与多 Agent 协作效率，不等于“AI 已攻克量子拓扑”或全部结论均已获数学界确认。</p>
+    <div class="links"><a class="ext-link" href="https://www.anthropic.com/research/tools-for-a-golden-library" target="_blank" rel="noopener noreferrer">↗ Anthropic 官方项目说明</a><a class="ext-link" href="https://github.com/formal-math-library/quantum-topology/tree/4934c65" target="_blank" rel="noopener noreferrer">↗ quantum-topology 仓库快照</a><a class="ext-link" href="https://framesignal.com/stories/claude-computer-checked-library-quantum-topology-cobordism-proof" target="_blank" rel="noopener noreferrer">↗ FrameSignal 独立核查</a></div>
+    <div class="why"><b>怎么读</b>这是目前最具体的长周期科研 Agent 案例之一；读它要区分「成功编译的 Lean 代码」「已证定理」与「经人类同行评审的数学成果」。</div>
+  </article>
+  <article>
+    <h3>DeepSeek Harness v0.4.0-alpha.1：CUA 键鼠改善、多工作区与 Windows ARM64 打包</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>deepseek-ai/deepseek-harness GitHub Release（2026-12-23 预发布）</span></div>
+    <p>更新要点：新增可按任务配置的辅助模型，用于标题、翻译、Timeline 与 Auto review；工作区可添加多个本地目录；CUA 新增鼠标相对位移，改善系统键鼠授权与目标应用激活，并在等待审批、提问或方案评审时显示暂停状态；另含 MCP 来源导入、PDF/Office 预览、长 diff 悬停流畅度与 Windows ARM64 原生打包/签名更新。</p>
+    <p>升级提醒：这是提前发布的 <b>alpha</b>（v0.4.0-alpha.1），迁移指南提示辅助模型会改变实际请求流向的服务商与计费路径；同时存在 API、事件名与工具注册变更，生产部署前应先读升级说明并跑回归。仓库主体许可为 MIT。</p>
+    <div class="links"><a class="ext-link" href="https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.1" target="_blank" rel="noopener noreferrer">↗ v0.4.0-alpha.1 Release</a><a class="ext-link" href="https://github.com/deepseek-ai/deepseek-harness" target="_blank" rel="noopener noreferrer">↗ deepseek-harness 仓库</a></div>
+    <div class="why"><b>怎么读</b>对本地桌面 Agent 来说，键鼠权限与目标窗口激活比刷榜更影响可用性，但 alpha 的迁移和计费变化别忽略。</div>
+  </article>
+  <article>
+    <h3>Claude Opus 5.6 / Sonnet 5.6 的 Structured Outputs v2 不再保证符合 Schema</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Anthropic 官方 Changelog / 开发文档（2026-12-21 发布，12-23 复核）</span></div>
+    <p>变化内容：Opus 5.6 与 Sonnet 5.6 改用 Structured Outputs v2，这是破坏性变化：API 对 JSON 输出与 strict tool use <b>不再保证响应一定匹配你给的 Schema</b>。匹配失败时响应以新 stop reason <code>schema_enforcement_failed</code> 结束；Amazon Bedrock 目前改为返回 HTTP 400，客户端需同时处理两种失败形态。</p>
+    <p>工程影响：过去把结构化输出当作“必定可解析”的流水线，升级到这两款模型后必须加入运行时 schema 校验、失败重试/降级与日志；官方要求切换模型前先更新应用。这是兼容性风险，不是模型完全不再支持结构化输出。</p>
+    <div class="links"><a class="ext-link" href="https://claude.com/changelog/structured-outputs-v2" target="_blank" rel="noopener noreferrer">↗ Anthropic 官方 Changelog</a><a class="ext-link" href="https://platform.claude.com/docs/en/build-with-claude/structured-outputs" target="_blank" rel="noopener noreferrer">↗ Structured Outputs 文档</a></div>
+    <div class="why"><b>怎么读</b>若 Agent 工具调用或数据管道依赖 JSON Schema 强约束，升级模型前先加校验与失败处理，别只看模型能力榜。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">④</span><h2>中国经济与化债</h2></div>
+  <p class="hint">按政策信号 → 数据 → 市场与外部排列；化债专栏固定在末条，没有正式新动态就明确写无新增。</p>
+  <article>
+    <h3>【政策信号】央行在港招标发行 600 亿元央票：6 个月 400 亿元、1 年期 200 亿元</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>香港金管局 2026-12-23 投标结果 / 中国人民银行招标公告（2026-12-21）</span></div>
+    <p>最新招标结果：6 个月期人民币央票发行 <b>400 亿元</b>，最高接纳息率（票面息率）<b>1.40%</b>，投标申请 837.35 亿元；1 年期发行 <b>200 亿元</b>，最高接纳息率 <b>1.38%</b>，申请 650.80 亿元，均于 12 月 28 日交收。</p>
+    <p>怎么读：这是央行通过离岸央票调节香港人民币流动性与短端利率的工具；当前 6 个月票面略高于 1 年期，显示离岸曲线偏平、短端定价不低。单日招标不能直接外推加息或汇率政策转向，需看后续发行节奏与离岸资金面。</p>
+    <div class="links"><a class="ext-link" href="https://www.hkma.gov.hk/gb_chi/news-and-media/press-releases/2026/12/20261223-3" target="_blank" rel="noopener noreferrer">↗ 香港金管局：投标结果</a><a class="ext-link" href="https://www.hkma.gov.hk/media/chi/doc/key-information/press-release/2026/20261221c3a2.pdf" target="_blank" rel="noopener noreferrer">↗ 香港金管局：招标章程</a></div>
+    <div class="why"><b>怎么读</b>离岸央票是观察人民币流动性与政策态度的窗口；重点看是否持续、以何种期限结构发行，而不是把单次招标当方向结论。</div>
+  </article>
+  <article>
+    <h3>【政策信号】外汇局将跨境贸易高水平开放外汇收支便利化推广至全国</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>国家外汇管理局汇发〔2026〕55号（2026-12-23）</span></div>
+    <p>官方通知：在全国范围内推广跨境贸易高水平开放外汇收支便利化业务，并与银行外汇展业改革融合；同时优化贸易信贷报告（符合规定的“贸易外汇收支企业名录”A 类企业可免于逐笔报送，具体另行公告），将支付机构贸易新业态外汇业务范围由跨境电商拓展至市场采购贸易、外贸综合服务等，并简化近亲属代办材料。</p>
+    <p>生效与边界：通知自 <b>2027 年 2 月 1 日</b>起实施，第二条贸易信贷报告优化另行公告实施时间。它是跨境贸易结算便利化政策，不新增个人购汇额度，也没有取消真实性审核或反洗钱要求。</p>
+    <div class="links"><a class="ext-link" href="https://www.safe.gov.cn/safe/2026/1223/28292.html" target="_blank" rel="noopener noreferrer">↗ 外汇局官方通知</a></div>
+    <div class="why"><b>怎么读</b>对合规外贸企业降低结算摩擦，但个人年度便利化额度与展业审核仍在，别被自媒体断章取义成“资金自由进出”。</div>
+  </article>
+  <article>
+    <h3>【数据】央行净回笼 1,300 亿元、短端利率续降；10Y 国债约 1.511%，30Y 约 1.917%</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>央行公开市场操作 / 新华财经债市日报（2026-12-23）</span></div>
+    <p>资金面：央行开展 <b>1,170 亿元隔夜逆回购</b>，操作利率 1.25%、全额中标；当日有 2,470 亿元逆回购到期，<b>单日净回笼 1,300 亿元</b>。Shibor 隔夜 1.253%（-1.2BP）、7 天 1.269%（-2.7BP，创 2009 年 8 月以来新低）、14 天 1.355%（-1.3BP）。</p>
+    <p>债市：国债期货窄幅震荡，10 年主力微跌 0.01%；银行间现券收益率变动普遍不足 0.5BP，10 年期“26附息国债16”收益率约 <b>1.511%</b>（+0.25BP），30 年期“26超长特别国债04”约 <b>1.917%</b>（-0.5BP），10 年国开债约 1.6215%。单日净回笼与短端利率续降并存，反映跨年流动性仍偏宽松，长端则在低位拥挤、多空拉锯。</p>
+    <div class="links"><a class="ext-link" href="https://www.cnfin.com/yw-lb/detail/20261223/4512926_1.html" target="_blank" rel="noopener noreferrer">↗ 新华财经：12 月 23 日债市日报</a><a class="ext-link" href="https://www.pbc.gov.cn/" target="_blank" rel="noopener noreferrer">↗ 中国人民银行官网</a></div>
+    <div class="why"><b>怎么读</b>数据显示的是“量收价松”与超长端低位拉锯，不要把单日净回笼机械解读为政策转紧。</div>
+  </article>
+  <article>
+    <h3>【市场与外部】美方宣布中美贸易休战延长至 2027-07-10；稀土新限制传闻仍属单一信源</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span class="tag t-one">单一来源</span><span>美国财政部/贸易代表联合声明（Bessent X）/ BBC / CNBC 报道 / 路透（2026-12-23）</span></div>
+    <p>美方公告：财长 Bessent 与贸易代表 Greer 宣布将釜山协议项下贸易休战再延长 6 个月，至 <b>2027 年 7 月 10 日</b>，称可避免不必要扰动、同时推进关键产业回流；中方截至 12 月 23 日未立即确认。特朗普同日仍在权衡是否签署国会通过的 AI 芯片出口管制法案，该法尚未签署。</p>
+    <p>风险传闻：路透独家称中国正考虑更广泛的稀土出口限制甚至禁令，并可能覆盖含中国稀土的外国芯片制造设备，消息援引两名知情人士；<b>未获中方官宣，是否决定、范围与生效时间都不知道</b>，应标为单一来源风险而非既成政策。延长休战也不自动消除芯片立法与稀土管制之间的摩擦。</p>
+    <div class="links"><a class="ext-link" href="https://x.com/SecScottBessent/status/2135840599979045340" target="_blank" rel="noopener noreferrer">↗ @SecScottBessent 原帖</a><a class="ext-link" href="https://www.bbc.com/news/articles/cwr55m6j35r9o" target="_blank" rel="noopener noreferrer">↗ BBC 报道</a><a class="ext-link" href="https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html" target="_blank" rel="noopener noreferrer">↗ CNBC 报道</a><a class="ext-link" href="https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/" target="_blank" rel="noopener noreferrer">↗ 路透稀土限制独家</a></div>
+    <div class="why"><b>怎么读</b>休战延期降低短期关税升级，但芯片法案未签、稀土反制仅消息人士层面，政策尾部风险仍在。</div>
+  </article>
+  <article>
+    <h3>【化债专栏小结】今日无新增进展</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>财政部 / 中国人民银行官网公开检索（2026-12-24 08:00）</span></div>
+    <p>截至本简报生成，财政部与中国人民银行官网公开信息中未见 12 月 23 日至 24 日清晨新增的中央级统一化债政策或特殊再融资债发行公告；因此本期不把旧闻或市场传闻当作新增进展。</p>
+    <p>后续观察点仍是 2027 年 6 月底融资平台退出攻坚节点、部分地区 2027 年新增额度提前下达与一季度发债计划落地；有正式文件或发行公告再更新。</p>
+    <div class="links"><a class="ext-link" href="https://www.mof.gov.cn/" target="_blank" rel="noopener noreferrer">↗ 财政部官网</a><a class="ext-link" href="https://www.pbc.gov.cn/" target="_blank" rel="noopener noreferrer">↗ 中国人民银行官网</a></div>
+    <div class="why"><b>怎么读</b>没有新公告就明确写没有，不用旧闻凑条目；重点盯正式文件和发行公告。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">⑤</span><h2>其他值得留的</h2></div>
+  <p class="hint">经济管理、商业科技、政策信号与官方公开通报；反腐只收中央纪委国家监委等官方通报，未证实传闻不收录。</p>
+  <article>
+    <h3>【官方通报】重庆市委原副书记、市政府原市长胡衡华被开除党籍和公职</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>中央纪委国家监委网站 / 央视新闻（2026-12-23 18:00）</span></div>
+    <p>官方通报：经中共中央批准，中央纪委国家监委对第二十届中央委员、重庆市委原副书记、市政府原市长<b>胡衡华</b>严重违纪违法问题立案审查调查，决定给予其<b>开除党籍、开除公职</b>处分，终止党的二十大代表资格，收缴违纪违法所得，并将涉嫌受贿、滥用职权犯罪问题移送检察机关依法审查起诉，所涉财物一并移送。</p>
+    <p>通报还列举其搞家族式腐败、违规收受礼金、为他人在企业经营和工程承揽等方面谋利并非法收受巨额财物、滥用职权违规决策造成特别重大损失等；开除党籍处分尚待召开中央委员会全体会议时追认。此处只记录官方通报，不推测未公开案情。</p>
+    <div class="links"><a class="ext-link" href="https://www.ccdi.gov.cn/toutiaon/202612/t20261223_529281.html" target="_blank" rel="noopener noreferrer">↗ 中央纪委国家监委通报</a></div>
+    <div class="why"><b>怎么读</b>中管干部、中央委员被“双开”并移送司法，属明确的官方纪律与司法程序节点；不引用未经通报的亲属或案情细节。</div>
+  </article>
+  <article>
+    <h3>【AI 监管信号】Sam Altman 倡议设美国联邦 AI 机构、共同能力上限与安全案例</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Sam Altman 官方 X 帖 / TechCrunch 等报道（2026-12-23）</span></div>
+    <p>帖文主张：Altman 称这是 AI 的紧迫时刻，模型已在一些重要方面比人更聪明；OpenAI 已“主动大幅放缓能力提升速度”以专注安全与安保，但是否继续推进更智能模型取决于安全案例信心。他提议设立美国联邦 AI 机构，双重目标为防范严重伤害及扩大技术可及性。</p>
+    <p>五项原则与边界：该机构只监管开发最先进系统的少数公司、只覆盖可能造成灾难性伤害的系统；为最强系统设共同能力上限、越线前须通过安全案例并可检查研发；最终可能限制 AI 相对人类的智能上限（随人类能力提高可上调）；偏好全国统一框架而非逐州规则。帖文没有给出阈值、预算、立法发起人或时间表，也未披露 OpenAI 放缓的具体幅度，属于政策倡议而非已落地法规。</p>
+    <div class="links"><a class="ext-link" href="https://x.com/sama/status/2135841878721589325" target="_blank" rel="noopener noreferrer">↗ @sama 原帖</a><a class="ext-link" href="https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government" target="_blank" rel="noopener noreferrer">↗ TechCrunch 报道</a></div>
+    <div class="why"><b>怎么读</b>一线前沿实验室 CEO 提出“能力上限”值得记录，但不要误读成美国已通过监管或 OpenAI 已停止研发。</div>
+  </article>
+  <article>
+    <h3>【数据治理核查】Cloudflare 删除“不训练 LLM”旧表述，尚不能证明客户数据已被用于训练</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Cloudflare Responsible AI 页面 / Workers AI 官方文档 / 互联网档案馆 / HN 808 分（2026-12-23）</span></div>
+    <p>删了什么：12 月 8 日的存档中，Cloudflare Responsible AI 页面仍写“我们不自己训练大语言模型（LLMs），客户无需担心数据被用于训练 LLM”；12 月 15 日存档已不见这些承诺，当前英文页也搜不到相同句子。Cloudflare 未公开解释改动原因。</p>
+    <p>如何解读：Cloudflare 已在用 Qwen 等基座做自己的分类/决策模型；但 <b>Workers AI 官方文档仍明确承诺</b>“Cloudflare 不使用 Workers AI 处理的 Customer Content 训练 AI 模型”，并称标准推理请求不会长期保留输入输出。措辞被删并不等于已证明 Cloudflare 用客户提示词训练模型，更不能直接推断违约；需要按具体产品文档与合同继续追踪。</p>
+    <div class="links"><a class="ext-link" href="https://www.cloudflare.com/trust-hub/responsible-ai/" target="_blank" rel="noopener noreferrer">↗ Cloudflare Responsible AI</a><a class="ext-link" href="https://developers.cloudflare.com/workers-ai/platform/data-usage/" target="_blank" rel="noopener noreferrer">↗ Workers AI 数据使用文档</a><a class="ext-link" href="https://news.ycombinator.com/item?id=51016411" target="_blank" rel="noopener noreferrer">↗ HN 讨论（808 分）</a><a class="ext-link" href="https://www.notfortraining.ai/blog/cloudflare-train-on-customer-data" target="_blank" rel="noopener noreferrer">↗ notfortraining.ai 核查</a></div>
+    <div class="why"><b>怎么读</b>页面承诺变窄是真实的数据治理信号，但“可能训练”与“已经训练”之间还差证据；直接把 HN 标题当事实会过度推断。</div>
+  </article>
+  <div class="grid">
+    <div class="mini"><h4>X 只读巡检</h4><p>复用 @zh_micky 登录态查看「为你推荐」「正在关注」及 AI、科技、商业 Topic，并做站内最新搜索：breaking news / 突发、OpenAI、Claude Code、Anthropic、Qwen、DeepSeek、open source agent、browser agent、free tier、免费额度、反腐 通报、开源框架等。全程未点赞、关注、回复、转发或私信。</p></div>
+    <div class="mini"><h4>核验与限制</h4><p>GitHub Search API 本轮 403 限流，已用 GitHub 仓库 API、Hugging Face 元数据、官方页面、HN、Product Hunt 与网页检索交叉补核。X 搜索与主页巡检未遇掉登录或 429。Devin 所谓 ChatGPT 30 天试用因官方文档与公告口径冲突，未列入免费候选。</p></div>
+    <div class="mini"><h4>排除与风险提醒</h4><p>已剔除广告引流、游戏/体育/娱乐、学生认证与教育邮箱造假、代理节点、返利/邀群、收费、股票喊单、加密空投及仿冒账号。Oracle 免费档需卡验证且 idle 可回收；FreeHand 无沙箱；Kimi API 尚未普遍开放；稀土限制仍是单一信源。</p></div>
+  </div>
+  <article class="">
+    <ul class="plain">
+      <li>关注候选 1：@Kimi_Moonshot — Kimi 官方账号，跟踪 K3.2 Flash 的 API、权重开放与定价落地。（确认后才关注）</li>
+      <li>关注候选 2：@deepseek_ai — DeepSeek 官方账号，跟进 DeepSeek Harness、CUA 与开源版本更新。（确认后才关注）</li>
+      <li>关注候选 3：@cognition — Cognition 官方账号，跟踪 Devin 与 ChatGPT 联动活动及后续条款澄清。（确认后才关注；不重复推荐已关注的 @Alibaba_Qwen、@Weixin_WeChat、@latepostnews。）</li>
+    </ul>
+  </article>
+</section>
+
+<footer>
+  <p><b>来源</b>：官方与一手来源：Oracle Cloud Free Tier 文档与 FAQ、Hugging Face（zai-org/GLM-5.4、GLM-5.4-BF16、GLM-5.4 License）、Z.ai、Kimi 官方博客与 API 文档、OpenAI（Animating worlds）、microsoft/FreeHand 与 arXiv:2612.02442、erfanzar/inferrax、Anthropic（Tools for a golden library、Structured Outputs v2 Changelog）、deepseek-ai/deepseek-harness Release、FrameSignal、香港金管局、中国人民银行、国家外汇管理局汇发〔2026〕55号、新华财经债市日报、BBC、CNBC、路透、中央纪委国家监委、Sam Altman X 帖、Cloudflare Responsible AI 与 Workers AI 数据使用文档、互联网档案馆、HN、Product Hunt。独立与背景核查：TechCrunch、notfortraining.ai、公开网页与 X 只读巡检。</p>
+  <p class="note">标签含义：<span class="tag t-ok">已核实</span> 官方或多源一致；<span class="tag t-one">单一来源</span> 只有一家或一位作者；<span class="tag t-unk">未独立核实</span> 仅为社交平台说法。本简报为公开信息整理，不构成投资建议。生成于 2026-12-24 08:05（北京时间）。</p>
+</footer>
+
+</div>
+</body>
+</html>

@@ -19,6 +19,54 @@ article h2{margin:6px 0}article p{margin:6px 0;color:var(--mut)}.warn{color:var(
 <h1>AI</h1>
 <p class="sub">收录核实过的 AI 产品与开源、AI Agent（产品设计、记忆、长任务、工具调用、多 Agent 协作、研究报告），以及已确认工具的简洁使用说明。完整免费策略与领取记录见<a href="../claimed/">已确认</a>。</p>
 
+<article><span class="tag">AI 开源 · 2026-12-24 · 模型权重 · 自定义许可</span>
+<h2>智谱 GLM-5.4（约 754B 参数，Loop Transformer，1M 上下文）</h2>
+<p>官方权重已在 Hugging Face 开放；智谱自报能力对标 2T–3T 参数模型（未独立复测）。MXFP8 仓库约 780 GB、BF16 约 1.51 TB，面向机构级部署，普通个人电脑难以全量运行。</p>
+<p class="warn"><b>使用与费用：</b>采用自定义 GLM-5.4 License，不是 MIT/Apache；允许免费使用、修改、微调与分发，但经营 MaaS 且关联方连续 12 个月合计收入超过 10 亿美元时，商业使用前须先通过 Z.ai 安全审查（终端嵌入与单纯转发托管模型有豁免）。</p>
+<p><a href="https://huggingface.co/zai-org/GLM-5.4">Hugging Face →</a> · <a href="https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE">许可原文 →</a> · <a href="https://z.ai/blog/glm-5.4">官方博客 →</a></p></article>
+
+<article><span class="tag">AI 产品 · 2026-12-24 · 1M 上下文 · API 待开放</span>
+<h2>Kimi K3.2 Flash（原生图像/视频输入，公布 $0.30/$1.20 计划价）</h2>
+<p>月之暗面首个 Flash 模型，面向高频低延迟与成本敏感任务，也可为 K3.1 Pro 跑并行子代理；已上线 Kimi Work、Kimi Code 与 App（分批推送）。官方博客称 API 与权重未来几周内开放，中文快速入门页目前尚未公开 API，不能当已普遍可调用。</p>
+<p class="warn"><b>使用与费用：</b>不是免费模型；API 文档列计划价为输入 $0.30、输出 $1.20、缓存输入 $0.006（每百万 Token），实际计费与可用性以开放后的平台页面为准。</p>
+<p><a href="https://www.kimi.ai/blog/kimi-k3-2-flash">官方博客 →</a> · <a href="https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart">API 文档 →</a> · <a href="https://news.ycombinator.com/item?id=51019176">HN 讨论 →</a></p></article>
+
+<article><span class="tag">AI 产品 · 2026-12-24 · 动画工作流 · 仅限 Voyager</span>
+<h2>OpenAI GPT-Ada「Animating worlds」可编辑动画预览</h2>
+<p>GPT-Ada 可写代码并操作专业 3D 工具，把角色、环境、镜头与光照拆成可分别编辑的资产，支持对话修改和人工随时接管。官方定位为深度预览，仅面向 Voyager 获选公司与研究机构。</p>
+<p class="warn"><b>使用与费用：</b>没有公开定价、个人申请入口或正式 GA 日期；第三方所谓“个人申请链接”不可当作官方入口。</p>
+<p><a href="https://openai.com/index/animating-worlds">OpenAI 官方 →</a></p></article>
+
+<article><span class="tag">AI Agent · 2026-12-24 · 开源 · Alpha / MIT</span>
+<h2>Microsoft FreeHand（约 200 字提示 + 一个 bash 工具的极简 Agent 框架）</h2>
+<p>只给模型约 200 字运行时说明与一个 <code>bash</code> 工具，让模型自行写代码、调工具、管理上下文。项目自报在 5 个领域、3 族模型、11 组设置中最高分且成本低 45%，但只适合前沿模型，作者自测尚待独立复现。</p>
+<p class="warn"><b>使用与费用：</b>MIT 开源、免绑卡；项目明确标注 Alpha，<b>没有沙箱、没有命令审批</b>，命令会以当前用户权限直接执行。只能在容器或虚拟机中测试不可信任务，不要直接在裸机运行。</p>
+<p><a href="https://github.com/microsoft/FreeHand">GitHub →</a> · <a href="https://microsoft.github.io/FreeHand">项目主页 →</a> · <a href="https://arxiv.org/abs/2612.02442">论文 →</a></p></article>
+
+<article><span class="tag">AI 开源 · 2026-12-24 · 推理引擎 · MIT</span>
+<h2>Inferrax：Apple Silicon 原生 Rust + Metal 4.1 推理引擎</h2>
+<p>直接以只读 <code>mmap</code> 读取 MLX SafeTensors，不依赖 Python、MLX 或 <code>llama.cpp</code>，提供 OpenAI/Anthropic 兼容接口。仅支持 Apple Silicon 与文本输入，建仓仅一天，已有崩溃及 M1 Pro 加载失败等 issue。</p>
+<p class="warn"><b>使用与费用：</b>MIT 开源、免绑卡；README 自报在 64 GB M5 Max 上以约 23.19 GiB 峰值内存运行 Mistral Large 5 95B-A7B MoE，属作者自测且依赖量化/专家驻留，尚无独立复现，早期不宜当生产引擎。</p>
+<p><a href="https://github.com/erfanzar/inferrax">GitHub →</a> · <a href="https://news.ycombinator.com/item?id=51022963">Show HN →</a></p></article>
+
+<article><span class="tag">AI Agent · 2026-12-24 · 形式化研究 · 无同行评审</span>
+<h2>Anthropic 协作公开量子拓扑 Lean 4 形式化库（约 7,700 万行）</h2>
+<p>数学家 David Jordan 与 Anthropic 合作、由 Claude 大规模协作整理，含约 356,248 个 Lean 文件、24,957 个定义、1,819 条已证结果和 421 个 pinnacles（其中部分仍为猜想）。</p>
+<p class="warn"><b>核验边界：</b>独立 FrameSignal 指出多数审计由 AI 完成、无正式同行评审，公开版本未能一次统一构建验证；它不是 Anthropic 正式支持产品，也不等于“AI 已攻克量子拓扑”。</p>
+<p><a href="https://www.anthropic.com/research/tools-for-a-golden-library">Anthropic 说明 →</a> · <a href="https://github.com/formal-math-library/quantum-topology/tree/4934c65">仓库快照 →</a> · <a href="https://framesignal.com/stories/claude-computer-checked-library-quantum-topology-cobordism-proof">独立核查 →</a></p></article>
+
+<article><span class="tag">AI Agent · 2026-12-24 · 预发布 · MIT</span>
+<h2>DeepSeek Harness v0.4.0-alpha.1（CUA、多工作区与 Windows ARM64）</h2>
+<p>可按任务为标题、翻译、Timeline 与 Auto review 配置辅助模型；工作区支持多个本地目录；CUA 改进鼠标相对位移、系统键鼠授权与目标应用激活；新增 Windows ARM64 原生打包与签名更新。</p>
+<p class="warn"><b>使用与费用：</b>仓库主体 MIT 开源；该版本是 alpha 预发布，辅助模型会改变实际请求流向的服务商与计费路径，并包含接口和事件名迁移，上生产前先读升级说明。</p>
+<p><a href="https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.1">Release →</a> · <a href="https://github.com/deepseek-ai/deepseek-harness">GitHub →</a></p></article>
+
+<article><span class="tag">AI 开发接口 · 2026-12-24 · 破坏性变更 · Claude Platform</span>
+<h2>Claude Opus 5.6 / Sonnet 5.6 改用 Structured Outputs v2：不再保证匹配 Schema</h2>
+<p>JSON 输出与 strict tool use 若无法匹配，响应会以新 stop reason <code>schema_enforcement_failed</code> 结束；Amazon Bedrock 目前改为返回 HTTP 400，客户端需同时处理两种失败形态。</p>
+<p class="warn"><b>使用要点：</b>不是不再支持结构化输出，而是从“保证符合 Schema”变成应用必须自行做运行时校验、失败重试与降级；切换模型前先更新应用。</p>
+<p><a href="https://claude.com/changelog/structured-outputs-v2">官方 Changelog →</a> · <a href="https://platform.claude.com/docs/en/build-with-claude/structured-outputs">开发文档 →</a></p></article>
+
 <article><span class="tag">AI Agent · 2026-12-23 · 旅行 MCP · Apache-2.0</span>
 <h2>Trip.com 携程官方 trip-deals-plugin（免 Key 远程 MCP）</h2>
 <p>携程集团官方开源 Agent 插件与远程 MCP（<code>https://ext-agent-api.trip.com/mcp</code>），免 API Key、免注册账号、免部署即可查询酒店、机票、火车票与租车参考价（2026-12-23 实测返回 <code>Trip.com v2</code>）。仅发送搜索条件，返回带返佣归因的 Trip.com 跳转链接，下单仍在官网。</p>
