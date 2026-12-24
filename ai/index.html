@@ -19,6 +19,31 @@ article h2{margin:6px 0}article p{margin:6px 0;color:var(--mut)}.warn{color:var(
 <h1>AI</h1>
 <p class="sub">收录核实过的 AI 产品与开源、AI Agent（产品设计、记忆、长任务、工具调用、多 Agent 协作、研究报告），以及已确认工具的简洁使用说明。完整免费策略与领取记录见<a href="../claimed/">已确认</a>。</p>
 
+<article><span class="tag">AI Agent · 2026-12-24 · 开源发布 · MIT</span>
+<h2>Nous Research Hermes Agent v1.1.0（视频编辑、插件 SDK、多步电脑操控）</h2>
+<p>稳定版 v1.1.0 于 2026-12-23 发布（275.8K★ / 63.2K forks）。新版本支持给参考图、片段或音频做视频生成与剪辑（替换人物/物体、续写镜头等），开放 Python 插件 SDK <code>hermes_sdk</code> 0.1.0-beta；电脑操控可一次规划最多 16 次点击/按键并等待慢界面；另新增按名字通过 SSH 使用多台电脑、把本地 Agent 连同聊天/文件/已存密钥并排复制到 Hermes Cloud，以及更快 Voice Chat。官方自报匹配测试中三个办公任务用时 191.3→159.4 秒、估计 API 成本 $1.218→$0.989，每版本仅跑一次且未独立复测。</p>
+<p class="warn"><b>使用与费用：</b>MIT 开源，自部署软件免费，但模型需自备 API Key 并按各家计费；官方托管 Nous Portal 有 $0 免费档（仅免费模型、按量付费），Plus $20/月、Super $100/月、Ultra $200/月，月付绑卡、可随时取消。仓库标注 MIT，另有 fork 不得复用 Nous Google OAuth Client 的附加说明。</p>
+<p><a href="https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0">v1.1.0 Release →</a> · <a href="https://github.com/NousResearch/hermes-agent">GitHub →</a> · <a href="https://hermesagent.com/">官网与定价 →</a> · <a href="https://x.com/NousResearch/status/2135839714569867529">X 原帖 →</a></p></article>
+
+<article><span class="tag">AI Agent · 2026-12-24 · 开源控制台 · MIT</span>
+<h2>T3 Code：在电脑/手机统一管理 Claude Code、Codex 等编码 Agent</h2>
+<p>官方文档将其定位为编码 Agent 的开源控制平面：桌面、网页和 iOS/Android 共用一套界面，驱动本机已安装的 Claude Code、Codex、Grok Build、Antigravity、OpenCode、Kiro、Pi、Muse Code、fx 或任意 ACP Agent。需自备各家订阅或 API Key，T3 Code 不转售 Token；代码与提示词由主机直达供应商，不经过 T3 服务器；主机须保持唤醒才能远程持续使用。GitHub 110.2K★ / MIT，2026-12-24 仍活跃。</p>
+<p class="warn"><b>X 帖待核实点：</b>@jooszczyk 称 T3 Code 已成为其 OpenBot 智能体的新家，可在应用内为机器人设例行任务、实时查看浏览过程、在聊天里直接批准命令、一键搜索全部机器人。截至 2026-12-24，T3 官方文档未列 OpenBot，相关 PR #62115（在 MCP 应用选择器加入 OpenBot）仍为 open，故这组 OpenBot 功能仅记作单一来源，尚未确认正式上线。</p>
+<p><b>使用与费用：</b>T3 Code 软件 MIT 开源免费、无到期日；上游 Agent 所需订阅或 API Key 自费，按各模型商价格计。</p>
+<p><a href="https://t3.codes/docs">官方文档 →</a> · <a href="https://github.com/pingdotgg/t3code">GitHub →</a> · <a href="https://x.com/jooszczyk/status/2135767387333115909">X 原帖 →</a></p></article>
+
+<article><span class="tag">AI 研究 · 2026-12-24 · 具身智能 · 非开源</span>
+<h2>Figure 公布 The Loop：400 台机器人的车队级真实世界强化学习设施</h2>
+<p>Figure 官方 2026-12-22 文章介绍 The Loop：400 台机器人在家庭式水槽与洗碗机工位全天候运行，边做家务边从试错学习。每 5 分钟，全部 400 台把成功与失败经验上传到同一处，用于微调其最大模型，再把更新后的策略通过无线方式发回车队，循环迭代；还可把车队分组并行比较不同算法与奖励设置。原帖称型号为 400 台 F.03，官方文章正文只写 400 台 Figure 机器人。</p>
+<p class="warn"><b>性质与费用：</b>这是 Figure 内部的具身智能研究设施与厂商自述，未开源、未公布对外使用或定价；没有独立基准、可复现代码或成功率数字，也不等于已经可购买的通用家务机器人。</p>
+<p><a href="https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale">Figure 官方文章 →</a> · <a href="https://x.com/Figure_robot/status/2135405145169047564">X 原帖 →</a></p></article>
+
+<article><span class="tag">AI Agent · 2026-12-24 · 社区桥接 · MIT · 谨慎试用</span>
+<h2>wechat-ilink-muse-bridge：把 Muse 接进微信收消息与主动推送（社区开源）</h2>
+<p>基于腾讯 iLink / ClawBot 协议（<code>ilinkai.weixin.qq.com</code>）的社区 Python 桥：扫码授权后可在微信里给 Muse 发消息，支持收图片/文件/视频、主动推送、连发消息合并、入站去重、媒体断点续传与健康自检。扫码后 10 分钟内第一个发消息的微信会绑定为唯一主人，名单外消息默认拒绝。仓库 <code>gfydfhcf/wechat-ilink-muse-bridge</code> 999★ / MIT，2026-12-24 仍活跃。</p>
+<p class="warn"><b>核验与风险：</b>X 原帖写的技能名是 <code>muse-wechat-ilink-skill</code>；同名仓库仅 62★且 2026-11-29 后未更新，两者是否同一项目未确认，此处只记经核实的活跃主仓。桥接软件 MIT 免费，未见订阅或自动续费；需自备 Muse 账号/云电脑，Muse 自身费用本轮未核到。扫码会让程序读写微信消息，需先审代码、只授权信任环境；README 提醒媒体通道仅协议传输加密、无完整性校验，敏感文件不要走此通道。</p>
+<p><a href="https://github.com/gfydfhcf/wechat-ilink-muse-bridge">GitHub →</a> · <a href="https://x.com/Vivienyxxx/status/2135960992123326558">X 原帖 →</a></p></article>
+
 <article><span class="tag">AI 开源 · 2026-12-24 · 模型权重 · 自定义许可</span>
 <h2>智谱 GLM-5.4（约 754B 参数，Loop Transformer，1M 上下文）</h2>
 <p>官方权重已在 Hugging Face 开放；智谱自报能力对标 2T–3T 参数模型（未独立复测）。MXFP8 仓库约 780 GB、BF16 约 1.51 TB，面向机构级部署，普通个人电脑难以全量运行。</p>
