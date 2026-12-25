@@ -19,6 +19,36 @@ article h2{margin:6px 0}article p{margin:6px 0;color:var(--mut)}.warn{color:var(
 <h1>AI</h1>
 <p class="sub">收录核实过的 AI 产品与开源、AI Agent（产品设计、记忆、长任务、工具调用、多 Agent 协作、研究报告），以及已确认工具的简洁使用说明。完整免费策略与领取记录见<a href="../claimed/">已确认</a>。</p>
 
+<article><span class="tag">AI 产品 · 2026-12-25 下午 · Gemini 配额重置</span>
+<h2>Google Antigravity 圣诞节重置 Gemini 配额，原每周刷新时间不变</h2>
+<p>Google Antigravity 官方账号与负责人 Varun Mohan 在 2026-12-25 早上（北京时间）宣布，在应用内送出节日惊喜并重置 Gemini 配额；这次改了重置机制，额外重置不会挪动原定每周刷新时间，原本过几天应刷新的人仍会照常刷新。</p>
+<p class="warn"><b>边界与费用：</b>这是已存在账户的一次性配额补充，不是新免费套餐或降价；公告未说明重置额度大小、适用档位/地区、是否覆盖非 Gemini 模型或结束时间。官网当前列出的常规档位为免费、Google AI Pro、Ultra 等，刷新周期和额度不同；本次重置本身未见新绑卡或收费要求。</p>
+<p><a href="https://x.com/_mohansolo/status/2136233307503525904">Varun Mohan 公告 →</a> · <a href="https://x.com/antigravity/status/2136234006907883978">Google Antigravity 官方帖 →</a> · <a href="https://antigravity.google/">产品官网 →</a></p></article>
+
+<article><span class="tag">AI Agent · 2026-12-25 下午 · 付费订阅 · 限时积分</span>
+<h2>Perplexity for Engineering：付费用户获 100,000 节日积分，至 2027-01-02 PT</h2>
+<p>Perplexity 在 12 月中旬把 Computer 扩展为编码 Agent：可在 Mac 应用或 macOS/Linux CLI 发起任务，在本地 Mac、连接的远端 Linux/GPU 机器或云端运行，并可在同一会话切换不同供应商的前沿模型而不丢历史；持久化的 Teammates 可继续长任务，网页、iOS、Android 用于跟进。官方发布博客写 Pro、Max 可用，帮助页还列包含 Computer 的 Enterprise 套餐，部分企业仍在逐步开放。</p>
+<p class="warn"><b>积分资格：</b>CEO Aravind Srinivas 宣布向所有付费的 Mac 应用与 CLI 用户发放 100,000 积分，有效期至 2027-01-02 23:59 太平洋时间（北京时间 2027-01-03 15:59），随后补充 Windows 应用用户也可用。不是下载即人人有份；官方帖未写美元金额，社区按帮助页 100 credits = $1 的 Computer credit 口径换算约 $1,000，到账显示、具体档位与地区限制以账户 Usage 页为准。</p>
+<p><a href="https://x.com/AravSrinivas/status/2136138812992725162">CEO 积分公告 →</a> · <a href="https://x.com/AravSrinivas/status/2136146558328643686">Windows 补充 →</a> · <a href="https://www.perplexity.ai/changelog/perplexity-for-engineering-gemini-helium-and-editing-in-google-workspace-and-office">官方更新日志 →</a> · <a href="https://www.perplexity.ai/help-center/en/articles/2026121702-what-is-perplexity-for-engineering">官方帮助 →</a> · <a href="https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering">发布博客 →</a></p></article>
+
+<article><span class="tag">AI Agent · 2026-12-25 下午 · 开源编排 · MIT · 谨慎试用</span>
+<h2>MUSE Studio：集中管理 50+ Meta Muse Agent 的本地控制面与 12 工具 MCP Server</h2>
+<p>社区项目 <code>hekaixin66-sketch/muse-studio</code> 用 Node.js 22、TypeScript、React、内置 <code>node:sqlite</code> 与 SSE 做本地控制面（默认只监听 <code>127.0.0.1:4317</code>）。提供可视化“办公室”仪表盘、群聊/多 Agent 协作室、Muse Network 互联、分片派单、会话树、Skills、连接器、REST 分发接口和 12 工具 MCP Server；真实 muse.ai 接入需额外 Python 3 与 <code>muse-cli</code>/<code>curl_cffi</code>。</p>
+<p class="warn"><b>许可与风险：</b>GitHub 95★ / 22 forks / MIT，创建 2026-12-18，最近推送 2026-12-25，仍活跃。README 自报 50 账号并发压测 RSS 约 85 MB、空闲 CPU &lt;2%，属项目自述、未独立复测。项目通过浏览器 Profile/Cookie、代理分桶和加密凭据库管理真实账号，可能触及 Muse 服务条款与账号安全；不要用于刷额度、绕过审批或托管他人凭据，部署前先审代码和权限。</p>
+<p><a href="https://github.com/hekaixin66-sketch/muse-studio">GitHub →</a> · <a href="https://x.com/Jonnyhlkw/status/2136039177750003997">X 原帖 →</a></p></article>
+
+<article><span class="tag">AI Agent · 2026-12-25 下午 · 社区前端 · 无许可证文件 · 谨慎试用</span>
+<h2>t3-openbot：把 OpenBot 智能体嵌入 T3 Code，并加入本机语音模式</h2>
+<p>这是第三方社区自定义前端，不是 T3 Code 分叉或官方版本。把仓库构建后在 T3 Code 的 <code>View → Use Custom Frontend…</code> 指向构建目录，可在侧栏看到 OpenBot 智能体、原生风格聊天、例行任务、记忆、技能、文件与浏览页面。新增实验性语音模式，按住说话或保持麦克风开启，智能体用语音回答；默认本地语音识别/合成无需 API Key，首次约下载 800MB 模型，可选 ElevenLabs、xAI、Groq 但会把相关语音发往对应服务。</p>
+<p class="warn"><b>安装与核验：</b>GitHub <code>MateuszJuszczyk/t3-openbot</code> 117★ / 10 forks，创建 2026-12-21、最近推送 2026-12-25，活跃。需要 T3 Code Desktop、OpenBot、macOS/Linux 与 git、Node、pnpm、bun；连接器会添加本地 OpenBot MCP 服务。自定义前端可接触已连接机器并以本人权限运行命令，务必先审源码与补丁；仓库未发现 LICENSE，GitHub 许可字段为空，传播或再发布前需向作者确认授权。</p>
+<p><a href="https://github.com/MateuszJuszczyk/t3-openbot">GitHub →</a> · <a href="https://x.com/jooszczyk/status/2136129791380394383">X 语音更新帖 →</a></p></article>
+
+<article><span class="tag">AI Agent · 2026-12-25 下午 · 记忆管理 · MIT · 早期小项目</span>
+<h2>muse-surgeon：按 claim 审计、人工批准后再修 Muse 长期记忆</h2>
+<p><code>CroudGoat/muse-surgeon</code> 是给 Muse 的 Markdown 长期记忆做定期“手术”的 Python 标准库技能。它把记忆拆成带双时间有效期、替代链和来源引用的 claim，侧台账写 <code>claims.jsonl</code>；扫描冲突、冗余、失效与休眠候选，新增 claim 先核对源引文，修改前用 SHA-256 校验文件未变、应用后回读验证，并要求用户明确批准后才改 <code>MEMORY.md</code>。</p>
+<p class="warn"><b>成熟度：</b>26★ / 4 forks / MIT，创建与最后推送均为 2026-12-08，规模小且尚未看到后续更新。作者内置基准自报 50 问上约 0.86 对平坦方式约 0.74，但 README 明说 McNemar 检验 p=0.109/0.092、未达 5% 显著水平；X 帖的“Token 省约 70%”是单人实测且原帖自己注明因人而异。适合参考实现或先备份后试用，不应把 70% 当保证。</p>
+<p><a href="https://github.com/CroudGoat/muse-surgeon">GitHub →</a> · <a href="https://x.com/2363yzzy/status/2136367088272875934">X 原帖 →</a></p></article>
+
 <article><span class="tag">AI 产品 · 2026-12-25 · 开放权重 · 自定义许可</span>
 <h2>腾讯混元 Hy4.1 Flash（220B 总参数、激活 12B、1M 上下文）</h2>
 <p>开放 <code>Hy4.1 flash</code> 与 <code>Hy4.1 flash-INT4</code> 权重：220B 总参数（含约 64B Engram），每 token 激活 12B（文本 11.3B + 视觉 0.43B），支持文本与图像输入、文本输出，上下文最高 1,048,576 token；42 层语言骨干含 1 层 dense 与 41 层 MoE，另带 0.85B 推测解码草稿器，官方给出 vLLM 与 SGLang 部署示例。</p>
