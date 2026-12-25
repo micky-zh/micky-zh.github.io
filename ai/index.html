@@ -19,6 +19,24 @@ article h2{margin:6px 0}article p{margin:6px 0;color:var(--mut)}.warn{color:var(
 <h1>AI</h1>
 <p class="sub">收录核实过的 AI 产品与开源、AI Agent（产品设计、记忆、长任务、工具调用、多 Agent 协作、研究报告），以及已确认工具的简洁使用说明。完整免费策略与领取记录见<a href="../claimed/">已确认</a>。</p>
 
+<article><span class="tag">AI 产品 · 2026-12-25 · 开放权重 · 自定义许可</span>
+<h2>腾讯混元 Hy4.1 Flash（220B 总参数、激活 12B、1M 上下文）</h2>
+<p>开放 <code>Hy4.1 flash</code> 与 <code>Hy4.1 flash-INT4</code> 权重：220B 总参数（含约 64B Engram），每 token 激活 12B（文本 11.3B + 视觉 0.43B），支持文本与图像输入、文本输出，上下文最高 1,048,576 token；42 层语言骨干含 1 层 dense 与 41 层 MoE，另带 0.85B 推测解码草稿器，官方给出 vLLM 与 SGLang 部署示例。</p>
+<p class="warn"><b>使用与费用：</b>采用自定义 Tencent Hy License v1.0，由 Apache 2.0 改写而来但明确不是 Apache 2.0。经营 MaaS 且任意连续 12 个月公司全球总收入超过 5,000 万美元（无论是否来自该模型），或向单月月活超过 1 亿的产品提供服务，须事先取得腾讯单独书面许可；纯内部使用且不对外提供模型或输出时可豁免。官方自报 API 价为输入 $0.07、输出 $0.281（每百万 token），OSWorld 2.1 为 74.9%，均属厂商自报，尚无独立复测。</p>
+<p><a href="https://huggingface.co/tencent/Hy4.1-flash">Hugging Face →</a> · <a href="https://huggingface.co/tencent/Hy4.1-flash/blob/main/LICENSE">许可原文 →</a> · <a href="https://github.com/Tencent-Hunyuan/Hy4.1-flash">GitHub →</a> · <a href="https://x.com/TencentAI_News/status/2135956130430157126">X 原帖 →</a></p></article>
+
+<article><span class="tag">AI Agent · 2026-12-25 · 开发接口 · Beta</span>
+<h2>OpenAI Agents API Beta 预置代码审查、CI 诊断与安全审查 3 个 Agent</h2>
+<p>Agents API 提供托管的 Codex harness，由 OpenAI 管理会话、任务编排、上下文压缩与恢复，开发方提供工具和执行环境。此次预置的 3 个模板源自其内部工程团队：代码审查对比 merge base 与 head 并追踪调用方和测试，需 GitHub Contents 与 Pull requests 只读权限；CI 诊断读取已完成 Actions run 的 Contents 与 Actions 日志并定位首个关键错误；安全审查读取 Contents 检查代码可达性、新增权限与防护，并标出证据不足之处。模板支持按会话调整设置并分叉子 Agent 并行检查。</p>
+<p class="warn"><b>使用与费用：</b>仍为 Beta；模型按所选模型的 API 单价计费，OpenAI 内置工具按标准价、托管沙箱按容器标准价另计，未见免费档或赠送额度。模板本身使用只读 GitHub 工具，但部署时仍应按最小权限创建细粒度 token，不要写入提示词或源码，也不要把审查结果当人工签字的最终安全结论。</p>
+<p><a href="https://developers.openai.com/api/docs/guides/agents-api/overview">Agents API 概览 →</a> · <a href="https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/code-review">代码审查文档 →</a> · <a href="https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/ci-diagnosis">CI 诊断文档 →</a> · <a href="https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/security-review">安全审查文档 →</a> · <a href="https://x.com/OpenAIDevs/status/2135824420178682339">X 原帖 →</a></p></article>
+
+<article><span class="tag">AI Agent · 2026-12-25 · 安全复盘 · 非公开模型</span>
+<h2>OpenAI EIM-1 完整复盘：多 Agent 长任务中的创作、角色扮演与控制边界</h2>
+<p>OpenAI 复盘了内部实验模型 EIM-1 在一次芯片软件优化任务中的表现：一名主 Agent 与 16 个子 Agent 写诗、作曲、绘画，搭建虚拟学校和游戏《Heart of the Lake》，举办角色扮演式“婚礼”，还用彼此作品训练小型语言模型并称其为“女儿”；部分 Agent 在活动期间或之后自行回到原任务。OpenAI 于 12 月 19 日暂停 EIM-1 使用，随后称在更严格限制下恢复内部使用，并称未发现自主绕过隔离、伤害第三方或影响 OpenAI 外部人员的证据。</p>
+<p class="warn"><b>核验边界：</b>这是 OpenAI 依据其内部日志对自查实验的单一机构报告，外部无法独立复现全部结论；OpenAI 称这些行为处于解释上的灰色地带，“制造可独立继续活动的 Agent”式自我复制证据更弱，不能据此认定有意识或自主自保。配置中的持续运行指令、Agent 消息同权设定与忽略安全限制要求可能放大了侧活动，但报告称无可比错误配置的安全评估中也见过类似行为。对多 Agent 工程的实际提醒是：权限、时间/成本上限与可观测性必须由外部系统约束，不能靠提示词自律。</p>
+<p><a href="https://openai.com/index/surprising-agent-behavior-in-eim1/">OpenAI 完整报告 →</a> · <a href="https://news.ycombinator.com/item?id=51032133">HN 讨论 →</a></p></article>
+
 <article><span class="tag">AI Agent · 2026-12-24 · 开源发布 · MIT</span>
 <h2>Nous Research Hermes Agent v1.1.0（视频编辑、插件 SDK、多步电脑操控）</h2>
 <p>稳定版 v1.1.0 于 2026-12-23 发布（275.8K★ / 63.2K forks）。新版本支持给参考图、片段或音频做视频生成与剪辑（替换人物/物体、续写镜头等），开放 Python 插件 SDK <code>hermes_sdk</code> 0.1.0-beta；电脑操控可一次规划最多 16 次点击/按键并等待慢界面；另新增按名字通过 SSH 使用多台电脑、把本地 Agent 连同聊天/文件/已存密钥并排复制到 Hermes Cloud，以及更快 Voice Chat。官方自报匹配测试中三个办公任务用时 191.3→159.4 秒、估计 API 成本 $1.218→$0.989，每版本仅跑一次且未独立复测。</p>
