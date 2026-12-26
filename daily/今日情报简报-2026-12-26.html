@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>今日情报简报 · 2026-12-26</title>
+<style>
+  :root{
+    color-scheme:light;
+    --ink:#14171a; --ink2:#3d454e; --ink3:#6b7683;
+    --line:#e3e6ea; --bg:#fbfaf8; --card:#fff;
+    --accent:#b3341f; --accent2:#0f5c4a;
+    --ok:#0f6b45; --okbg:#e7f3ec;
+    --one:#8a5a00; --onebg:#fbf1dc;
+    --unk:#5b6472; --unkbg:#eceff3;
+    --media-bg:#f7f5f0;
+    --link-bg:#f3f8f6; --link-line:#d7e5e0; --link-hover:#e7f3ec;
+    --th-bg:#f5f3ef;
+    --warn-bg:#fff8f5; --warn-line:#f0d6cd;
+    --underline:#cfdad6;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{
+      color-scheme:dark;
+      --ink:#e8eaed; --ink2:#c3cbd3; --ink3:#8f9aa5;
+      --line:#2e363c; --bg:#111416; --card:#191e22;
+      --accent:#ff7a63; --accent2:#6ed3b7;
+      --ok:#74dba4; --okbg:#17382a;
+      --one:#f0c06b; --onebg:#3a2d16;
+      --unk:#b4bfcc; --unkbg:#29323b;
+      --media-bg:#111518;
+      --link-bg:#142a24; --link-line:#294940; --link-hover:#1c3a31;
+      --th-bg:#20262b;
+      --warn-bg:#281c19; --warn-line:#5b372e;
+      --underline:#36564d;
+    }
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    line-height:1.75; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:860px;margin:0 auto;padding:48px 24px 80px}
+  header{border-bottom:3px solid var(--ink);padding-bottom:22px;margin-bottom:12px}
+  .kicker{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);font-weight:700}
+  h1{font-family:Georgia,"Songti SC","Noto Serif SC",serif;font-size:42px;line-height:1.2;margin:10px 0 6px;letter-spacing:-.01em}
+  .sub{color:var(--ink3);font-size:14px;margin:0}
+  .meta{display:flex;flex-wrap:wrap;gap:18px;margin-top:16px;font-size:13px;color:var(--ink3)}
+  .meta b{color:var(--ink2);font-weight:600}
+
+  .cover{margin:24px 0 28px;background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+  .cover img{display:block;width:100%;max-height:380px;object-fit:cover}
+  .cover figcaption{padding:8px 14px;font-size:12.5px;color:var(--ink3);border-top:1px solid var(--line)}
+
+  .lede{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);padding:22px 24px;margin:28px 0 36px;border-radius:2px}
+  .lede h2{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 12px;font-family:inherit}
+  .lede ol{margin:0;padding-left:20px}
+  .lede li{margin:6px 0}
+
+  section{margin:44px 0 0}
+  .sec-head{display:flex;align-items:baseline;gap:12px;border-top:1px solid var(--line);padding-top:18px}
+  .num{font-family:Georgia,serif;font-size:13px;color:var(--accent);font-weight:700;letter-spacing:.08em}
+  h2{font-family:Georgia,"Songti SC","Noto Serif SC",serif;font-size:24px;margin:0;letter-spacing:-.01em}
+  .hint{font-size:12.5px;color:var(--ink3);margin:4px 0 0 34px}
+
+  article{background:var(--card);border:1px solid var(--line);border-radius:2px;padding:20px 22px;margin:16px 0}
+  article h3{font-size:18px;line-height:1.45;margin:0 0 6px;font-weight:700}
+  .src{font-size:12.5px;color:var(--ink3);margin-bottom:12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  article p{margin:8px 0;color:var(--ink2);font-size:15px}
+  .media{margin:14px 0 10px;border:1px solid var(--line);border-radius:4px;overflow:hidden;background:var(--media-bg)}
+  .media img{display:block;width:100%;max-height:360px;object-fit:cover}
+  .media figcaption{padding:6px 12px;font-size:12px;color:var(--ink3);border-top:1px solid var(--line);background:var(--card)}
+  .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  .ext-link{display:inline-flex;align-items:center;gap:4px;font-size:12.5px;font-weight:600;color:var(--accent2);background:var(--link-bg);border:1px solid var(--link-line);border-bottom:1px solid var(--link-line);padding:3px 10px;border-radius:999px;text-decoration:none}
+  .ext-link:hover{background:var(--link-hover);border-color:var(--accent2)}
+  .why{border-top:1px dashed var(--line);margin-top:12px;padding-top:10px;font-size:14px;color:var(--ink2)}
+  .why b{color:var(--accent2);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;margin-right:6px}
+
+  .tag{display:inline-block;font-size:11px;font-weight:700;padding:1px 7px;border-radius:3px;letter-spacing:.04em;white-space:nowrap}
+  .t-ok{color:var(--ok);background:var(--okbg)}
+  .t-one{color:var(--one);background:var(--onebg)}
+  .t-unk{color:var(--unk);background:var(--unkbg)}
+
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:640px){.grid{grid-template-columns:1fr}h1{font-size:32px}}
+  .mini{background:var(--card);border:1px solid var(--line);padding:16px 18px;border-radius:2px}
+  .mini h4{margin:0 0 6px;font-size:15px}
+  .mini p{margin:0;font-size:13.5px;color:var(--ink2);line-height:1.65}
+
+  table{width:100%;border-collapse:collapse;background:var(--card);font-size:14px;margin:8px 0 4px}
+  th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink3);background:var(--th-bg)}
+  td:first-child{white-space:nowrap;color:var(--ink2);font-weight:600}
+
+  ul.plain{padding-left:18px;margin:8px 0}
+  ul.plain li{margin:5px 0;color:var(--ink2);font-size:14.5px}
+
+  .warn{background:var(--warn-bg);border:1px solid var(--warn-line);border-left:4px solid var(--accent)}
+  .warn h3{font-size:16px}
+
+  .feed{font-size:14px;color:var(--ink2)}
+  .feed b{color:var(--ink)}
+
+  footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;font-size:12.5px;color:var(--ink3)}
+  footer a,article a{color:var(--accent2);text-decoration:none;border-bottom:1px solid var(--underline)}
+  .note{font-size:12.5px;color:var(--ink3);margin-top:10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="kicker">Daily Intelligence Brief</div>
+  <h1>今日情报简报</h1>
+  <p class="sub">免费薅羊毛 · AI产品与开源 · AI Agent · 中国经济与化债 · 其他值得留的</p>
+  <div class="meta">
+    <span><b>2026 年 12 月 26 日（周六）</b></span>
+    <span>北京时间 08:25 更新</span>
+    <span>15 条 · 约 18 分钟</span>
+  </div>
+</header>
+
+
+
+<div class="lede">
+  <h2>三句话</h2>
+  <ol>
+    <li>① 免费薅羊毛：Google Vids 向个人 Google 账号与 Workspace 账号开放最高 25 条免费 AI 视频，活动写明至 2027-01-31；魔搭 × AMD 开发者激励计划 2.0 为完成 ADP 登记并关联账号的开发者提供 100 小时 GPU Notebook。两项官方页均未写明需要绑卡，实际资格、额度和到期后安排以账户页为准。</li>
+    <li>② AI 产品与开源：OpenAI 在 ChatGPT 与 Codex 上线声音生成，可制作音效、环境声、器乐与语音，但 ChatGPT 内需 Work 模式与较高推理档且不通过 API 提供；inclusionAI 以 MIT 许可开放 Ling-3.3-flash 权重，560B 总参数、每 token 激活 25B、1M 上下文。另有 Kiri 与 Visualize 两个开源项目入选。</li>
+    <li>③ AI Agent：OpenAI Codex 负责人 Tibo 称节假日额度第二轮重置将在北京时间 12 月 27 日 08:00 前落地；Theo 开源 MIT 许可的 t3os，把闲置 x86_64 电脑变成编码 Agent 主机，但仍是早期 alpha 且会清空目标盘。④ 中国经济与化债：央行四季度例会提出关注债市主要投资者非理性交易；全国财政工作会议部署 2027 年更加积极有为的财政政策，并披露 6 万亿元置换债券额度已基本发行完毕。⑤ 其他：北京税务机关就离岸信托个税公告送达 5 人；Inference Cooperative 以会员月费和无加价推理为卖点。</li>
+  </ol>
+</div>
+
+<section>
+  <div class="sec-head"><span class="num">①</span><h2>免费薅羊毛</h2></div>
+  <p class="hint">只收官网可核实、写明费用/绑卡/续费/到期日的候选。费用与门槛按 2026-12-26 官方页面复核；未知条款明确写“不知道”，0 订阅、不代注册、不领取、不绑卡。</p>
+  <article>
+    <h3>Google Vids 向个人与 Workspace 账号开放最高 25 条免费 AI 视频，活动写明至 2027-01-31</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Google 官方博客（2026-12-16）、Google Vids 官网；无 X 原帖链接</span></div>
+    <p>官方公告：Google 面向个人 Google 账号及 Google Workspace 账号提供最高 <b>25 条 AI 视频</b>生成额度，高于常规额度；官方博客写明活动持续到 <b>2027 年 1 月 31 日</b>。Workspace 管理员可决定是否启用。可用 Omni 2.1 Flash 与 Lyria 3.5 等模型制作竖屏或横屏短片，官方举例单段生成时长为 3–15 秒。</p>
+    <p>免费条款：<b>免费多久</b>：活动写明截至 2027-01-31；<b>是否付费</b>：活动内免费生成；<b>续费多少</b>：不涉及订阅续费，到期后价格与常规额度恢复规则不知道；<b>适用门槛</b>：个人 Google 账号或管理员未关闭功能的 Workspace 账号；<b>绑卡与自动续费</b>：官方公告未提需要绑卡，也未写自动续费，注册或使用时若出现绑卡要求先停；<b>到期日</b>：2027-01-31（官方页未写具体时区，以页面和账户显示为准）。</p>
+    <p>口径提醒：这是 Google Vids 账户内的 AI 视频生成额度，不等同于无限量使用全部 Vids 或 Workspace 功能。第三方所说“活动后恢复每月 4 条”并非公告原文，只作参考，不当作已核实条款；本轮没有注册、领取或绑卡。</p>
+    <div class="links"><a class="ext-link" href="https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/" target="_blank" rel="noopener noreferrer">↗ Google 官方博客：25 条免费 AI 视频活动</a><a class="ext-link" href="https://vids.new/" target="_blank" rel="noopener noreferrer">↗ Google Vids 官网</a></div>
+    <div class="why"><b>怎么读</b>值得试的是活动期内的 AI 短片生成；先看清自己账户里是否出现 25 条优惠和结束日期，不要把促销额度算进长期创作产能。</div>
+  </article>
+  <article>
+    <h3>魔搭 × AMD 开发者激励计划 2.0：完成关联可获 100 小时 AMD GPU Notebook</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>魔搭官方活动页与公告（2026-12）、AMD 开发者平台；X 原帖链接未取得</span></div>
+    <p>官方活动：魔搭社区与 AMD 的开发者激励计划 2.0 写明，新完成 AMD 开发者计划（ADP）登记并与魔搭账号关联的开发者，可获 <b>100 小时 AMD GPU Notebook</b> 使用时长；活动页标注截止 <b>2026-12-31 23:59</b>，要求通过桌面浏览器完成 ADP 登记并关联账号。官方公告还称已登记的 ADP 用户“不重复获得”；社区有老用户首次绑定后看到额度的反馈，属于个人实测，不保证资格。</p>
+    <p>配置与限制（用户实测，非官方承诺）：有人在新关联的 Notebook 看到 MI300X、23 核 CPU、200GB 内存、192GB 显存，系统为 Ubuntu 22.04 + ROCm 7.2.3；单次会话上限 4 小时、闲置 1 小时自动关机，停止状态不扣配额。实际规格、镜像和可用区以控制台为准。</p>
+    <p>免费条款：<b>免费多久</b>：100 小时使用时长，活动页未写时长有效期；<b>是否付费</b>：活动内 $0；<b>续费多少</b>：100 小时用完后价格不知道；<b>适用门槛</b>：完成 ADP 登记并关联魔搭账号，按官方“新用户”口径；<b>绑卡与自动续费</b>：官方页未说明是否需绑卡，不知道；<b>到期日</b>：活动截止 2026-12-31 23:59，额度是否须在此前用完及逾期安排以页面为准。</p>
+    <div class="links"><a class="ext-link" href="https://www.modelscope.cn/events/247" target="_blank" rel="noopener noreferrer">↗ 魔搭：AMD 开发者激励计划 2.0</a><a class="ext-link" href="https://www.modelscope.cn/posts/437059" target="_blank" rel="noopener noreferrer">↗ 魔搭官方公告</a><a class="ext-link" href="https://developer.amd.com.cn/login?source=amd" target="_blank" rel="noopener noreferrer">↗ AMD 开发者平台登录</a><a class="ext-link" href="https://modelscope.cn/my/mynotebook" target="_blank" rel="noopener noreferrer">↗ 魔搭 Notebook 入口</a></div>
+    <div class="why"><b>怎么读</b>适合需要短时跑大模型推理或 ROCm 适配的开发者先验证；先确认自己属于新登记资格，并注意 4 小时会话上限和未写明的绑卡条款。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">②</span><h2>AI产品与开源</h2></div>
+  <p class="hint">前沿模型发布、官方产品与真正过硬的开放权重/开源项目；性能数字区分厂商自报与独立复测，许可和部署门槛写清。</p>
+  <article>
+    <h3>OpenAI 在 ChatGPT 与 Codex 上线声音生成：音效、环境声、器乐与语音，暂不提供 API</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>OpenAI 帮助中心、开发者社区与安全评估页（2026-12-23）</span></div>
+    <p>功能与入口：OpenAI 帮助页确认，ChatGPT 与 Codex 可在对话中生成或叠加制作高保真立体声音频，包括写实音效、环境声、器乐与语音。ChatGPT 侧需切换到 <b>Work 模式</b> 并使用较高推理档，Instant 模式不可用；官方称与 GPT-6.3 Astra 配合表现更好。</p>
+    <p>可用范围与限制：目前面向 ChatGPT 付费档与 Codex 在网页和桌面端逐步开放，具体到账以账户显示为准；官方写明有使用额度限制但未公布具体次数，且该功能<b>不通过 API 提供</b>。官方边界是不支持整首歌曲或歌词演唱、克隆声音或模仿在世艺人风格。</p>
+    <p>怎么用：在 ChatGPT 切到 Work 模式、选择较高推理档后直接描述要的声音或场景，也可以在对话里继续调整层次；Codex 侧按帮助页提示生成并保存音频。目前没有单独定价页，按现有订阅的额度规则使用，本轮未产生任何费用。</p>
+    <div class="links"><a class="ext-link" href="https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex" target="_blank" rel="noopener noreferrer">↗ OpenAI 帮助：在 ChatGPT 与 Codex 生成声音</a><a class="ext-link" href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes" target="_blank" rel="noopener noreferrer">↗ ChatGPT 发布说明</a><a class="ext-link" href="https://community.openai.com/t/sound-generation-in-chatgpt-and-codex/1447015" target="_blank" rel="noopener noreferrer">↗ OpenAI 开发者社区说明</a><a class="ext-link" href="https://deploymentsafety.openai.com/sound/safety-and-policy-evaluations" target="_blank" rel="noopener noreferrer">↗ OpenAI 声音安全与政策评估</a></div>
+    <div class="why"><b>怎么读</b>对音效和器乐小样很实用，尤其适合给视频补环境声；但额度不透明、不能调 API，也不是完整音乐制作或声音克隆工具。</div>
+  </article>
+  <article>
+    <h3>inclusionAI 开源 Ling-3.3-flash：560B 总参数、每 token 激活 25B、1M 上下文，MIT 许可</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Hugging Face 模型卡、SGLang 部署配方（2026-12-25）</span></div>
+    <p>模型与架构：inclusionAI 在 Hugging Face 以 <b>MIT</b> 许可发布 Ling-3.3-flash 权重。模型卡写明总参数 <b>560B</b>、每 token 激活 <b>25B</b>，原生支持文本、图像与视频输入，上下文最高 <b>1M token</b>；MoE 结构含 512 个路由专家加 1 个共享专家、每 token 激活 8 个路由专家，72 层中 63 层为 KDA、9 层为 CSA。</p>
+    <p>部署门槛：模型卡给出 FP8 权重约 <b>566.7GB</b>、53 个 safetensors 分片；标准部署需要 8 张 141GB 级 GPU（H200/B200）或 4 张 GB300。官方提供 SGLang Docker 镜像与部署配方；普通消费级显卡不适合直接跑满血版本。</p>
+    <p>性能怎么读：厂商自报 AA Intelligence Index v5.1.1 从 Ling-3.2 的 30 升到 41，Terminal-Bench-Science 19.1→39.0、HLE Diamond 18.5→37.1、AA-Omniscience 幻觉率 34.7→20.8。模型卡同时注明修改了 SkillsBench 的 32/87 道题和 Toolathlon 的 28/108 道题；这些是厂商自报且部分题目被改过的结果，尚无独立复测，不能当作统一基准排名。</p>
+    <div class="links"><a class="ext-link" href="https://huggingface.co/inclusionAI/Ling-3.3-flash" target="_blank" rel="noopener noreferrer">↗ Hugging Face：Ling-3.3-flash 模型卡</a><a class="ext-link" href="https://docs.sglang.io/cookbook/autoregressive/InclusionAI/Ling-3.3-flash" target="_blank" rel="noopener noreferrer">↗ SGLang 部署配方</a></div>
+    <div class="why"><b>怎么读</b>开源权重和长上下文很有吸引力，但真正落地要先有 8 张 H200/B200 级算力；在独立评测出来前，把厂商数字当作选型线索而非定论。</div>
+  </article>
+  <article>
+    <h3>macOS 原生文本编辑器 Kiri 开源：约 0.5 秒启动，主打大日志与只读实时跟随</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>GitHub ErikHellman/kiri、官网与 Hacker News 讨论（2026-12-26 核）</span></div>
+    <p>项目定位与许可：Kiri 是一款面向 macOS 26+ 的原生文本编辑器，采用 <b>MIT 或 Apache-2.0 双许可</b>，当前约 74★，使用 Swift 编写，近期仍在更新。官方称冷启动约 0.5 秒，适合快速打开大日志文件；支持只读/实时跟随、CSV 表格、Markdown 侧预览、Git blame 标记、SSH 远端文件编辑与 Tree-sitter 语法高亮。</p>
+    <p>强在哪与已知坑：它不是完整 IDE 替代品，优势在轻量、打开快、大文件与日志浏览；具备标签页、分栏和侧栏，并带自动更新。默认可能收集匿名崩溃与使用统计，可在设置中关闭；Hacker News 讨论（核验时 52 分、46 条评论）认可其原生体验，但也提醒高级重构、调试和插件生态仍弱于成熟编辑器。</p>
+    <div class="links"><a class="ext-link" href="https://github.com/ErikHellman/kiri" target="_blank" rel="noopener noreferrer">↗ GitHub：ErikHellman/kiri</a><a class="ext-link" href="https://kiri.hellsoft.se/" target="_blank" rel="noopener noreferrer">↗ Kiri 官网</a><a class="ext-link" href="https://news.ycombinator.com/item?id=51051509" target="_blank" rel="noopener noreferrer">↗ Hacker News 讨论</a></div>
+    <div class="why"><b>怎么读</b>值得试的是把它当日志、CSV、Markdown 的快速只读查看器或轻量编辑副手；如果你需要完整 IDE 功能，继续用原工具。</div>
+  </article>
+  <article>
+    <h3>Visualize：把一句问题变成可交互 3D 讲解页的 Agent Skill</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>GitHub Aaryan1524/Visualize、项目官网与 Hacker News 讨论（2026-12-26 核）</span></div>
+    <p>它是什么：GitHub 项目 Aaryan1524/Visualize 提供一个可安装到 Claude Code、Codex 或 Antigravity 的 Agent Skill，把一句自然语言请求变成带旁白讲解、3D 剖面图与 WebGL 动画的单文件离线交互页面，并让模型对照图示自检。仓库当前为 <b>MIT</b> 许可、约 3,012★、要求 Node 24+，2026-12-25 仍有更新。</p>
+    <p>成熟度与限制：项目自标 <b>5.0.0-beta</b>；仓库提供 Skill 安装方式、模型自检流程，以及可运行的涡轮风扇等 demo。它仍处早期测试，生成页面需要模型配合，只适合静态展示和讲解，不能替代专业 CAD 或工程仿真软件。Hacker News 讨论（核验时 60 分、11 条评论）关注把讲解做成可操作模型，也指出画面与标注的准确性取决于模型输出。</p>
+    <div class="links"><a class="ext-link" href="https://github.com/Aaryan1524/Visualize" target="_blank" rel="noopener noreferrer">↗ GitHub：Aaryan1524/Visualize</a><a class="ext-link" href="https://aaryan1524.github.io/Visualize/" target="_blank" rel="noopener noreferrer">↗ Visualize 项目官网</a><a class="ext-link" href="https://news.ycombinator.com/item?id=51053961" target="_blank" rel="noopener noreferrer">↗ Hacker News 讨论</a></div>
+    <div class="why"><b>怎么读</b>适合把科普、原理图和演示做成可玩的 3D 小课；试用前先当作早期 Skill 评估，核查生成页面的计算与标注准确性。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">③</span><h2>AI Agent</h2></div>
+  <p class="hint">涵盖 Agent 产品设计、记忆、长任务、工具调用、多 Agent 协作、评测研究与开发环境；原电脑操控方向已并入本类。</p>
+  <article>
+    <h3>OpenAI Codex 节假日额度重置：第一轮已推送，负责人预告第二轮在 12 月 27 日 08:00（北京时间）前落地</h3>
+    <div class="src"><span class="tag t-one">单一来源</span><span>@thsottiaux（OpenAI Codex 负责人）X 帖、OpenAI Codex 重置说明（2026-12-25）</span></div>
+    <p>负责人说法：Codex 负责人 Tibo Sottiaux（@thsottiaux）在 12 月 25 日发帖称，当天一轮额度重置将在太平洋时间 13:00 前落地；随后表示“已大部分传播”，并预告第二轮将在美西时间 12 月 26 日 16:00 前落地，即北京时间 <b>12 月 27 日 08:00 前</b>。</p>
+    <p>边界：OpenAI 帮助页说明 Codex 的额度重置属于酌情安排，没有固定时间表或长期保证；两则帖文也未公布适用范围、账户资格、重置额度大小或是否覆盖所有模型。把它当作节假日临时补充，不要据此修改长期预算或认定额度永久提高。</p>
+    <div class="links"><a class="ext-link" href="https://x.com/thsottiaux/status/2136547424890200433" target="_blank" rel="noopener noreferrer">↗ X：@thsottiaux 第一轮重置</a><a class="ext-link" href="https://x.com/thsottiaux/status/2136595292728484104" target="_blank" rel="noopener noreferrer">↗ X：@thsottiaux 第二轮预告</a><a class="ext-link" href="https://help.openai.com/en/articles/20001498-how-resets-work-in-codex" target="_blank" rel="noopener noreferrer">↗ OpenAI 帮助：Codex 额度重置如何运作</a></div>
+    <div class="why"><b>怎么读</b>如果你正赶假期项目，可以等第二轮重置后再跑重任务；但先看账户是否实际恢复，别把单条预告当成固定配额。</div>
+  </article>
+  <article>
+    <h3>Theo 开源 t3os（MIT）：把闲置 x86_64 电脑变成可远程调度的编码 Agent 主机</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>GitHub pingdotgg/t3os、官方文档（2026-12-25/26 核）</span></div>
+    <p>项目定位：Theo（pingdotgg）发布的 <b>t3os</b> 是一个 Ubuntu 26.04 Server 基础镜像，面向闲置的 x86_64 Intel/AMD 小主机，把 Claude Code、Codex、OpenCode、T3 Code 与常见开发工具预装好，通过 T3 Code 或远程入口调度编码 Agent。项目采用 MIT 许可，12 月 21 日建仓，当前约 652★、38 个开放 issue，仍处早期 alpha。</p>
+    <p>强在哪：它不只安装软件，还配置无密码 sudo、禁用休眠、bash、自动重启，并用 MCP 守护进程为不同线程提供动态 X 屏幕，让多个编码 Agent 在同一台机器上工作。安装需要至少 8GB 内存、128GB SSD 与 8GB U 盘，且会擦除目标盘。</p>
+    <p>已知风险：官方文档明确当前没有快照或撤销、没有任务管理器、磁盘未加密，Agent 拥有完整机器访问权，且每个会话都开新浏览器；不要在它上面登录邮箱、网银或密码管理器。适合放在隔离网络里跑公开或可重建的代码任务。</p>
+    <div class="links"><a class="ext-link" href="https://github.com/pingdotgg/t3os" target="_blank" rel="noopener noreferrer">↗ GitHub：pingdotgg/t3os</a><a class="ext-link" href="https://t3os.dev" target="_blank" rel="noopener noreferrer">↗ t3os 官网</a><a class="ext-link" href="https://github.com/pingdotgg/t3os/blob/main/docs/why.md" target="_blank" rel="noopener noreferrer">↗ 为什么做 t3os</a><a class="ext-link" href="https://github.com/pingdotgg/t3os/blob/main/docs/security.md" target="_blank" rel="noopener noreferrer">↗ t3os 安全说明</a></div>
+    <div class="why"><b>怎么读</b>适合想给 Agent 一台可随时重装的专用机器的玩家；先把它当实验性远程开发环境，不要承载日常账号和不可恢复数据。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">④</span><h2>中国经济与化债</h2></div>
+  <p class="hint">按政策信号 → 数据 → 市场与外部排列；化债专栏固定在末条，没有正式新动态就明确写无新增。</p>
+  <article>
+    <h3>【政策信号】央行四季度例会：继续实施适度宽松货币政策，关注债市主要投资者非理性交易行为</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>中国人民银行货币政策委员会 2026 年第四季度例会通稿（2026-12-25）、第一财经</span></div>
+    <p>官方口径：人民银行货币政策委员会第四季度例会通稿提出，继续实施适度宽松的货币政策，综合运用政策利率、存款准备金率、公开市场操作等多种工具，并称要“从宏观审慎的角度观察、评估债市运行情况，密切关注主要投资者的非理性交易行为”，同时“维护金融市场稳定运行，完善资本市场稳市机制，提供充足流动性保障”。通稿发布于 12 月 25 日，会议在 12 月 19 日召开。</p>
+    <p>对比与解读：与三季度例会相比，四季度通稿新增了关注债市主要投资者非理性交易行为、完善资本市场稳市机制等表述；分析师据此讨论全面降准和债市波动约束，但通稿没有宣布降准降息、购债规模或具体执行日期。第一财经等报道提到 12 月 15 日 10 年期国债收益率首次收于 1.5% 以下，这属于当日行情与解读，不是本次会议决定。</p>
+    <div class="links"><a class="ext-link" href="https://pbc.gov.cn/goutongjiaoliu/113456/113469/2026122518032163180/index.html" target="_blank" rel="noopener noreferrer">↗ 人民银行：四季度例会通稿</a><a class="ext-link" href="https://m.yicai.com/news/103507887.html" target="_blank" rel="noopener noreferrer">↗ 第一财经：例会解读</a><a class="ext-link" href="https://www.nbd.com.cn/articles/2026-12-25/4687899.html" target="_blank" rel="noopener noreferrer">↗ 每日经济新闻：债市与政策解读</a></div>
+    <div class="why"><b>怎么读</b>真正值得跟踪的是例会措辞变化后是否出现降准、公开市场操作或债市交易监管动作；把“关注非理性交易”理解成防波动信号，而不是已出台新工具。</div>
+  </article>
+  <article>
+    <h3>【政策信号】全国财政工作会议部署 2027 年：扩大财政支出、合理分配新增地方债限额</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>财政部官网（2026-12-25）</span></div>
+    <p>会议部署：12 月 24—25 日召开的全国财政工作会议提出，2027 年要实施更加积极有为的财政政策，扩大财政支出规模，合理安排新增地方政府债务限额，加强财政与金融政策协同，并更加注重投资于人、保障和改善民生；财政资金将向民生、安全、增长等领域倾斜，并加大对地方转移支付。</p>
+    <p>与化债相关：会议同时要求加强隐性债务置换全流程全链条监管、强化违规新增隐性债务问责、指导督促融资平台有序退出，并披露新增政府债券 11.89 万亿元等年度数据。会议没有公布 2027 年赤字率、专项债具体额度或新的化债工具规模，相关数字需等预算文件与人大审批。</p>
+    <div class="links"><a class="ext-link" href="http://www.mof.gov.cn/zhengwuxinxi/tupianxinwen1/202612/t20261225_4007324.htm" target="_blank" rel="noopener noreferrer">↗ 财政部：全国财政工作会议</a></div>
+    <div class="why"><b>怎么读</b>更积极的财政取向和“合理分配”地方债限额意味着 2027 年仍有新增债券空间，但额度、用途和节奏要等正式预算；化债部分重点看监管与平台退出，不是新一轮大额置换。</div>
+  </article>
+  <article>
+    <h3>【数据】12 月 25 日央行开展 180 亿元隔夜逆回购与 2,000 亿元 MLF，当日净回笼 2,405 亿元</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>新华财经、上海证券报、证券时报（2026-12-25）</span></div>
+    <p>操作数据：12 月 25 日人民银行开展 <b>180 亿元隔夜逆回购</b>，操作利率 1.25%，当日有 585 亿元逆回购到期，公开市场逆回购净回笼 405 亿元；同日开展 <b>2,000 亿元 1 年期 MLF</b>，当月有 4,000 亿元 MLF 到期，单日净回笼 2,000 亿元。两项合计当日净回笼 <b>2,405 亿元</b>。</p>
+    <p>月度口径：12 月 MLF 为净回笼 2,000 亿元，连续第三个月净回笼；同期买断式逆回购净投放 2,000 亿元（3 个月期 +3,000 亿元、6 个月期 -1,000 亿元），两项中期流动性工具合计净投放为零。短期逆回购净回笼只反映当日到期与投放轧差，不能单凭一天判断资金面全面收紧。</p>
+    <div class="links"><a class="ext-link" href="https://www.cnfin.com/yw-lb/detail/20261225/4514147_1.html" target="_blank" rel="noopener noreferrer">↗ 新华财经：12 月 25 日公开市场操作</a><a class="ext-link" href="https://finance.sina.com.cn/roll/2026-12-25/doc-inkfiepp6605860.shtml" target="_blank" rel="noopener noreferrer">↗ 上海证券报：MLF 与流动性</a><a class="ext-link" href="https://www.stcn.com/article/detail/4395421.html" target="_blank" rel="noopener noreferrer">↗ 证券时报：公开市场操作报道</a></div>
+    <div class="why"><b>怎么读</b>单日净回笼数字看起来大，但主要是 MLF 到期带来的月度轧差；判断央行态度要同时看买断式逆回购、财政投放与 DR007 等资金价格。</div>
+  </article>
+  <article>
+    <h3>【市场与外部】国泰海通因债券承销“内卷式”竞争被交易商协会启动自律调查</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>中国银行间市场交易商协会官网（2026-12-25）</span></div>
+    <p>官方公告：交易商协会 12 月 25 日公告称，国泰海通证券在相关债务融资工具中介服务中涉嫌不遵守自律公约，存在“内卷式”竞争行为，涉嫌违反银行间债券市场自律管理规定，协会已对其启动自律调查。</p>
+    <p>边界：交易商协会 12 月 24 日刚部署债券市场乱象整治、强调承销报价与中介服务规范。本次调查属于自律程序，不等于行政处罚或司法判决；后续需看协会是否作出纪律处分及对承销费率的具体认定。</p>
+    <div class="links"><a class="ext-link" href="https://www.nafmii.org.cn/xhdt/202612/t20261225_327367.html" target="_blank" rel="noopener noreferrer">↗ 交易商协会：对国泰海通启动自律调查</a></div>
+    <div class="why"><b>怎么读</b>债券承销低价竞争开始被点名，说明监管在发行端也关注承销费战和执业质量；对发行人未必马上抬高成本，但对券商项目筛选与报价体系会更严。</div>
+  </article>
+  <article>
+    <h3>【化债专栏小结】6 万亿元置换债券额度已基本发行完毕，平均利率下降超 2.5 个百分点</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>财政部全国财政工作会议通稿（2026-12-25）、大河财立方、中国经济网</span></div>
+    <p>官方数据：财政部在全国财政工作会议通稿中写明，加强隐性债务置换全流程全链条监管，<b>6 万亿元置换债券额度已基本发行完毕，平均利率下降超过 2.5 个百分点</b>；同时强化违规新增隐性债务问责力度，指导督促融资平台有序退出。</p>
+    <p>怎么理解：这是 2024—2026 年每年 2 万亿元、合计 6 万亿元置换安排执行接近收尾，不等于新增 6 万亿元额度，也不意味着存量隐性债务已经全部化解。2027 年会议表述转向“合理分配新增地方政府债务限额”和加强全流程监管，后续看剩余置换额度清算、平台退出名单及新增隐性债务问责情况。</p>
+    <div class="links"><a class="ext-link" href="http://www.mof.gov.cn/zhengwuxinxi/tupianxinwen1/202612/t20261225_4007324.htm" target="_blank" rel="noopener noreferrer">↗ 财政部：全国财政工作会议通稿</a><a class="ext-link" href="https://dahecube.com/article/297051.html" target="_blank" rel="noopener noreferrer">↗ 大河财立方：6 万亿元置换债券进度</a><a class="ext-link" href="http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261225_3342363.shtml" target="_blank" rel="noopener noreferrer">↗ 中国经济网：财政工作会议报道</a></div>
+    <div class="why"><b>怎么读</b>这是一项既有化债计划的进度里程碑，重点在降低利息负担和约束新增；真正决定风险的是平台退出、资产现金流和问责是否落地。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">⑤</span><h2>其他值得留的</h2></div>
+  <p class="hint">经济、管理、商业、科技与官方公开信息；反腐只收官方公开通报，不推测案情。</p>
+  <article>
+    <h3>北京税务机关就离岸信托个人所得税公告送达 5 人，包括潘张欣</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>新华社、国家税务总局政策库、财新与 BBC 中文（2026-12-23 至 25）</span></div>
+    <p>公告内容：新华社 12 月 23 日报道，北京市税务部门对潘张欣、董方、刘岩、王书琴、何杰 5 人进行公告送达，要求其就离岸信托相关收益办理个人所得税申报；公告期为 30 日，属于文书送达方式，不是处罚决定，也不是税务机关已认定最终应纳税额。报道提到税务部门已联系潘石屹，其他案情未公开。</p>
+    <p>政策背景：财政部、税务总局 2026 年第 21 号公告明确，居民个人境外信托财产转让及利息、股息、红利等所得按 <b>20%</b> 征税，并明确相关收益无论是否分配均纳入居民个人全球所得；曾设 90 日过渡期（至 10 月 22 日）免滞纳金。税务总局 11 月公开数据称相关申报累计补税超过 <b>1,600 亿元</b>，其中 10 月超过 1,200 亿元；这是官方汇总口径，不能直接换算成这 5 人的税额。</p>
+    <p>后续边界：公告期届满仍不申报的，可能依法按偷税处理；是否补税、罚款或移送司法取决于个案调查与申辩。财新对案件的报道含付费墙，本轮只核公开摘要与官方材料，不推测个人金额。</p>
+    <div class="links"><a class="ext-link" href="https://www1.xinhuanet.com/fortune/20261223/4c782f23b28640e294c1a0606e58950c/c.html" target="_blank" rel="noopener noreferrer">↗ 新华社：北京税务公告送达 5 人</a><a class="ext-link" href="https://fgk.chinatax.gov.cn/zcfgk/c102416/c5251277/content.html" target="_blank" rel="noopener noreferrer">↗ 国家税务总局：2026 年第 21 号公告</a><a class="ext-link" href="https://economy.caixin.com/2026-12-24/102518410.html" target="_blank" rel="noopener noreferrer">↗ 财新：案件报道（付费墙）</a><a class="ext-link" href="https://www.bbc.com/zhongwen/articles/cq7774vzdzj7o/simp" target="_blank" rel="noopener noreferrer">↗ BBC 中文：离岸信托补税背景</a></div>
+    <div class="why"><b>怎么读</b>这条的新闻性在于高净值人群境外信托申报进入执行阶段；对普通读者更值得看的是 20% 税率、过渡期结束，以及公告送达不等于定罪这几个边界。</div>
+  </article>
+  <article>
+    <h3>Inference Cooperative：会员月费 $5 起、共享 $15 用量额度，按成本价提供 AI 推理</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Inference Cooperative 官方文档、Hacker News 讨论（2026-12-25）</span></div>
+    <p>模式：Inference Cooperative 是会员治理的 AI 推理合作社，由 Metagov 提供财政赞助，2026 年 9 月启动。会员按滑动费率缴月费，<b>每月最低 $5</b>，所有会员获得相同的 <b>$15/月用量额度</b>；其卖点是对提供商 token 成本不加价，支持聊天界面和 API，并接入 Tinfoil（TEE 安全硬件）、GreenPT（使用 100% 可再生能源）与 Regolo（欧盟、零留存）等提供商。</p>
+    <p>争议与成熟度：Hacker News 讨论（核验时 263 分、99 条评论）认可会员治理和隐私、绿色选项，也有评论质疑相对 OpenRouter 或直连 API 的成本优势，并指出部分说明文字像 AI 生成。项目由非营利财政赞助而非大型云厂商，仍处早期，服务稳定性、上游模型覆盖和合作社治理需继续观察；本轮未购买会员或验证所有模型定价。</p>
+    <div class="links"><a class="ext-link" href="https://docs.inference.coop/" target="_blank" rel="noopener noreferrer">↗ Inference Cooperative 官方文档</a><a class="ext-link" href="https://docs.inference.coop/guides/pricing/" target="_blank" rel="noopener noreferrer">↗ 官方定价与会员说明</a><a class="ext-link" href="https://news.ycombinator.com/item?id=51050669" target="_blank" rel="noopener noreferrer">↗ Hacker News 讨论</a></div>
+    <div class="why"><b>怎么读</b>如果你在意推理数据隐私、绿色能源或合作社治理，可以关注；但先比较上游直连价格和模型稳定性，别把“成本价”自动当成全网最低价。</div>
+  </article>
+</section>
+
+<footer>
+  <p><b>来源</b>：Google 官方博客与 Vids 官网，魔搭活动页与公告，OpenAI 帮助中心/开发者社区/安全评估页，Hugging Face 模型卡与 SGLang 配方，GitHub 仓库与 Hacker News，OpenAI Codex 负责人 X 帖，中国人民银行、财政部、交易商协会官网，新华社、国家税务总局、财新、BBC 中文、第一财经、新华财经、上海证券报、证券时报、大河财立方、中国经济网，以及 Inference Cooperative 官方文档。X 巡检全程只读，未互动。</p>
+  <p class="note">标签含义：<span class="tag t-ok">已核实</span> 官方或多源一致；<span class="tag t-one">单一来源</span> 只有一家或一位作者；<span class="tag t-unk">未独立核实</span> 仅为社交平台说法。本简报为公开信息整理，不构成投资建议。生成于 2026-12-26 08:25（北京时间）。</p>
+</footer>
+
+</div>
+</body>
+</html>

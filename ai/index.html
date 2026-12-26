@@ -19,6 +19,36 @@ article h2{margin:6px 0}article p{margin:6px 0;color:var(--mut)}.warn{color:var(
 <h1>AI</h1>
 <p class="sub">收录核实过的 AI 产品与开源、AI Agent（产品设计、记忆、长任务、工具调用、多 Agent 协作、研究报告），以及已确认工具的简洁使用说明。完整免费策略与领取记录见<a href="../claimed/">已确认</a>。</p>
 
+<article><span class="tag">AI 产品 · 2026-12-26 · ChatGPT 与 Codex · 暂不开放 API</span>
+<h2>OpenAI 在 ChatGPT 与 Codex 上线声音生成（音效、环境声、器乐与语音）</h2>
+<p>帮助页确认可在对话中生成或叠加高保真立体声音频，包括写实音效、环境声、器乐与语音。ChatGPT 需切换到 Work 模式并使用较高推理档，Instant 不可用；目前面向 ChatGPT 付费档与 Codex 在网页和桌面端逐步开放，具体到账以账户显示为准。</p>
+<p class="warn"><b>使用与费用：</b>官方写明有使用额度限制但未公布次数；该功能不通过 API 提供，也没有单独定价页，按现有订阅规则使用。边界是不支持整首歌曲或歌词演唱、克隆声音或模仿在世艺人风格。</p>
+<p><a href="https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex">官方帮助 →</a> · <a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">发布说明 →</a> · <a href="https://deploymentsafety.openai.com/sound/safety-and-policy-evaluations">安全评估 →</a></p></article>
+
+<article><span class="tag">AI 开源 · 2026-12-26 · MIT · 1M 上下文 · 560B MoE</span>
+<h2>inclusionAI Ling-3.3-flash（560B 总参数、每 token 激活 25B、文本图像视频输入）</h2>
+<p>MIT 许可开放权重，总参数 560B、每 token 激活 25B，支持文本、图像与视频输入，上下文最高 1M token；MoE 含 512 个路由专家加 1 个共享专家，72 层中 63 层 KDA、9 层 CSA。厂商自报 AA Intelligence Index v5.1.1 为 41，同时注明修改了 SkillsBench 32/87 道题与 Toolathlon 28/108 道题，尚无独立复测。</p>
+<p class="warn"><b>部署门槛：</b>FP8 权重约 566.7GB、53 个分片，标准部署需 8 张 141GB 级 GPU（H200/B200）或 4 张 GB300；官方提供 SGLang Docker 镜像与部署配方，普通消费级显卡不适合直接跑满血版本。</p>
+<p><a href="https://huggingface.co/inclusionAI/Ling-3.3-flash">Hugging Face →</a> · <a href="https://docs.sglang.io/cookbook/autoregressive/InclusionAI/Ling-3.3-flash">SGLang 配方 →</a></p></article>
+
+<article><span class="tag">效率开源 · 2026-12-26 · macOS · MIT 或 Apache-2.0</span>
+<h2>Kiri：约 0.5 秒启动的原生 macOS 文本编辑器，主打大日志与只读实时跟随</h2>
+<p>面向 macOS 26+ 的 Swift 原生编辑器，支持只读/实时跟随、CSV 表格、Markdown 侧预览、Git blame 标记、SSH 远端文件编辑与 Tree-sitter 语法高亮；具备标签页、分栏和侧栏。当前约 74★、近期仍在更新，但高级重构、调试和插件生态仍弱于成熟 IDE。</p>
+<p class="warn"><b>使用与许可：</b>MIT 或 Apache-2.0 双许可，开源免费；默认可能收集匿名崩溃与使用统计，可在设置中关闭。优势在轻量打开大文件，不是完整 IDE 替代品。</p>
+<p><a href="https://github.com/ErikHellman/kiri">GitHub →</a> · <a href="https://kiri.hellsoft.se/">官网 →</a> · <a href="https://news.ycombinator.com/item?id=51051509">HN 讨论 →</a></p></article>
+
+<article><span class="tag">AI Agent · 2026-12-26 · Agent Skill · MIT · Beta</span>
+<h2>Visualize：把一句问题变成带旁白与 3D 剖面图的离线交互页</h2>
+<p>可安装到 Claude Code、Codex 或 Antigravity 的 Agent Skill，把自然语言请求变成带旁白、3D 剖面与 WebGL 动画的单文件离线页面，并让模型对照图示自检；仓库约 3,012★、MIT、Node 24+，提供可运行的涡轮风扇 demo。</p>
+<p class="warn"><b>成熟度：</b>项目自标 5.0.0-beta，生成内容仍需模型配合，画面与标注准确性取决于模型输出；适合科普和原理讲解，不能替代专业 CAD 或工程仿真。</p>
+<p><a href="https://github.com/Aaryan1524/Visualize">GitHub →</a> · <a href="https://aaryan1524.github.io/Visualize/">项目官网 →</a> · <a href="https://news.ycombinator.com/item?id=51053961">HN 讨论 →</a></p></article>
+
+<article><span class="tag">AI Agent · 2026-12-26 · 自托管 · MIT · Alpha</span>
+<h2>t3os：把闲置 x86_64 电脑变成编码 Agent 主机</h2>
+<p>Theo 开源的 Ubuntu 26.04 Server 基础镜像，为闲置 Intel/AMD 小主机预装 Claude Code、Codex、OpenCode、T3 Code 与常见开发工具，通过 MCP 守护进程为不同线程提供动态 X 屏幕。当前约 652★、MIT，仍处早期 alpha。</p>
+<p class="warn"><b>使用与风险：</b>要求至少 8GB 内存、128GB SSD 与 8GB U 盘，安装会擦除目标盘。官方明确暂无快照/撤销、无任务管理、磁盘未加密且 Agent 有完整权限，每个会话开新浏览器；不要在它上面登录邮箱、网银或密码管理器，适合隔离网络中的可重建任务。</p>
+<p><a href="https://github.com/pingdotgg/t3os">GitHub →</a> · <a href="https://t3os.dev">官网 →</a> · <a href="https://github.com/pingdotgg/t3os/blob/main/docs/security.md">安全说明 →</a></p></article>
+
 <article><span class="tag">AI 产品 · 2026-12-25 下午 · Gemini 配额重置</span>
 <h2>Google Antigravity 圣诞节重置 Gemini 配额，原每周刷新时间不变</h2>
 <p>Google Antigravity 官方账号与负责人 Varun Mohan 在 2026-12-25 早上（北京时间）宣布，在应用内送出节日惊喜并重置 Gemini 配额；这次改了重置机制，额外重置不会挪动原定每周刷新时间，原本过几天应刷新的人仍会照常刷新。</p>
