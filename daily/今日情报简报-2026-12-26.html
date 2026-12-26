@@ -117,8 +117,8 @@
   <p class="sub">免费薅羊毛 · AI产品与开源 · AI Agent · 中国经济与化债 · 其他值得留的</p>
   <div class="meta">
     <span><b>2026 年 12 月 26 日（周六）</b></span>
-    <span>北京时间 08:25 更新</span>
-    <span>15 条 · 约 18 分钟</span>
+    <span>北京时间 16:53 更新</span>
+    <span>25 条 · 约 28 分钟</span>
   </div>
 </header>
 
@@ -128,8 +128,8 @@
   <h2>三句话</h2>
   <ol>
     <li>① 免费薅羊毛：Google Vids 向个人 Google 账号与 Workspace 账号开放最高 25 条免费 AI 视频，活动写明至 2027-01-31；魔搭 × AMD 开发者激励计划 2.0 为完成 ADP 登记并关联账号的开发者提供 100 小时 GPU Notebook。两项官方页均未写明需要绑卡，实际资格、额度和到期后安排以账户页为准。</li>
-    <li>② AI 产品与开源：OpenAI 在 ChatGPT 与 Codex 上线声音生成，可制作音效、环境声、器乐与语音，但 ChatGPT 内需 Work 模式与较高推理档且不通过 API 提供；inclusionAI 以 MIT 许可开放 Ling-3.3-flash 权重，560B 总参数、每 token 激活 25B、1M 上下文。另有 Kiri 与 Visualize 两个开源项目入选。</li>
-    <li>③ AI Agent：OpenAI Codex 负责人 Tibo 称节假日额度第二轮重置将在北京时间 12 月 27 日 08:00 前落地；Theo 开源 MIT 许可的 t3os，把闲置 x86_64 电脑变成编码 Agent 主机，但仍是早期 alpha 且会清空目标盘。④ 中国经济与化债：央行四季度例会提出关注债市主要投资者非理性交易；全国财政工作会议部署 2027 年更加积极有为的财政政策，并披露 6 万亿元置换债券额度已基本发行完毕。⑤ 其他：北京税务机关就离岸信托个税公告送达 5 人；Inference Cooperative 以会员月费和无加价推理为卖点。</li>
+    <li>② AI 产品与开源：OpenAI 在 ChatGPT 与 Codex 上线声音生成，可制作音效、环境声、器乐与语音，但 ChatGPT 内需 Work 模式与较高推理档且不通过 API 提供；inclusionAI 以 MIT 许可开放 Ling-3.3-flash 权重，560B 总参数、每 token 激活 25B、1M 上下文。另有 Kiri 与 Visualize 两个开源项目入选。下午补充：OpenClaw v2026.12.21 增加自动化失败自修复、侧栏拖放归类与免装客户端的 SSH 机器；Clash 预告接入 MCP 与 Skills，先走 TestFlight，随后随 1.0.23 推出。</li>
+    <li>③ AI Agent：OpenAI Codex 负责人 Tibo 称节假日额度第二轮重置将在北京时间 12 月 27 日 08:00 前落地；Theo 开源 MIT 许可的 t3os，把闲置 x86_64 电脑变成编码 Agent 主机，但仍是早期 alpha 且会清空目标盘。④ 中国经济与化债：央行四季度例会提出关注债市主要投资者非理性交易；全国财政工作会议部署 2027 年更加积极有为的财政政策，并披露 6 万亿元置换债券额度已基本发行完毕；下午补充前 11 月个税收入 17,968 亿元、同比 +22.3%，以及前 11 月美容化妆品及洗护用品出口量价双增。⑤ 其他：北京税务机关就离岸信托个税公告送达 5 人；Inference Cooperative 以会员月费和无加价推理为卖点；下午补充路透培育钻石、美国联邦 THC 禁令、Amex 高端卡权益成本、英国银行诈骗投诉、金价展望与《经济学人》AI 就业评论。</li>
   </ol>
 </div>
 
@@ -193,6 +193,24 @@
     <div class="links"><a class="ext-link" href="https://github.com/Aaryan1524/Visualize" target="_blank" rel="noopener noreferrer">↗ GitHub：Aaryan1524/Visualize</a><a class="ext-link" href="https://aaryan1524.github.io/Visualize/" target="_blank" rel="noopener noreferrer">↗ Visualize 项目官网</a><a class="ext-link" href="https://news.ycombinator.com/item?id=51053961" target="_blank" rel="noopener noreferrer">↗ Hacker News 讨论</a></div>
     <div class="why"><b>怎么读</b>适合把科普、原理图和演示做成可玩的 3D 小课；试用前先当作早期 Skill 评估，核查生成页面的计算与标注准确性。</div>
   </article>
+  <article>
+    <h3>【下午 16:40 补充】OpenClaw v2026.12.21：自动化失败可请原对话 Agent 自修复，新增侧栏拖放归类与免装客户端 SSH 机器</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>OpenClaw 官方发布说明、GitHub 仓库与 Release（2026-12-25/26 核）、@openclaw X 帖</span></div>
+    <p>版本与规模：官方发布 v2026.12.21 稳定版（Release 页面标注 2026-12-25T23:17:27Z），列明 1,894 个拉取请求、85 个直接提交、157 位贡献者。GitHub 仓库为 <b>MIT</b> 许可，核验时 396,821★，2026-12-26 仍活跃；以下重点功能来自官方发布说明。</p>
+    <p>自动化自修复：当符合条件的自动化在检查环节失败（例如监控还能发现新帖，却读不到回复），原对话中的 Agent 会自动调查并修复它能修的部分，随后由一次定时运行验证修复是否生效；监控必须自己报告失败检查，且它无法发现“结果成功但内容其实错了”的问题。桌面侧栏新增拖放：可把同一 Agent 的活跃、未分组、未置顶对话拖到另一活跃对话下嵌套，只改变侧栏归属，不改消息或链接。</p>
+    <p>SSH 机器与风险：管理员可在 Settings → Devices 验证并保存 SSH 连接，让 Agent 在另一台电脑上运行前台命令而无需安装 OpenClaw Worker、也不在该机放工作区和持久 shell。默认所有拥有 SSH 命令权限的 Agent 都能用新机器，使用同一 Agent 的人共享远端账户；Ask 与 Auto 模式每条命令都要批准，Full 模式可直接执行普通命令。开启前应核对 Agent 工具权限、远端账号和 SSH 密钥范围，超时命令还可能在远端继续运行。</p>
+    <div class="links"><a class="ext-link" href="https://x.com/openclaw/status/2136607106728161693" target="_blank" rel="noopener noreferrer">↗ X：@openclaw 发布帖</a><a class="ext-link" href="https://docs.openclaw.ai/releases/2026.12.21" target="_blank" rel="noopener noreferrer">↗ OpenClaw v2026.12.21 发布说明</a><a class="ext-link" href="https://github.com/openclaw/openclaw" target="_blank" rel="noopener noreferrer">↗ GitHub：openclaw/openclaw</a><a class="ext-link" href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.21" target="_blank" rel="noopener noreferrer">↗ GitHub Release：v2026.12.21</a></div>
+    <div class="why"><b>怎么读</b>自修复和 SSH 调度都把 Agent 的权限边界推得更远；真正值得先看的是失败检测、验证闭环和逐 Agent 权限，而不是把 Full 模式直接开到生产机。</div>
+  </article>
+  <article>
+    <h3>【下午 16:40 补充】Clash 预告接入 MCP 与 Skills：让 Muse、Claude Code、ChatGPT 等检查配置、改规则、切节点和测延迟</h3>
+    <div class="src"><span class="tag t-one">单一来源</span><span>Clash 官方 @ClashbyClash X 公告、Clash 官网与 ProjectClash/Clash-Client 仓库（2026-12-26 核）；功能尚未在稳定版发布</span></div>
+    <p>预告内容：Clash 官方账号称正在接入 <b>MCP 与 Skills</b>，让 Muse、Claude Code、ChatGPT 等 Agent 能检查 Clash 配置、编辑规则、切换节点并测试延迟。官方给出的上线顺序是先在 TestFlight 测试，随后随 <b>Clash 1.0.23</b> 推出；截至本轮核验，这是官方公告中的待发布功能，不应写成稳定版已经可用。</p>
+    <p>项目与费用：Clash 是面向 iPhone、iPad、Mac 与 Apple TV 的规则型代理客户端，官网和 GitHub 仓库可核对；<code>Clash-Client</code> 仓库为 <b>GPL-3.0</b>、约 702★，2026-12-18 仍有更新。软件本身开源，但正式分发走 App Store；是否有内购或具体价格以 App Store 商品页为准，本轮未核到新收费条款。</p>
+    <p>使用边界：让 Agent 改代理规则或切换节点意味着它会接触订阅配置、规则与网络出口；若配置里含订阅链接或凭据，不应直接贴进聊天或交给未审计的 Skill。先备份配置、限制可改范围并在需要时人工确认，不要把“自动换节点”用于绕过网络或服务的安全控制。</p>
+    <div class="links"><a class="ext-link" href="https://x.com/ClashbyClash/status/2136695158183952602" target="_blank" rel="noopener noreferrer">↗ X：@ClashbyClash 官方公告</a><a class="ext-link" href="https://www.clash.md/" target="_blank" rel="noopener noreferrer">↗ Clash 官网</a><a class="ext-link" href="https://github.com/ProjectClash/Clash-Client" target="_blank" rel="noopener noreferrer">↗ GitHub：ProjectClash/Clash-Client</a></div>
+    <div class="why"><b>怎么读</b>把代理诊断交给 Agent 很方便，但这是尚待上线的功能；等 1.0.23 实装后先看权限和回滚设计，再决定是否让它直接改规则与节点。</div>
+  </article>
 </section>
 
 <section>
@@ -235,6 +253,23 @@
     <p>与化债相关：会议同时要求加强隐性债务置换全流程全链条监管、强化违规新增隐性债务问责、指导督促融资平台有序退出，并披露新增政府债券 11.89 万亿元等年度数据。会议没有公布 2027 年赤字率、专项债具体额度或新的化债工具规模，相关数字需等预算文件与人大审批。</p>
     <div class="links"><a class="ext-link" href="http://www.mof.gov.cn/zhengwuxinxi/tupianxinwen1/202612/t20261225_4007324.htm" target="_blank" rel="noopener noreferrer">↗ 财政部：全国财政工作会议</a></div>
     <div class="why"><b>怎么读</b>更积极的财政取向和“合理分配”地方债限额意味着 2027 年仍有新增债券空间，但额度、用途和节奏要等正式预算；化债部分重点看监管与平台退出，不是新一轮大额置换。</div>
+  </article>
+  <article>
+    <h3>【下午 16:40 补充·数据】前 11 月个人所得税收入 17,968 亿元、同比 +22.3%，FT 称全年可能接近 2 万亿元</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>财政部财政收支数据（2026-12-18）、FT 报道与 @FT X 帖（2026-12-26）</span></div>
+    <p>官方数据：财政部 12 月 18 日公布的 1—11 月财政收支情况显示，个人所得税收入 <b>17,968 亿元，同比增长 22.3%</b>；2025 年全年个人所得税收入为 16,187 亿元。这里的前 11 月数值是已入库收入，不是税务部门公布的某类补税金额。</p>
+    <p>FT 的观察：《金融时报》12 月 26 日报道称，在针对高收入人群的税收征管加强后，全年个税收入可能接近 <b>2 万亿元人民币</b>（约 2,980 亿美元，按报道口径约 3,000 亿美元）。这是媒体依据年内进度的估算，不是财政部全年预测或预算数；报道同时提到前 10 月个税 16,428 亿元、同比 +22.9%，以及境外信托过渡期申报补税超过 1,600 亿元（其中 10 月超过 1,200 亿元）等背景。</p>
+    <p>怎么读：官方口径仍是累计个税增长 22.3%；增长来源不只离岸信托一项，还受工资、股权转让等收入与征管因素影响，单月入库节奏也会波动。不要把全年“近 2 万亿元”的媒体推算写成已实现收入，更不能把总额都归因于高净值补税。</p>
+    <div class="links"><a class="ext-link" href="https://x.com/FT/status/2136696788782330331" target="_blank" rel="noopener noreferrer">↗ X：@FT 个税报道</a><a class="ext-link" href="https://m.mof.gov.cn/czsj/202612/t20261218_4006919.htm" target="_blank" rel="noopener noreferrer">↗ 财政部：1—11 月财政收支情况</a><a class="ext-link" href="https://www.ft.com/content/9e6def1b-13f7-42bb-899a-a4dd7c20beda" target="_blank" rel="noopener noreferrer">↗ FT：中国个税收入报道（付费墙）</a></div>
+    <div class="why"><b>怎么读</b>前 11 月 22.3% 的个税增速明显快于名义经济增速，值得跟踪征管强化与收入结构变化；但认定税源要靠财政、税务的细分数据，不能只看一个全年推算。</div>
+  </article>
+  <article>
+    <h3>【下午 16:40 补充·数据】前 11 月美容化妆品及洗护用品出口 182.62 万吨、628.6 亿元，同比量增 28.3%、额增 24%</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>海关总署数据经中新网报道（2026-12-25）、@ShanghaiEye X 帖</span></div>
+    <p>海关数据：1—11 月，中国美容化妆品及洗护用品出口量 <b>182.62 万吨</b>，同比增长 <b>28.3%</b>；出口额 <b>628.6 亿元人民币</b>，同比增长 <b>24%</b>。数据来自海关总署，中新网 12 月 25 日报道。</p>
+    <p>背景与边界：报道把这组数据放在国货美妆“出海”和国内街头约妆、供应链进阶的背景下叙述；出口量增速高于出口额增速，可能对应平均单价下降或产品结构变化，但报道未给单价与品类拆分，不能仅凭这两个增速断定降价或高端化。社媒上“国货美妆替代韩妆”的说法是趋势评论，不是这组海关数据直接证明的结论。</p>
+    <div class="links"><a class="ext-link" href="https://x.com/ShanghaiEye/status/2136598362526757314" target="_blank" rel="noopener noreferrer">↗ X：@ShanghaiEye 报道帖</a><a class="ext-link" href="https://www.chinanews.com.cn/cj/2026/12-25/10754712.shtml" target="_blank" rel="noopener noreferrer">↗ 中新网：美容化妆品及洗护用品出口</a></div>
+    <div class="why"><b>怎么读</b>出口量价双增说明美妆供应链仍在扩张，但量增快于额增，下一步更值得看单价与品类结构，而不是只看“出海爆火”的口号。</div>
   </article>
   <article>
     <h3>【数据】12 月 25 日央行开展 180 亿元隔夜逆回购与 2,000 亿元 MLF，当日净回笼 2,405 亿元</h3>
@@ -282,11 +317,65 @@
     <div class="links"><a class="ext-link" href="https://docs.inference.coop/" target="_blank" rel="noopener noreferrer">↗ Inference Cooperative 官方文档</a><a class="ext-link" href="https://docs.inference.coop/guides/pricing/" target="_blank" rel="noopener noreferrer">↗ 官方定价与会员说明</a><a class="ext-link" href="https://news.ycombinator.com/item?id=51050669" target="_blank" rel="noopener noreferrer">↗ Hacker News 讨论</a></div>
     <div class="why"><b>怎么读</b>如果你在意推理数据隐私、绿色能源或合作社治理，可以关注；但先比较上游直连价格和模型稳定性，别把“成本价”自动当成全网最低价。</div>
   </article>
+  <article>
+    <h3>【下午 16:40 补充】路透：培育钻石折价扩至 90%—95%，中国需求降温与扩产挤压全球天然钻石业</h3>
+    <div class="src"><span class="tag t-one">单一来源</span><span>路透社报道与 @ReutersBiz X 帖（2026-12-26）；分析师与行业机构数字来自报道转引</span></div>
+    <p>价格与产地格局：路透报道称，培育钻石相对天然钻石的折价已扩大到 <b>90%—95%</b>，十年前约为 10%；中国约占全球培育钻石毛坯产能的 <b>63%</b>。分析师 Paul Zimnisky 与河南省中原珠宝创新产业研究院的数字均经报道引用，属于行业估算而非海关或官方统计。</p>
+    <p>需求与天然钻石端：中国珠宝玉石首饰行业协会的有关口径称，中国钻石需求较 2021 年低约 <b>50%</b>。供应端同样收缩：戴比尔斯第三季度毛坯钻产量下降 <b>11%</b> 至约 <b>680 万克拉</b>，前九个月平均实现价格同比下降 <b>37%</b>；Anglo American 2025 年计入 <b>23 亿美元</b>钻石业务减值，并自 2024 年起寻求出售戴比尔斯。</p>
+    <p>边界：路透把培育钻石扩产、中国需求疲软与天然钻石行业压力联系起来；这些是报道所引行业分析，不是培育钻石价格会继续单边下跌或天然钻石永久贬值的定论。购买时仍要区分实验室培育、天然钻石、检测证书与回收价，不能把零售标价当投资价值。</p>
+    <div class="links"><a class="ext-link" href="https://x.com/ReutersBiz/status/2136638124163825855" target="_blank" rel="noopener noreferrer">↗ X：@ReutersBiz 报道帖</a><a class="ext-link" href="https://www.reuters.com/business/retail-consumer/chinas-lab-grown-diamond-boom-fading-demand-squeeze-global-industry-2026-12-26/" target="_blank" rel="noopener noreferrer">↗ Reuters：中国培育钻石与全球钻石业</a></div>
+    <div class="why"><b>怎么读</b>如果把它当消费或投资决策依据，先认清培育钻石与天然钻石已是两套成本曲线；行业减产和减值反映压力，但不代表零售端天然钻石就能保值。</div>
+  </article>
+  <article>
+    <h3>【下午 16:40 补充】WSJ：联邦封堵农场法案漏洞后，约 300 亿美元级大麻衍生 THC 行业迅速收缩</h3>
+    <div class="src"><span class="tag t-one">单一来源</span><span>《华尔街日报》报道与 @WSJbusiness X 帖（2026-12-26）；行业规模与就业为行业协会估算</span></div>
+    <p>政策变化：WSJ 报道称，美国联邦对大多数<b>大麻衍生物 THC 产品</b>的禁令于 <b>2026 年 12 月 11 日</b>生效，堵上了 2018 年农业法案允许在 hemp 名义下销售相关精神活性产品的漏洞。报道称特朗普在 12 月 23 日签署了另一些 hemp 种植条款，但没有撤销这项 THC 禁令。</p>
+    <p>行业影响：美国健康替代品协会（American Healthy Alternatives Association）估计，该行业规模超过 <b>300 亿美元</b>、涉及约 <b>30 万个岗位</b>；这是行业组织的估算，不是联邦官方统计。WSJ 采访的经营者称，禁令让原本押注该漏洞的公司和农场陷入停摆或转型。</p>
+    <p>边界：报道聚焦联邦对 hemp 衍生 THC 的封堵，不能外推到所有州合法成人用大麻市场；各州许可、医疗用途与执法差异仍存在。也不能把行业协会的规模和就业数字当作已由官方核实的精确统计。</p>
+    <div class="links"><a class="ext-link" href="https://x.com/WSJbusiness/status/2136553286186479869" target="_blank" rel="noopener noreferrer">↗ X：@WSJbusiness 报道帖</a><a class="ext-link" href="https://www.wsj.com/business/these-companies-bet-everything-on-a-farm-bill-loophole-then-it-vanished-92a3378e" target="_blank" rel="noopener noreferrer">↗ WSJ：押注农场法案漏洞的公司</a></div>
+    <div class="why"><b>怎么读</b>这是一个政策一夜改写商业模式、连带打击农场和零售链条的案例；真正值得跟踪的是禁令执行、库存清理与州级规则，而不是把行业组织估算当成官方面积。</div>
+  </article>
+  <article>
+    <h3>【下午 16:40 补充】WSJ：高端信用卡年费战升级，Amex 新增酒店、餐饮与健康权益但整体权益成本增超 10 亿美元</h3>
+    <div class="src"><span class="tag t-one">单一来源</span><span>《华尔街日报》报道与 @WSJmarkets X 帖（2026-12-25/26），数字来自报道</span></div>
+    <p>竞争格局：WSJ 报道称，发卡机构正在争夺愿意支付 <b>500 美元以上年费</b>的高端客户。American Express 更新了 Platinum 卡的权益组合，新增 <b>600 美元豪华酒店抵扣、400 美元 Resy 餐饮抵扣和 200 美元 Oura 健康设备/服务抵扣</b>。</p>
+    <p>成本账：报道同时指出，Amex 的整体卡权益成本上升了超过 <b>10 亿美元</b>。这意味着高额年费并非净赚：附加权益要兑换、核销，并可能改变用户消费与续卡行为；报道没有把一次权益刷新写成全部持卡人都能净赚，也不能把抵扣面额直接当现金价值。</p>
+    <p>边界：这是单篇 WSJ 报道的口径，本轮未查询 Amex 财报原文或 10-K 明细，因此不扩写季度利润、持卡人数或权益使用率。具体持卡建议仍要按个人年费、已有权益使用率与续费规则计算。</p>
+    <div class="links"><a class="ext-link" href="https://x.com/WSJmarkets/status/2136482519948169473" target="_blank" rel="noopener noreferrer">↗ X：@WSJmarkets 报道帖</a><a class="ext-link" href="https://www.wsj.com/finance/the-premium-card-war-is-coming-with-a-steep-price-tag-for-american-express-f94a3bf5" target="_blank" rel="noopener noreferrer">↗ WSJ：高端信用卡年费战</a></div>
+    <div class="why"><b>怎么读</b>高端卡的“权益越堆越厚”最终由年费和消费习惯买单；如果你本来不用这些抵扣，面额再高也不等于省钱。</div>
+  </article>
+  <article>
+    <h3>【下午 16:40 补充】FT：Revolut 与 Monzo 合计约占英国银行诈骗投诉四分之一，Revolut 单一机构最多</h3>
+    <div class="src"><span class="tag t-one">单一来源</span><span>《金融时报》报道与 @ftfinancenews X 帖（2026-12-26）；数据为 FT 援引 FOS 的 FOI 文件</span></div>
+    <p>投诉数据：FT 援引英国金融申诉专员服务机构（FOS）关于欺诈与诈骗投诉升格案件的数据称，<b>Revolut 5,590 件、Monzo 3,228 件</b>，两家合计约占相关投诉的 <b>26%</b>，接近四分之一。报道列出的传统银行还包括 Barclays 3,236 件、NatWest 2,439 件、Lloyds 2,075 件和 Bank of Scotland 1,537 件。</p>
+    <p>双方回应：报道称 Revolut 的单一机构投诉量最高；Monzo 表示其客户报告的被授权支付诈骗（APP scam）数量下降，按金额计的拦截欺诈规模增加。FOS 的升格投诉量反映进入争议解决程序的案件，不直接等于每家机构实际发生诈骗的总量。</p>
+    <p>边界：本轮原文受 FT 付费墙/验证拦截，数据来自报道摘要与官方账号转述，尚未逐一核对 FOS 的原始数据集；因此按“单一来源”记录，不扩写投诉成立率、赔付金额或各银行客户基数调整后的比较。</p>
+    <div class="links"><a class="ext-link" href="https://x.com/ftfinancenews/status/2136695258435969088" target="_blank" rel="noopener noreferrer">↗ X：@ftfinancenews 报道帖</a><a class="ext-link" href="https://www.ft.com/content/c2d34edd-4e66-4bd5-a8b4-ac89245af20b" target="_blank" rel="noopener noreferrer">↗ FT：Revolut、Monzo 与英国诈骗投诉（付费墙）</a></div>
+    <div class="why"><b>怎么读</b>数字银行方便，但发生诈骗后的申诉与拒付体验同样是成本；看投诉绝对量要记住它与客户规模相关，不能直接推出哪家平台整体更不安全。</div>
+  </article>
+  <article>
+    <h3>【下午 16:40 补充·前瞻】FT 调查：金价年内跌约 15%、或创 2013 年来最差，分析师 2027 年底中位目标约 4,500 美元</h3>
+    <div class="src"><span class="tag t-one">单一来源</span><span>《金融时报》报道与 @FT X 帖（2026-12-25/26）；金价与目标价为报道口径</span></div>
+    <p>年内行情：FT 报道称，黄金今年一度在 1 月升破 <b>5,500 美元/盎司</b>，随后回落，至 12 月下旬约 <b>3,630 美元/盎司</b>，年内跌约 <b>15%</b>，可能录得 2013 年以来最差年度表现。报道把年底疲软归因于获利了结、风险偏好与利率预期变化，具体驱动权重并未由单一数据证明。</p>
+    <p>2027 年展望：FT 调查的分析师给出的 2027 年末中位目标约为 <b>4,500 美元/盎司</b>，较报道时价位高 20% 以上；机构目标大致在 <b>4,000—5,100 美元</b>区间，其中 UBS、BofA、Deutsche Bank 约 5,000，渣打 5,100，高盛 4,650，Peel Hunt 约 4,000。</p>
+    <p>边界：这些是分析师预测，不是金价承诺；2026 年才出现过冲高后大跌，说明价格对利率、美元、央行购金和地缘风险都很敏感。不要把“中位目标”当作保本收益，也不要把黄金饰品零售价等同于国际金价。</p>
+    <div class="links"><a class="ext-link" href="https://x.com/FT/status/2136465108616323518" target="_blank" rel="noopener noreferrer">↗ X：@FT 金价报道</a><a class="ext-link" href="https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d" target="_blank" rel="noopener noreferrer">↗ FT：分析师预计金价 2027 年回升（付费墙）</a></div>
+    <div class="why"><b>怎么读</b>它提供了“年内大跌、来年多数仍看多”的预期差；真要配置，先承受 15% 级别的回撤风险，别拿目标价做短期交易的确定依据。</div>
+  </article>
+  <article>
+    <h3>【下午 16:40 补充·评论】《经济学人》旧文重提 AI 就业冲击：模型进步或让人类工作像汽车时代马匹一样变得“不划算”</h3>
+    <div class="src"><span class="tag t-one">单一来源</span><span>The Economist 评论文章（原刊 2026-05-14）与 @TheEconomist X 帖（2026-12-26）</span></div>
+    <p>核心观点：这篇文章承认目前尚无充分证据表明 AI 已大规模消灭就业，但认为模型能力提升很快，不能只看当下的就业数据。文章引述高盛预测，美国数据中心用电将占 2027 年峰值电力需求的 <b>8.5%</b>，高于 2025 年的 <b>4.1%</b>，并认为 AI 会推高地价和能源价格、压低工资的购买力。</p>
+    <p>作者的推论：文章用汽车时代马匹逐渐退出劳动力市场作类比，推演未来人类劳动可能在经济上变得“不划算”，收入更多流向资本所有者，因此主张政府提前设计安全网与再分配政策。这是评论与情景推演，不是已经发生的就业事实或经过同行评审的定量预测。</p>
+    <p>口径提醒：所链文章日期是 2026-05-14，12 月 26 日由 Economist 官方账号再次分享；高盛电力预测属于机构预测，不是已经实现的统计。文中“马匹”类比和政策主张均属作者观点，不能当作 AI 必然导致大失业的证据。</p>
+    <div class="links"><a class="ext-link" href="https://x.com/TheEconomist/status/2136723714469146910" target="_blank" rel="noopener noreferrer">↗ X：@TheEconomist 分享帖</a><a class="ext-link" href="https://www.economist.com/leaders/2026/05/14/prepare-for-an-ai-jobs-apocalypse" target="_blank" rel="noopener noreferrer">↗ The Economist：Prepare for an AI jobs apocalypse</a></div>
+    <div class="why"><b>怎么读</b>值得看的是它把 AI 冲击从“替代岗位”扩展到土地、能源和资本收入分配；但先把文章日期与预测性质标清，不宜当成 12 月的新数据或定论。</div>
+  </article>
 </section>
 
 <footer>
-  <p><b>来源</b>：Google 官方博客与 Vids 官网，魔搭活动页与公告，OpenAI 帮助中心/开发者社区/安全评估页，Hugging Face 模型卡与 SGLang 配方，GitHub 仓库与 Hacker News，OpenAI Codex 负责人 X 帖，中国人民银行、财政部、交易商协会官网，新华社、国家税务总局、财新、BBC 中文、第一财经、新华财经、上海证券报、证券时报、大河财立方、中国经济网，以及 Inference Cooperative 官方文档。X 巡检全程只读，未互动。</p>
-  <p class="note">标签含义：<span class="tag t-ok">已核实</span> 官方或多源一致；<span class="tag t-one">单一来源</span> 只有一家或一位作者；<span class="tag t-unk">未独立核实</span> 仅为社交平台说法。本简报为公开信息整理，不构成投资建议。生成于 2026-12-26 08:25（北京时间）。</p>
+  <p><b>来源</b>：Google 官方博客与 Vids 官网，魔搭活动页与公告，OpenAI 帮助中心/开发者社区/安全评估页，Hugging Face 模型卡与 SGLang 配方，GitHub 仓库与 Hacker News，OpenClaw 官方发布说明与 Release，Clash 官网与 ProjectClash 仓库，OpenAI Codex 负责人 X 帖，中国人民银行、财政部、交易商协会官网，新华社、国家税务总局、财新、BBC 中文、第一财经、新华财经、上海证券报、证券时报、大河财立方、中国经济网、中新网、路透社、华尔街日报、金融时报、The Economist 及对应官方 X 帖，以及 Inference Cooperative 官方文档。X 巡检全程只读，未互动。</p>
+  <p class="note">标签含义：<span class="tag t-ok">已核实</span> 官方或多源一致；<span class="tag t-one">单一来源</span> 只有一家或一位作者；<span class="tag t-unk">未独立核实</span> 仅为社交平台说法。本简报为公开信息整理，不构成投资建议。生成于 2026-12-26 16:53（北京时间）。</p>
 </footer>
 
 </div>

@@ -19,6 +19,18 @@ article h2{margin:6px 0}article p{margin:6px 0;color:var(--mut)}.warn{color:var(
 <h1>AI</h1>
 <p class="sub">收录核实过的 AI 产品与开源、AI Agent（产品设计、记忆、长任务、工具调用、多 Agent 协作、研究报告），以及已确认工具的简洁使用说明。完整免费策略与领取记录见<a href="../claimed/">已确认</a>。</p>
 
+<article><span class="tag">AI Agent · 2026-12-26 下午 · 开源 · MIT</span>
+<h2>OpenClaw v2026.12.21：自动化失败自修复、侧栏拖放归类与免装客户端的 SSH 机器</h2>
+<p>稳定版发布说明确认：符合条件的自动化检查失败后，原对话中的 Agent 会自动调查并修复它能处理的部分，再由后续定时任务验证；监控必须自己报告失败检查，也无法识别“结果成功但内容错了”。桌面侧栏支持把同一 Agent 的活跃、未分组、未置顶对话拖到另一活跃对话下嵌套；管理员还可保存 SSH 机器，让 Agent 免装 OpenClaw Worker 直接运行前台命令。</p>
+<p class="warn"><b>权限与费用：</b>MIT 开源免费，自部署软件无订阅；使用模型仍按各自 API 或订阅计费。默认所有拥有 SSH 权限的 Agent 都能使用新机器，且同一 Agent 的所有使用者共享远端账户；Ask/Auto 每条命令需批准，Full 模式会直接执行普通命令。先限制 Agent 工具权限并核对远端账户，别把生产机直接交给 Full 模式。</p>
+<p><a href="https://x.com/openclaw/status/2136607106728161693">X 发布帖 →</a> · <a href="https://docs.openclaw.ai/releases/2026.12.21">官方发布说明 →</a> · <a href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.21">GitHub Release →</a> · <a href="https://github.com/openclaw/openclaw">GitHub →</a></p></article>
+
+<article><span class="tag">AI 产品 · 2026-12-26 下午 · 预告 · MCP + Skills</span>
+<h2>Clash 预告接入 MCP 与 Skills：让 Agent 检查配置、改规则、切节点和测延迟</h2>
+<p>Clash 官方账号称正在接入 MCP 与 Skills，让 Muse、Claude Code、ChatGPT 等 Agent 检查 Clash 配置、编辑规则、切换节点并测试延迟。官方给出的上线顺序是先进入 TestFlight，随后随 <b>Clash 1.0.23</b> 推出；截至核验时仍是待发布功能，不能当作稳定版已可用。</p>
+<p class="warn"><b>使用与费用：</b>Clash 是面向 iPhone、iPad、Mac 与 Apple TV 的规则型代理客户端，<code>ProjectClash/Clash-Client</code> 以 GPL-3.0 开源，约 702★、2026-12-18 仍有更新；正式版经 App Store 分发，本轮未见新增收费条款，实际价格以商品页为准。让 Agent 改规则可能接触订阅链接与网络凭据，先备份并限制权限，不要用来自动绕过安全控制。</p>
+<p><a href="https://x.com/ClashbyClash/status/2136695158183952602">X 官方公告 →</a> · <a href="https://www.clash.md/">官网 →</a> · <a href="https://github.com/ProjectClash/Clash-Client">GitHub →</a></p></article>
+
 <article><span class="tag">AI 产品 · 2026-12-26 · ChatGPT 与 Codex · 暂不开放 API</span>
 <h2>OpenAI 在 ChatGPT 与 Codex 上线声音生成（音效、环境声、器乐与语音）</h2>
 <p>帮助页确认可在对话中生成或叠加高保真立体声音频，包括写实音效、环境声、器乐与语音。ChatGPT 需切换到 Work 模式并使用较高推理档，Instant 不可用；目前面向 ChatGPT 付费档与 Codex 在网页和桌面端逐步开放，具体到账以账户显示为准。</p>
