@@ -19,6 +19,36 @@ article h2{margin:6px 0}article p{margin:6px 0;color:var(--mut)}.warn{color:var(
 <h1>AI</h1>
 <p class="sub">收录核实过的 AI 产品与开源、AI Agent（产品设计、记忆、长任务、工具调用、多 Agent 协作、研究报告），以及已确认工具的简洁使用说明。完整免费策略与领取记录见<a href="../claimed/">已确认</a>。</p>
 
+<article><span class="tag">AI 产品 · 2026-12-27 · Search API · 图片搜索</span>
+<h2>DeepSeek Search API 新增文搜图与图搜图：每 1,000 次成功请求 $0.75</h2>
+<p>DeepSeek 于 2026-12-25 为现有 Search API 增加 <code>text_to_image</code> 与 <code>image_to_image</code>，图搜图可附文字和局部坐标。调用仍走 <code>POST https://api.deepseek.com/v1/tools/search</code>，沿用普通 API 认证；每次返回 1–50 条，默认 10 条。支持 JPEG、PNG、WebP、GIF 首帧，查询图不超过 32 MiB，结果图片临时链接 7 天失效。</p>
+<p class="warn"><b>使用与费用：</b>这是搜索接口更新，不是新模型。文本和图片搜索同价并共享账号额度，每 1,000 次成功请求 $0.75；只有 HTTP 200 且结果非空才计费，失败、空结果和超时不计，每账号 QPS 上限 100。需要 API 余额，官方未见免费额度。</p>
+<p><a href="https://api-docs.deepseek.com/updates?entry=2026-12-25-search-api-now-supports-image-search">更新日志 →</a> · <a href="https://api-docs.deepseek.com/guides/search">Search API 指南 →</a> · <a href="https://api-docs.deepseek.com/quick_start/pricing">定价 →</a></p></article>
+
+<article><span class="tag">AI 开源 · 2026-12-27 · C/C++ 编译器 · MIT · 实验项目</span>
+<h2>Rysana FTLC：构建约快 41 倍的实验 C/C++ 编译器，暂不能替代 GCC/Clang 上生产</h2>
+<p><code>rysana-os/ftlc</code> 于 2026-12-25 开源，核验时 881★、约 175 个开放 issue/PR。它把一条命令的全部源文件一起编译，每个头文件只读一次，直接产出机器码，省去独立对象文件、汇编和链接步骤；支持 Linux x86-64/arm64、macOS、Windows 与 WASI，许可文件为 MIT，部分数学运行库是 Apache-2.0 WITH LLVM-exception。</p>
+<p class="warn"><b>独立实测与边界：</b>Daniel Lemire 在 13 个库上测得单核 <code>-O3</code> 构建总耗时从 169 秒降到 4.1 秒（约 41 倍，关闭缓存），但程序平均运行慢约 8%；只有 5 个库无须改源码即可构建，一个 simdjson 测试编过却答案错误。FTLC 不支持共享库、<code>dlopen</code> 或预编译对象，缺 PIE、OpenMP、完整 sanitizer、默认符号表与常见 DNS/locale/线程取消，不是生产即插即用替代。</p>
+<p><a href="https://github.com/rysana-os/ftlc">GitHub →</a> · <a href="https://rysana.com/ftlc">官网 →</a> · <a href="https://github.com/rysana-os/ftlc/blob/master/docs/differences.md">兼容性差异 →</a> · <a href="https://lemire.me/blog/2026/12/26/a-c-compiler-that-is-40-times-faster-than-gcc/">独立实测 →</a> · <a href="https://news.ycombinator.com/item?id=51056627">HN 讨论 →</a></p></article>
+
+<article><span class="tag">AI 开源 · 2026-12-27 · KV 缓存 · MIT · 单机自测</span>
+<h2>HorizonKV：把冷 KV 缓存放到 NVMe，1M 上下文全注意层 GPU 缓存约 51 MiB</h2>
+<p><code>ashhart/HKV</code> v0.2.1 不改冻结模型，把逐出的冷 int8 KV 块写到 NVMe，只把有限工作集留在 GPU；当前主要在 Apple Silicon MLX 验证，另有实验性 PyTorch/CUDA MLA 与 vLLM 连接器。2026-12-26 建仓，核验时约 364★、MIT。</p>
+<p class="warn"><b>作者自测与风险：</b>在 M5 Max 128GB、Qwen4-35B-A3B、1,048,576 token 下，全注意层 GPU KV 从 25.00 GiB 降到 51.01 MiB，含线性层的总缓存从 25.06 GiB 降到 112.56 MiB，峰值显存 57.59→30.97 GiB，约 10.71 GiB 写到 SSD，8/8 检索命中保持；但严格预填充从 554 降到 276 token/s，高频刷新解码更慢。NVIDIA 吞吐与多 GPU vLLM 尚无实际回执；开放 Issue 指出 GQA 默认会丢弃半数 KV 组的冷缓存且监控不明显，回执校验脚本也未覆盖 README 全部数字，暂不宜当生产库。</p>
+<p><a href="https://github.com/ashhart/HKV">GitHub →</a> · <a href="https://github.com/ashhart/HKV/blob/main/README.md">README 与回执 →</a> · <a href="https://github.com/ashhart/HKV/issues/3">GQA 默认问题 →</a> · <a href="https://github.com/ashhart/HKV/issues/2">校验覆盖不足 →</a></p></article>
+
+<article><span class="tag">AI Agent · 2026-12-27 · 长任务 · MIT · 早期</span>
+<h2>inclusionAI Ling-Harness v1.0.0：给长时终端编码加确定性工具语义、压缩保真与失败熔断</h2>
+<p>蚂蚁 inclusionAI 以 MIT 开源 Ling-Harness，基于 Mario Zechner 的 <code>pi</code> 但无官方隶属；2026-12-23 建仓、12-24 发布 v1.0.0，核验时 80★、12 forks。它把长任务故障处理写进模型之外的确定性层：检测退化或重复输出、重试前重建工具调用帧、对无法恢复的任务熔断、压缩时固定任务原文并保留工具输出首尾，还为超时、工作目录、退出码和只读独立复核定义语义。支持 TUI、headless JSON、RPC 与 SDK，发布包附运行时压缩包和 <code>SHA256SUMS</code>，无遥测。</p>
+<p class="warn"><b>权限与费用：</b>软件 MIT 免费，模型按所登录订阅或 API Key 自费；README 没有公开性能基准。最大的坑是<b>没有内建文件、进程、网络或凭据权限限制</b>，默认以启动用户的权限运行；必须放进容器或虚拟机并限制网络与挂载，别直接连接真实主目录、云凭据或生产密钥。</p>
+<p><a href="https://github.com/inclusionAI/Ling-Harness">GitHub →</a> · <a href="https://github.com/inclusionAI/Ling-Harness/releases/tag/v1.0.0">v1.0.0 Release →</a> · <a href="https://github.com/inclusionAI/Ling-Harness/blob/main/README.md">README 与权限说明 →</a></p></article>
+
+<article><span class="tag">AI Agent · 2026-12-15 · 内部统计 · 未经独立审计</span>
+<h2>Anthropic 内部报告：常用 Agent 平台同时运行约 4.3 万个，约 72% 参与 10 人以上团队</h2>
+<p>Anthropic Institute 的《Scaling agents》报告称，2026 年 10 月其最常用的内部 Agent 平台同时约有 43,000 个 Agent 运行，8 月约 3 万个；同期员工约 5,300 人。10 月约 72% 的 Agent 参与 10 人以上团队项目，3 月仅 1%；研发团队员工高峰时同时调度的 Agent 中位数约 10 个，前 10% 至少 50 个。</p>
+<p class="warn"><b>口径与边界：</b>这是 12 月 15 日发布的公司内部统计，不是今日新报告，也未经外部审计。4.3 万指同时运行的 Agent 实例，不是独立模型数量；“工作量相当于多少人工”等判断部分由 Claude 估时与分类，不能直接外推全行业生产率或就业替代率。公开消息统计只覆盖公开频道，不含私信与私密频道。</p>
+<p><a href="https://www.anthropic.com/institute/scaling-agents">Anthropic 官方报告 →</a></p></article>
+
 <article><span class="tag">AI Agent · 2026-12-26 下午 · 开源 · MIT</span>
 <h2>OpenClaw v2026.12.21：自动化失败自修复、侧栏拖放归类与免装客户端的 SSH 机器</h2>
 <p>稳定版发布说明确认：符合条件的自动化检查失败后，原对话中的 Agent 会自动调查并修复它能处理的部分，再由后续定时任务验证；监控必须自己报告失败检查，也无法识别“结果成功但内容错了”。桌面侧栏支持把同一 Agent 的活跃、未分组、未置顶对话拖到另一活跃对话下嵌套；管理员还可保存 SSH 机器，让 Agent 免装 OpenClaw Worker 直接运行前台命令。</p>
