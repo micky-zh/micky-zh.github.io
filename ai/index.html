@@ -19,6 +19,13 @@ article h2{margin:6px 0}article p{margin:6px 0;color:var(--mut)}.warn{color:var(
 <h1>AI</h1>
 <p class="sub">收录核实过的 AI 产品与开源、AI Agent（产品设计、记忆、长任务、工具调用、多 Agent 协作、研究报告），以及已确认工具的简洁使用说明。完整免费策略与领取记录见<a href="../claimed/">已确认</a>。</p>
 
+<article><span class="tag">AI Agent · 2026-12-27 下午 · Apache-2.0 · 多账号与群聊</span>
+<h2>“叠号”multi-agent-account-manager v0.9.15：跨端 AI 多账号隔离、群聊协作与本地 MCP</h2>
+<p><code>ldjx7/multi-agent-account-manager</code> 是 Tauri 2 做的 macOS / Windows / Android / iOS 工作台，把多个 AI 账号分别隔离登录、并列显示额度和重置时间，支持 Muse、Hark、Cue/Manus、豆包、ChatGPT、Gemini 以及自定义站点或 OpenAI 兼容 API。核验时 GitHub <b>2,100★ / 541 forks / 116 open issues</b>，Apache-2.0，最新稳定版 <b>v0.9.15</b> 发布于 2026-12-25。</p>
+<p>群聊与 Agent 能力：README 列出并行、评审、A2A 接力、指挥官派活 4 种模式与 <code>@</code> 路由，可同时向多个已登录渠道群发；桌面端内置只监听 <code>127.0.0.1</code> 的 Bearer 鉴权 MCP 服务，声明不暴露 Cookie，供外部 Agent 查询或调用登录账号及画布工作流。仓库还自述提供 10 项桌面工具、高危审批、快捷键急停、手机远程控电脑、sing-box 代理池和四端加密同步；本轮未安装实测，性能与安全性不等于独立审计结论。</p>
+<p class="warn"><b>许可与权限边界（2026-12-27 对 GitHub API、README、PRIVACY 与 Release 核）：</b>软件 Apache-2.0、免费，不包含各 AI 平台订阅或 API 费用（按各自条款另计）；官方版含闭源 Pro 扩展和默认关闭的可选遥测，社区包仅从公开源码构建、无 Pro 且无遥测，应优先审代码、核对 <code>SHA256SUMS.txt</code> 后使用社区包。多账号隔离、代理池、Cookie 同步和远程桌面可能触及平台条款并放大凭据与误操作风险，不要拿来绕过额度或封禁、导入陌生人的 CK/Cookie 或托管他人账号。README 含代充与住宅代理赞助链接，不采用。</p>
+<p><a href="https://github.com/ldjx7/multi-agent-account-manager">GitHub →</a> · <a href="https://github.com/ldjx7/multi-agent-account-manager/releases/tag/v0.9.15">v0.9.15 Release →</a> · <a href="https://github.com/ldjx7/multi-agent-account-manager/blob/main/PRIVACY.md">网络请求与社区版差异 →</a> · <a href="https://x.com/fzc8848848/status/2135626372668354749">X 原帖 →</a></p></article>
+
 <article><span class="tag">AI 产品 · 2026-12-27 · Search API · 图片搜索</span>
 <h2>DeepSeek Search API 新增文搜图与图搜图：每 1,000 次成功请求 $0.75</h2>
 <p>DeepSeek 于 2026-12-25 为现有 Search API 增加 <code>text_to_image</code> 与 <code>image_to_image</code>，图搜图可附文字和局部坐标。调用仍走 <code>POST https://api.deepseek.com/v1/tools/search</code>，沿用普通 API 认证；每次返回 1–50 条，默认 10 条。支持 JPEG、PNG、WebP、GIF 首帧，查询图不超过 32 MiB，结果图片临时链接 7 天失效。</p>

@@ -19,6 +19,20 @@ article h2{margin:6px 0}article p{margin:6px 0;color:var(--mut)}.warn{color:var(
 <h1>待领候选</h1>
 <p class="sub">每天核实后值得领或试的免费资源候选放这里。仅在本人明确确认领到后，再移到<a href="../claimed/">已确认</a>。</p>
 
+<article><span class="tag">应用主机 · 免绑卡 · 可能排队 · 尚未领取</span>
+<h2>Weeny Cloud 免费应用主机：前 7 天 4GB 档，之后永久免费 1 vCPU / 1GB / 10GiB</h2>
+<p>怎么领：在官网 <code>weeny.cloud/free</code> 点 start free 并用账户登录；官方把它定位为跑小应用的共享 Linux 主机，不是独立 VPS。起始 7 天为 4GB 内存档，之后免费档为 1 vCPU、1GB 内存、10GiB 持久盘，每账号另含 5GB S3；共享最高 900 Mbps、每月 50GB 出站，带 root、SSH、HTTPS、日志和异地备份。</p>
+<p class="warn"><b>免费策略（2026-12-27 对官方 /free、/pricing、/terms 与 /aup 核）：</b>免费多久：前 7 天全尺寸，自动转长期免费 1GB 档；是否付费：Free $0；续费多少：免费档无订阅续费，付费升级官网起价 $3/月（founding prices）；绑卡与自动续费：官方写 no card needed，免费档无自动续费；到期日：长期免费档没有公布到期日，7 天试用从服务器就绪起算。免费机空闲 30 分钟自动休眠、访问时唤醒，休眠时不能跑定时任务或保持连接；直接 TCP/UDP 端口需试用或付费，超出出站额度降速到 1 Mbps，不按 GB 扣费。</p>
+<p>核验边界：X 原帖称申请时排第 4,786 位、下一批免费名额 12 月 28 日 18:00 开放；官网公开页本次未显示排队号或名额，需登录确认。AUP 允许免费档经应用 HTTPS URL 跑需认证的个人代理，但禁止未认证开放代理、挖矿、垃圾邮件、攻击等；备份有周期，重要数据要另存。本轮未注册、排队或部署。</p>
+<p><a href="https://weeny.cloud/free">官方 free 页 →</a> · <a href="https://weeny.cloud/pricing">定价 →</a> · <a href="https://weeny.cloud/aup">可接受使用政策 →</a> · <a href="https://x.com/XuLiuxyz/status/2136839703374819747">X 原帖 →</a></p></article>
+
+<article><span class="tag">API · 当前免费体验 · 需登录 · 尚未领取</span>
+<h2>小红书 Dots API 当前免费调用 dots3-note-prev：512K 上下文，恢复收费前提前公告</h2>
+<p>怎么领：打开 <code>dots.ai/platform/apikeys</code>，官网登录页显示可用 +86 手机验证码或小红书扫码；登录创建 API Key 后，OpenAI 兼容端点 <code>https://note3-prev-api.askdiandian.com/v1/chat/completions</code>，模型 <code>dots3-note-prev</code>，请求头用 <code>api-key</code>（不是 Bearer），也提供 Anthropic Messages 协议。模型支持文本、图片、视频、音频输入、工具调用、深度思考和流式响应，上下文 524,288 Token。</p>
+<p class="warn"><b>免费策略（2026-12-27 实读官方定价、文档与登录页）：</b>免费多久：未公布固定期限；是否付费：当前 $0，官方写“免费体验，暂不收费”；续费多少：无订阅续费，恢复收费后定价表列输入 $0.14、输出 $0.28 / 百万 Token，届时是否调整不知道；绑卡与自动续费：登录和文档未提绑卡或自动续费，不知道；到期日：未公布，官方承诺恢复收费前通过官网与 API 文档提前告知。每个 Key 默认 60 RPM、1,500,000 TPM。</p>
+<p>提醒：官方保留正式标价意味着免费是临时优惠，不要把“永久免费”写进依赖；Key 不要放前端、日志或公开仓库，公开帖子引用段里的 AI 代充收益与 Dots API 无直接关系。本轮未注册、建 Key 或调用模型。</p>
+<p><a href="https://dots.ai/platform/docs">官方文档 →</a> · <a href="https://dots.ai/platform/docs#model-pricing">模型定价与免费说明 →</a> · <a href="https://dots.ai/platform/apikeys">API Keys 入口 →</a> · <a href="https://x.com/jiucaicai250131/status/2137077108069499326">X 原帖 →</a></p></article>
+
 <article><span class="tag">AI 视频 · 截止 2027-01-31 · 尚未领取</span>
 <h2>Google Vids 最高 25 条免费 AI 视频（个人与 Workspace 账号）</h2>
 <p>怎么领：用个人 Google 账号登录 Google Vids（Workspace 账号需管理员未关闭该功能），在活动期内使用 Omni 2.1 Flash 或 Lyria 3.5 生成竖屏/横屏 AI 短片；官方称最高 25 条，活动写到 2027-01-31。</p>
