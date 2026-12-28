@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>今日情报简报 · 2026-12-28</title>
+<style>
+  :root{
+    color-scheme:light;
+    --ink:#14171a; --ink2:#3d454e; --ink3:#6b7683;
+    --line:#e3e6ea; --bg:#fbfaf8; --card:#fff;
+    --accent:#b3341f; --accent2:#0f5c4a;
+    --ok:#0f6b45; --okbg:#e7f3ec;
+    --one:#8a5a00; --onebg:#fbf1dc;
+    --unk:#5b6472; --unkbg:#eceff3;
+    --media-bg:#f7f5f0;
+    --link-bg:#f3f8f6; --link-line:#d7e5e0; --link-hover:#e7f3ec;
+    --th-bg:#f5f3ef;
+    --warn-bg:#fff8f5; --warn-line:#f0d6cd;
+    --underline:#cfdad6;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{
+      color-scheme:dark;
+      --ink:#e8eaed; --ink2:#c3cbd3; --ink3:#8f9aa5;
+      --line:#2e363c; --bg:#111416; --card:#191e22;
+      --accent:#ff7a63; --accent2:#6ed3b7;
+      --ok:#74dba4; --okbg:#17382a;
+      --one:#f0c06b; --onebg:#3a2d16;
+      --unk:#b4bfcc; --unkbg:#29323b;
+      --media-bg:#111518;
+      --link-bg:#142a24; --link-line:#294940; --link-hover:#1c3a31;
+      --th-bg:#20262b;
+      --warn-bg:#281c19; --warn-line:#5b372e;
+      --underline:#36564d;
+    }
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    line-height:1.75; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:860px;margin:0 auto;padding:48px 24px 80px}
+  header{border-bottom:3px solid var(--ink);padding-bottom:22px;margin-bottom:12px}
+  .kicker{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);font-weight:700}
+  h1{font-family:Georgia,"Songti SC","Noto Serif SC",serif;font-size:42px;line-height:1.2;margin:10px 0 6px;letter-spacing:-.01em}
+  .sub{color:var(--ink3);font-size:14px;margin:0}
+  .meta{display:flex;flex-wrap:wrap;gap:18px;margin-top:16px;font-size:13px;color:var(--ink3)}
+  .meta b{color:var(--ink2);font-weight:600}
+
+  .cover{margin:24px 0 28px;background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+  .cover img{display:block;width:100%;max-height:380px;object-fit:cover}
+  .cover figcaption{padding:8px 14px;font-size:12.5px;color:var(--ink3);border-top:1px solid var(--line)}
+
+  .lede{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);padding:22px 24px;margin:28px 0 36px;border-radius:2px}
+  .lede h2{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 12px;font-family:inherit}
+  .lede ol{margin:0;padding-left:20px}
+  .lede li{margin:6px 0}
+
+  section{margin:44px 0 0}
+  .sec-head{display:flex;align-items:baseline;gap:12px;border-top:1px solid var(--line);padding-top:18px}
+  .num{font-family:Georgia,serif;font-size:13px;color:var(--accent);font-weight:700;letter-spacing:.08em}
+  h2{font-family:Georgia,"Songti SC","Noto Serif SC",serif;font-size:24px;margin:0;letter-spacing:-.01em}
+  .hint{font-size:12.5px;color:var(--ink3);margin:4px 0 0 34px}
+
+  article{background:var(--card);border:1px solid var(--line);border-radius:2px;padding:20px 22px;margin:16px 0}
+  article h3{font-size:18px;line-height:1.45;margin:0 0 6px;font-weight:700}
+  .src{font-size:12.5px;color:var(--ink3);margin-bottom:12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  article p{margin:8px 0;color:var(--ink2);font-size:15px}
+  .media{margin:14px 0 10px;border:1px solid var(--line);border-radius:4px;overflow:hidden;background:var(--media-bg)}
+  .media img{display:block;width:100%;max-height:360px;object-fit:cover}
+  .media figcaption{padding:6px 12px;font-size:12px;color:var(--ink3);border-top:1px solid var(--line);background:var(--card)}
+  .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  .ext-link{display:inline-flex;align-items:center;gap:4px;font-size:12.5px;font-weight:600;color:var(--accent2);background:var(--link-bg);border:1px solid var(--link-line);border-bottom:1px solid var(--link-line);padding:3px 10px;border-radius:999px;text-decoration:none}
+  .ext-link:hover{background:var(--link-hover);border-color:var(--accent2)}
+  .why{border-top:1px dashed var(--line);margin-top:12px;padding-top:10px;font-size:14px;color:var(--ink2)}
+  .why b{color:var(--accent2);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;margin-right:6px}
+
+  .tag{display:inline-block;font-size:11px;font-weight:700;padding:1px 7px;border-radius:3px;letter-spacing:.04em;white-space:nowrap}
+  .t-ok{color:var(--ok);background:var(--okbg)}
+  .t-one{color:var(--one);background:var(--onebg)}
+  .t-unk{color:var(--unk);background:var(--unkbg)}
+
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:640px){.grid{grid-template-columns:1fr}h1{font-size:32px}}
+  .mini{background:var(--card);border:1px solid var(--line);padding:16px 18px;border-radius:2px}
+  .mini h4{margin:0 0 6px;font-size:15px}
+  .mini p{margin:0;font-size:13.5px;color:var(--ink2);line-height:1.65}
+
+  table{width:100%;border-collapse:collapse;background:var(--card);font-size:14px;margin:8px 0 4px}
+  th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink3);background:var(--th-bg)}
+  td:first-child{white-space:nowrap;color:var(--ink2);font-weight:600}
+
+  ul.plain{padding-left:18px;margin:8px 0}
+  ul.plain li{margin:5px 0;color:var(--ink2);font-size:14.5px}
+
+  .warn{background:var(--warn-bg);border:1px solid var(--warn-line);border-left:4px solid var(--accent)}
+  .warn h3{font-size:16px}
+
+  .feed{font-size:14px;color:var(--ink2)}
+  .feed b{color:var(--ink)}
+
+  footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;font-size:12.5px;color:var(--ink3)}
+  footer a,article a{color:var(--accent2);text-decoration:none;border-bottom:1px solid var(--underline)}
+  .note{font-size:12.5px;color:var(--ink3);margin-top:10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="kicker">Daily Intelligence Brief</div>
+  <h1>今日情报简报</h1>
+  <p class="sub">免费薅羊毛 · AI产品与开源 · AI Agent · 中国经济与化债 · 其他值得留的</p>
+  <div class="meta">
+    <span><b>2026 年 12 月 28 日（周一）</b></span>
+    <span>北京时间 08:35 更新</span>
+    <span>13 条 · 约 33 分钟</span>
+  </div>
+</header>
+
+
+
+<div class="lede">
+  <h2>三句话</h2>
+  <ol>
+    <li>① 免费薅羊毛：Wispbyte 提供免费长期 24/7 的共享主机，官网写明免费档 512MB 内存、€0、免绑卡、无续费，但需每 14 天登录控制台一次，连续 30 天不活跃会停机归档；X 原帖另称 1GB 硬盘与圣诞加赠 50MB 内存，官网公开页未列这两项，标未独立核实。② AI 产品与开源：Rust 开源参数化 3D CAD 项目 SolidCraft 发布 v0.75.0，核验时 23,212 星，MIT 或 Apache-2.0 双许可，界面、命令行与 MCP 共用同一 JSON 命令层；但官方文档仍标早期，曲面、工程图、CAM 与仿真延期，开放 issue/PR 约 8,600 个。Perplexity 宣布付费 Pro、Max、Enterprise 订阅者可在 Mac、Windows 应用与 CLI 中免费用 DeepSeek V4.1 Flash 和 Amazon Ergo 1.0 至 2027 年 1 月 31 日，免费只限选作编排模型。</li>
+    <li>③ AI Agent：Codex 负责人 Tibo 承诺的假期额度重置原定北京时间 12 月 28 日 08:00 前送达，随后又发暗号式预告称太平洋时间下午 4 点“有东西被按下”，但是否确认为 Codex 重置、覆盖哪些账户仍未说明，属单一来源，以账户余额为准。中国人民大学团队在 arXiv 发布 AutoMaster / Skill-FT：不换教师模型，用自然语言“技能”引导教师生成更好的示范再蒸馏，Qwen3.5-9B 在 Terminal-Bench 2.1 上从普通 SFT 的 26.59% 提到 35.58%；这是作者自报结果，三次重复是同一权重的三次评测，不是三次独立重训。</li>
+    <li>④ 中国经济与化债：住建部部署 2027 年房地产发展新模式，抓项目公司独立运行、主办银行专户和现房销售有序推进，并把土地供应与库存挂钩；前 11 月全国固定资产投资 39.51 万亿元、同比 -8.9%，其中房地产开发投资 -22.1%，知识产权产品投资则增长 9.4%；12 月 29 日起五大期货交易所将国债充抵保证金折扣从 80% 提高到 90%，手续费归零，按三季度存量静态测算可多释放约 110 亿元保证金空间；中诚信国际袁海霞认为 2027 年化债重心将从置换和退平台转向城投经营性债务、清欠与实质转型，其统计的 72 万亿元发债城投有息债务是机构估算，不是官方隐性债务余额。⑤ 其他值得留的：OpenAI 12 月 25 日再把 BSD 猜想的精化公式与一般数域阿贝尔簇版本加入 openai/math，12 月 19 日旧版 Lean 证明已由 MIT 的 Andrew Sutherland 在隔离机器复跑 48/48 通过，但新扩展尚待同等级独立核验；特朗普 12 月 27 日表示不签芯片出口管制法案，但让它不签自动成法，2027 年 1 月 1 日生效；FT 称 AI 相关企业债务违约保险费（CDS）升破纪录，Oracle 5 年期超过 420 个基点；Epoch AI 估算英伟达 AI 芯片 2026 年用到全球 EUV 光刻产能的 6% 至 9%，高于 2023 年的约 1%，其中约 58% 的曝光来自 HBM 显存。</li>
+  </ol>
+</div>
+
+<section>
+  <div class="sec-head"><span class="num">①</span><h2>免费薅羊毛</h2></div>
+  <p class="hint">只收近 7 天新增、官网可核实，并写明费用、续费、绑卡与到期日的候选；未发现新的可靠名额时不硬凑，也不重复旧条目。</p>
+  <article>
+    <h3>Wispbyte 免费 24/7 共享主机：512MB 内存、免绑卡、无续费，需每 14 天登录一次</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Wispbyte 官网 /free-discord-bot-hosting、/blog/discord-bot-hosting、/fair-use（2026-12-28 实读）；@fzc8848848 X 帖（2026-12-27）</span></div>
+    <p>怎么用与配置：官方入口是 <code>https://wispbyte.com/client</code>，注册后选 Free Plan 创建服务器，支持 Node.js、Python、Java、C#、Bun 等 Docker 镜像，也可跑网站、后端和 Telegram 机器人等轻量应用。官网免费对比表写明 <b>512MB（0.5GB）内存</b>、共享节点、24/7 在线；官方还规定每个服务器只能跑一个 Discord 机器人，不能靠多开绕过限制。</p>
+    <p>免费策略：官网写 Free 档 <b>€0、永久免费、无需信用卡、无续费</b>，也没有自动续费；升级完全可选，Discord 付费档促销年付 €4.99 起、月付 €1.49 起。免费多久：长期免费档；是否付费：免费档 €0；续费多少：免费档无；绑卡与自动续费：免绑卡、无自动续费；到期日：未公布，政策可调整。保活要求是<b>每 14 天至少登录一次客户端</b>；官方教程写明，不活跃服务器先停机，再于 30 天后移入归档，但不会删除，回来登录可恢复。</p>
+    <p>核验边界与限制：免费档不含托管 MySQL，只能使用文件存储或按公平使用政策连接外部数据库；公平使用政策禁止多账号绕过额度、垃圾信息、恶意软件等，违规可删服务器或封号。X 原帖还称 1GB 硬盘、圣诞加赠 50MB 永久内存、关注官号再 +100MB，但官网公开页本次未列磁盘额度和圣诞活动，这两项标<b>未独立核实</b>，以控制台显示为准。本轮未注册、创建服务器或部署。</p>
+    <div class="links"><a class="ext-link" href="https://wispbyte.com/free-discord-bot-hosting" target="_blank" rel="noopener noreferrer">↗ Wispbyte 免费主机</a><a class="ext-link" href="https://wispbyte.com/blog/discord-bot-hosting" target="_blank" rel="noopener noreferrer">↗ 官方部署教程</a><a class="ext-link" href="https://wispbyte.com/fair-use" target="_blank" rel="noopener noreferrer">↗ 公平使用政策</a><a class="ext-link" href="https://wispbyte.com/client" target="_blank" rel="noopener noreferrer">↗ 客户端入口（需登录）</a><a class="ext-link" href="https://x.com/fzc8848848/status/2137167298964107565" target="_blank" rel="noopener noreferrer">↗ X：@fzc8848848 原帖</a></div>
+    <div class="why"><b>怎么读</b>它适合放小型 Discord 机器人和轻量应用，但只有 512MB 共享内存、要每两周登录，不是独立 VPS；拿来挂站或跑服务前先算清内存和保活要求。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">②</span><h2>AI产品与开源</h2></div>
+  <p class="hint">前沿产品更新与真正有技术含量的开源项目；性能数字区分作者自测、厂商自报和独立复测，许可、成本与不兼容边界写清。</p>
+  <article>
+    <h3>SolidCraft v0.75.0：Rust 开源参数化 3D CAD，界面、CLI 与 MCP 共用同一命令层</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>GitHub tangency-labs/solidcraft、README、官方文档、v0.75.0 Release 与 Hacker News（2026-12-28 核）；@bherbruckx X 帖（2026-12-27）</span></div>
+    <p>项目与能力：SolidCraft 是用纯 Rust 写的开源参数化 3D CAD，提供 Windows、Linux 桌面和浏览器版（WASM，WebGPU/WebGL2），README 另列 macOS，并有 headless 命令行 <code>solidcraft-cli</code> 与本地 MCP 服务器。12 月 27 日发布 <b>v0.75.0</b>，新增按拉工具移动平面、筋与腹板根部圆角、自动中心线、跨曲面焊接点、每折弯半径、压缩 STEP 导入等。核验时 GitHub <b>23,212 星、3,425 forks</b>，代码许可 <b>MIT OR Apache-2.0</b>，名称、标志与图标另受品牌许可约束。</p>
+    <p>为什么适合 Agent：官方文档写明，工具栏、对话框、脚本、CLI、控制通道和 MCP 全部调用同一套 JSON 命令层，所以能点出来的操作也能交给 Agent 执行。MCP 工具覆盖建模、改参数、检查几何、测量、截图、撤销重做、保存与导出；文件格式包括 STEP、IGES、3MF、STL、OBJ、glTF 等。模型既可先在无窗口 CLI 中跑，也可连到本机桌面应用，让 Agent 边建模边接受人工检查。</p>
+    <p>成熟度与边界：官方文档明确标的是 <b>early（早期）</b>，称草图、实体建模、参数、组件关节、钣金和塑料外壳子集可用，而曲面、工程图、CAM 与仿真仍延期；这与 README 宣传的曲面和工程图功能口径不一，说明实现与文档仍在追赶。仓库开放 issue/PR 约 <b>8,617 个</b>，12 月 27 日至 28 日仍在密集修 bug；社区展示的 SELENE 探测车、StackChan 外壳只是可用示例，不等于生产验证。适合个人、教学和 Agent 建模实验，暂不宜直接替换成熟商用 CAD；本轮未下载或实测模型。</p>
+    <div class="links"><a class="ext-link" href="https://github.com/tangency-labs/solidcraft" target="_blank" rel="noopener noreferrer">↗ GitHub：tangency-labs/solidcraft</a><a class="ext-link" href="https://github.com/tangency-labs/solidcraft/releases/tag/v0.75.0" target="_blank" rel="noopener noreferrer">↗ v0.75.0 Release</a><a class="ext-link" href="https://docs.solidcraft.io/" target="_blank" rel="noopener noreferrer">↗ 官方文档</a><a class="ext-link" href="https://solidcraft.io/mcp/" target="_blank" rel="noopener noreferrer">↗ MCP 与 Agent 工作流</a><a class="ext-link" href="https://x.com/bherbruckx/status/2137335127759876483" target="_blank" rel="noopener noreferrer">↗ X：@bherbruckx 发布帖</a></div>
+    <div class="why"><b>怎么读</b>它的价值在于把 CAD 操作、脚本和 Agent 工具统一成一套命令；但开源早期项目 bug 多、文档与宣传有落差，重要设计要保留可回退的导出备份。</div>
+  </article>
+  <article>
+    <h3>Perplexity 给付费订阅者限时免费用 DeepSeek V4.1 Flash 与 Amazon Ergo 1.0，至 2027-01-31</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Perplexity 官方 LinkedIn（2026-12-27）、CEO Aravind Srinivas X 帖（2026-12-27）；官方 @perplexity_ai 账号同步</span></div>
+    <p>谁可用与怎么用：Perplexity 在官方 LinkedIn 与 CEO Aravind Srinivas 的 X 帖宣布，<b>付费 Pro、Max、Enterprise 订阅者</b>可在 Mac 应用、Windows 应用和 Perplexity CLI 中，选择 <b>DeepSeek V4.1 Flash</b> 或 <b>Amazon Ergo 1.0</b> 作为编排模型，在应用模型选择器或 CLI 的 <code>/model</code> 中切换。两款都是开放权重模型，与 Claude、GPT、Gemini、Grok 在同一个 Agent 工具框架里运行。</p>
+    <p>免费范围：截至 <b>2027 年 1 月 31 日</b>，选择这两款模型作为 orchestrator（编排模型）时，按用量计费的 Token 不收费；CEO 帖称这是在 $1,000 假期赠送额度之外的新增福利。关键限制是<b>仅限付费订阅者</b>，普通免费档不在内；仅限官方 Mac、Windows 应用与 CLI，不等于开放 API 免费；若把它们当子工具或在其他编排模型下调用，计费规则以官方为准，当前未进一步说明。</p>
+    <p>边界：这是厂商限时促销，条款可能调整，1 月 31 日后的价格与额度未公布，官方也未公开吞吐或限速细则。对已经是 Perplexity 付费档的人是白捡的编码与 Agent 额度，对普通用户则不是免费薅羊毛，不必为此单独订阅。</p>
+    <div class="links"><a class="ext-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7543072377388326912" target="_blank" rel="noopener noreferrer">↗ Perplexity 官方 LinkedIn 公告</a><a class="ext-link" href="https://x.com/AravSrinivas/status/2137298142605578241" target="_blank" rel="noopener noreferrer">↗ X：Aravind Srinivas 原帖</a></div>
+    <div class="why"><b>怎么读</b>看清“付费订阅者的限时模型免 Token 费”，不是开放 API 或免费档福利；现有付费用户可以在 1 月底前把这两款编排模型用于 Coding 与 Agent 任务。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">③</span><h2>AI Agent</h2></div>
+  <p class="hint">产品设计、记忆、长任务、工具调用、多 Agent 协作与研究报告；厂商口径、作者自报和独立复测分开标注。</p>
+  <article>
+    <h3>Codex 假期额度重置最新暗号：北京时间 12 月 28 日 08:00 前后有动作，是否到账仍待确认</h3>
+    <div class="src"><span class="tag t-one">单一来源</span><span>OpenAI Codex 负责人 @thsottiaux 的 X 帖（2026-12-27 至 12-28）；仅为个人账号口径，OpenAI 官方未发公告</span></div>
+    <p>说了什么：Codex 负责人 Tibo（@thsottiaux）12 月 27 日发帖称，假期前承诺的那次重置一度卡住但已经解决，将在“太平洋标准时间下午 4 点前送达”，并说假期正在考验 GPU 集群。按北京时间换算，PST 12 月 27 日 16:00 就是 <b>北京时间 12 月 28 日 08:00</b>，正好落在本期日报出稿前后；此前消息称这是 Plus 额度重置，但未获官方正式公告确认。</p>
+    <p>最新进展与判断：随后他又用暗号式说法称，太平洋标准时间当天下午 4 点“有什么东西被按下了”，全世界要 10 到 15 分钟才会注意到。帖子互动很高，但<b>没有写明是 Codex 重置、是新产品还是其他调整，也没有说覆盖哪些账户、具体额度或是否分批发放</b>。因此不能把这条预告直接当成所有 Plus 用户已到账。</p>
+    <p>怎么核对：只能看自己 Codex/ChatGPT 账户的用量面板与重置时间是否变化；如果没变化，可能仍在分批、受套餐限制或只是其他功能预告。此条为单一来源且指向不明确，不构成已到账确认。</p>
+    <div class="links"><a class="ext-link" href="https://x.com/thsottiaux/status/2137338978378641753" target="_blank" rel="noopener noreferrer">↗ X：@thsottiaux 最新暗号帖</a><a class="ext-link" href="https://x.com/thsottiaux/status/2136995950824673692" target="_blank" rel="noopener noreferrer">↗ X：@thsottiaux 承诺重置帖</a><a class="ext-link" href="https://x.com/thsottiaux/status/2137032230476333092" target="_blank" rel="noopener noreferrer">↗ X：@thsottiaux GPU 集群帖</a></div>
+    <div class="why"><b>怎么读</b>没有官方公告前，把它当成“可能马上到账”的信号而不是已兑现；需要额度的人直接刷新账户用量页确认。</div>
+  </article>
+  <article>
+    <h3>人大 AutoMaster / Skill-FT：同一教师模型靠“技能”改写示范，9B 学生终端任务从 26.59% 提到 35.58%</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>arXiv:2611.26510v2（AutoMaster / Skill-FT，2026-11-19 提交、11-20 更新）、项目页、GitHub 与 @jiqizhixin X 帖（2026-12-27）；性能为作者自报</span></div>
+    <p>做法：中国人民大学高瓴人工智能学院团队提出 Skill-FT 与 AutoMaster。核心发现是：教师模型做对了题，不代表示范值得学，成功轨迹里仍可能有未经支持的假设、无效重复或浅层验证。AutoMaster 让一个 LLM Agent 分析教师轨迹、编写自然语言“技能”约束教师行为、挑选更好的示范，再对小学生模型做监督微调。教师固定为 DeepSeek-V4-Pro-Preview，编排 Agent 用 Codex 与 GPT-6 Astra，学生是 Qwen3.5-4B/9B；对比实验保持同一教师、任务池、512 条轨迹和 SFT 配方。</p>
+    <p>结果（论文自报，未独立复现）：Terminal-Bench 2.1 上，9B 学生从基座 25.47% 到普通 SFT 26.59%，AutoMaster 为 <b>35.58%</b>，比普通 SFT 高 8.99 个百分点；4B 从 22.47% 到 28.09%。六个设置相对普通 SFT 提升 1.42 至 8.99 个百分点，其中 BrowseComp Lite-185 的 9B 为 46.85% 到 51.53%，Doc2Repo 为 36.05% 到 40.79%。训练时保留技能说明、评测时移除技能，六个设置平均成绩仍都高于不保留。</p>
+    <p>需要看清：这是同一教师、同一数据规模下的受控比较，不是“小模型全面追上大模型”；误差棒来自同一权重的三次评测，不是三次独立重训，不能当作训练方差。实验依赖强教师与 Coding Agent 反复分析和评测，成本不低，且只覆盖终端、搜索和软件工程三类任务。适合研究 Agent 后训练与教师示范选择，不代表可直接复制到任意模型。</p>
+    <div class="links"><a class="ext-link" href="https://arxiv.org/abs/2611.26510" target="_blank" rel="noopener noreferrer">↗ arXiv 论文页</a><a class="ext-link" href="https://arxiv.org/html/2611.26510v2" target="_blank" rel="noopener noreferrer">↗ HTML 全文</a><a class="ext-link" href="https://aweai-team.github.io/AutoMaster" target="_blank" rel="noopener noreferrer">↗ 项目页</a><a class="ext-link" href="https://github.com/RUCAIBox/AutoMaster" target="_blank" rel="noopener noreferrer">↗ GitHub：RUCAIBox/AutoMaster</a><a class="ext-link" href="https://x.com/jiqizhixin/status/2137241097797542100" target="_blank" rel="noopener noreferrer">↗ X：@jiqizhixin 报道帖</a></div>
+    <div class="why"><b>怎么读</b>最值得学的是“别只筛做对的轨迹，还要改教师示范的行为”；如果你做 Agent 微调，它提供了同一教师对照下可复算的增益，但先在自己的任务集上复现再投入。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">④</span><h2>中国经济与化债</h2></div>
+  <p class="hint">按政策信号 → 数据 → 市场与外部排列，末尾固定化债专栏小结；区分官方数据、机构估算与媒体解读。</p>
+  <article>
+    <h3>【政策信号】住建部部署 2027：项目公司独立运行、主办银行专户、现房销售有序推进，土地供应与库存挂钩</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>新华网全国住房城乡建设工作会议报道（2026-12-25）；澎湃、经济日报与央广 12-27 解读；会议于 12 月 23 至 24 日召开</span></div>
+    <p>会议定调：全国住房城乡建设工作会议 12 月 23 日至 24 日在北京召开，部署 2027 年重点工作。新华网 12 月 25 日报道提出推动房地产发展新模式基础制度平稳落地：一是抓<b>项目公司独立运行</b>，项目公司履行建设主体责任和独立法人权利，企业总部只履行投资人责任，不得违规抽挪项目资金；二是抓<b>主办银行制</b>，一个项目确定一家银行或银团为主办银行，项目资金全部纳入专户；三是抓<b>销售制度改革</b>，有力有序推进现房销售，指导各地做好新老项目政策衔接。</p>
+    <p>稳市场与城市更新：会议提出落实土地供应与房地产库存挂钩机制，按“一项目一策”去库存，支持出让好地块、建设好房子，畅通新房与二手房交易链条，规范发展住房租赁市场。城市更新方面，2027 年计划在 1000 个社区实施完整社区建设改造，新开工改造城市地下管网 15 万公里；2026 年已实施城市更新项目近 4.8 万个、改造老旧小区 2.7 万个、更新和加装电梯 18 万台。</p>
+    <p>怎么读与边界：这是 12 月 25 日发布的年度会议部署，12 月 27 日媒体解读属于回顾，不是 12 月 28 日新增公告。政策重心是交房、资金监管与库存去化等长效机制，没有宣布大规模需求刺激或新的资金额度；现房销售是“有序推进、因地制宜衔接”，不是全国即时一刀切。</p>
+    <div class="links"><a class="ext-link" href="https://www.news.cn/house/20261225/8734fa44b29840428a786456ad44f822/c.html" target="_blank" rel="noopener noreferrer">↗ 新华网：全国住房城乡建设工作会议</a><a class="ext-link" href="https://www.thepaper.cn/newsDetail_forward_34798873" target="_blank" rel="noopener noreferrer">↗ 澎湃：2027 房地产工作解读</a><a class="ext-link" href="http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261227_3343389.shtml" target="_blank" rel="noopener noreferrer">↗ 经济日报/央广：会议要点</a></div>
+    <div class="why"><b>怎么读</b>对买房人和房企，关键变化是项目资金更难被总部挪走、主办银行管专户，以及现房销售逐步推进；观察后续看各地衔接细则和库存去化，而不是把会议部署当成立刻救市。</div>
+  </article>
+  <article>
+    <h3>【数据】前 11 月固定资产投资 39.51 万亿元、同比 -8.9%，房地产开发投资 -22.1%</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>国家统计局 2026-12-15 发布；经济日报 2026-12-27 展望稿（21 财经转载）交叉核对；口径为 1 至 11 月累计</span></div>
+    <p>总量与分项：国家统计局数据显示，2026 年 1 至 11 月全国固定资产投资（不含农户）<b>395,107 亿元，同比下降 8.9%</b>。三大领域全部下降：基础设施投资 -6.0%，制造业投资 -3.7%，房地产开发投资 -22.1%；民间投资 -12.1%，扣除房地产开发后的民间投资 -8.4%。</p>
+    <p>结构亮点：投资向科技与产业升级集中，前 11 个月知识产权产品投资同比增长 9.4%，占全部投资 16.9%；高技术产业投资增长 3.6%，拉动全部投资 0.3 个百分点；设备工器具购置投资增长 8.5%。分行业看，互联网和相关服务业投资增长 49.7%，航空运输增长 11.2%，水上运输增长 9.3%。</p>
+    <p>口径与解读：统计局 12 月 15 日发布数据，经济日报 12 月 27 日的文章是在中央经济工作会议提出“促进投资止跌回稳”后的展望分析，不是新数据发布。总量下滑主要由房地产、传统基建与民间投资拖累，新动能投资增速虽快但权重仍不足以完全对冲；2027 年政策重点是稳投资、破除项目落地堵点并优化“两新”等支持政策。</p>
+    <div class="links"><a class="ext-link" href="https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966082.html" target="_blank" rel="noopener noreferrer">↗ 国家统计局：1 至 11 月固定资产投资</a><a class="ext-link" href="https://www.21jingji.com/article/20261227/herald/8a8a0993d7ddc4424147009d1d7e8907.html" target="_blank" rel="noopener noreferrer">↗ 经济日报：展望 2027 年，促进投资止跌回稳</a></div>
+    <div class="why"><b>怎么读</b>不能只看 -8.9% 就断言所有投资都冷：房地产是最大拖累，知识产权与互联网投资在增长；但新动能还没大到能扭转总投资下行，2027 年稳投资压力仍在。</div>
+  </article>
+  <article>
+    <h3>【市场与外部】五大期货交易所同步降本：国债充抵保证金折扣升至 90%，手续费归零，12 月 29 日生效</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>新华财经/中国金融信息网（2026-12-27）报道；上期所及上期能源、郑商所、大商所、中金所、广期所分别发布通知</span></div>
+    <p>改了什么：新华财经 12 月 27 日报道，上期所及上期能源、郑商所、大商所、中金所、广期所分别发布《关于有价证券作为保证金业务有关事项的通知》，两项调整同步落地：自 <b>2026 年 12 月 29 日</b>起，标准仓单和国债充抵保证金的手续费降为 <b>0</b>，其中国债此前按年化 0.05% 收取；自 12 月 29 日结算时起，国债充抵保证金的折扣比率由 <b>80% 提高到 90%</b>，标准仓单维持 80%。</p>
+    <p>影响多大：折扣率提高后，面值 1,000 万元的国债可按 90% 折算为 900 万元保证金，比此前的 800 万元提高 12.5%。按中央结算公司截至 2026 年三季度末债券充抵期货保证金担保品管理余额 1,104.62 亿元静态测算，整体上移 10 个百分点理论上可多释放约 <b>110 亿元</b>保证金空间。对持有国债套保的机构，可减少为缴保证金而赎回债券、腾挪现金的摩擦。</p>
+    <p>边界：交易所与业内人士明确，这是担保品管理从“一刀切 80%”转向按资产质量差异化定价，提升优质担保品使用效率，不等于放松风险管理，也不是给市场加杠杆。该政策属于债券与期货市场的流动性便利，与地方政府债务置换没有直接关系。</p>
+    <div class="links"><a class="ext-link" href="https://cnfin.com/zs-lb/detail/20261227/4514301_1.html" target="_blank" rel="noopener noreferrer">↗ 新华财经：有价证券充抵保证金新规解读</a></div>
+    <div class="why"><b>怎么读</b>对债券持有人和套保机构，这降低了用国债当保证金的成本和现金腾挪摩擦；但它是担保品效率优化，不是央行放水，也不是地方化债的新工具。</div>
+  </article>
+  <article>
+    <h3>【化债专栏小结】2027 年进入收官攻坚：重心从置换与退平台转向城投经营性债务、清欠和实质转型</h3>
+    <div class="src"><span class="tag t-one">单一来源</span><span>每日经济新闻专访中诚信国际研究院院长袁海霞（2026-12-27 22:00）；72 万亿元为中诚信统计，不是官方隐性债务余额</span></div>
+    <p>核心判断：中央经济工作会议提出“扎实有序化解地方政府债务风险，实施好一揽子化债方案，严肃查处违规新增隐性债务、虚假化债，确保融资平台按时退出”。中诚信国际研究院院长袁海霞在每日经济新闻 12 月 27 日专访中表示，2027 年本轮一揽子化债将进入最后攻坚阶段，重心从存量隐性债务置换、融资平台按时退出名单，转向<b>城投经营性债务化解、政府拖欠账款清欠，以及平台退出后真正建立造血与偿债能力</b>。</p>
+    <p>规模与风险：中诚信国际统计，截至 2025 年末全国发债城投企业有息债务达 <b>72 万亿元</b>，其中包含大量经营性债务、拖欠款与隐性债务利息；城投主要靠借新还旧滚续，非标和商票逾期等尾部风险持续暴露。袁海霞提示四类风险：地方财政收支承压、存量债务到期与付息压力、退平台过渡期出现新增隐债或虚假化债、资产盘活效率偏低；未来城投信用利差会因区域财政、债务治理和自身现金流而进一步分化。</p>
+    <p>口径与本周观察：72 万亿元是发债城投企业全部有息债务的研究估算，不等于官方隐性债务余额，也不是 2027 年要一次性偿还的规模。截至本期出稿，官方没有在 12 月 28 日发布新的置换债额度、隐性债务清零目标或增量化债工具；接下来盯住 2027 年专项债发行节奏、平台实质退出与拖欠企业账款清偿进度，以及银行对经营性债务的接续安排。</p>
+    <div class="links"><a class="ext-link" href="https://www.nbd.com.cn/articles/2026-12-27/4688481.html" target="_blank" rel="noopener noreferrer">↗ 每日经济新闻：专访袁海霞</a><a class="ext-link" href="https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202612/t20261225_4007323.htm" target="_blank" rel="noopener noreferrer">↗ 财政部：2027 年财政工作部署</a><a class="ext-link" href="https://www.21jingji.com/article/20261226/herald/b11c763e58efc8f809da9f5515683dc4.html" target="_blank" rel="noopener noreferrer">↗ 21 世纪经济报道：一揽子化债与 2027 年重点</a></div>
+    <div class="why"><b>怎么读</b>2027 年看化债不再只看“置换了多少”，而要看城投能不能靠自身现金流还经营性债务、政府有没有还清拖欠账款；72 万亿元是研究口径，别当官方隐性债务总额。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">⑤</span><h2>其他值得留的</h2></div>
+  <p class="hint">经济管理、商业科技、官方通报与研报；数字和结论区分官方、机构估算与媒体单一来源。</p>
+  <article>
+    <h3>OpenAI 12 月 25 日补交 BSD 精化公式与阿贝尔簇版本；旧版 Lean 证明已过 48 项外部复跑，新版仍待核验</h3>
+    <div class="src"><span class="tag t-unk">未独立核实</span><span>GitHub openai/math 的 history.md、README（12-25 更新，12-28 核）；MIT Andrew Sutherland 验证页（12-24 更新）；Quanta（12-21）</span></div>
+    <p>新增了什么：<code>openai/math</code> 在 12 月 25 日新增 family 387，共 8 篇手稿，宣称对一般数域上的阿贝尔簇证明 BSD 猜想的完整版本：L 函数在 1 处的首项系数等于 BSD 预测值，且零点阶等于 Mordell-Weil 秩；其中包含《有理数域椭圆曲线的强 BSD 猜想》。这比 12 月 19 日 family 386 的“秩猜想、Tate-Shafarevich 群有限性、函数域 Tate 猜想”更进一步，旧版只解决秩，不含一般情形的首项系数。</p>
+    <p>已核验到哪一步：MIT 数学家 Andrew Sutherland 的验证页显示，截至 12 月 24 日，他对 12 月 19 日版本及其提取出的 6 个挑战（含弱 BSD、Tate-Shafarevich 有限性、函数域完整 BSD、椭圆曲线黎曼假设等）在两套隔离机器上重复检查，<b>48/48 项全部通过</b>，只依赖 Lean 三个标准公理。仓库 README 同时说明，整个集合仍像未成熟的研究数据，约 42% 的顶层结果有 Lean 形式化，部分未形式化手稿可能有问题。</p>
+    <p>还没核验什么：Sutherland 的 48 项检查对应 12 月 19 日版本，不覆盖 12 月 25 日新增的 family 387；截至 12 月 28 日，公开信息中未见对“完整 BSD 公式加一般数域阿贝尔簇”新版本的同类独立复跑或同行评审。因此可以说“旧版核心部分已过机器验证”，不能说“BSD 猜想已被独立确认解决”。</p>
+    <div class="links"><a class="ext-link" href="https://github.com/openai/math/blob/main/history.md" target="_blank" rel="noopener noreferrer">↗ openai/math：更新记录</a><a class="ext-link" href="https://github.com/openai/math/blob/main/README.md" target="_blank" rel="noopener noreferrer">↗ openai/math：README 与验证说明</a><a class="ext-link" href="https://math.mit.edu/~drew/openai-bsd" target="_blank" rel="noopener noreferrer">↗ Andrew Sutherland：独立 Lean 验证页</a><a class="ext-link" href="https://www.quantamagazine.org/updates/transformation/openai-claims-another-millennium-prize-problem/" target="_blank" rel="noopener noreferrer">↗ Quanta：OpenAI 宣称再解决一个千禧年问题</a></div>
+    <div class="why"><b>怎么读</b>机器验证通过说明证明在 Lean 里没查出逻辑漏洞，不等于数学界已经理解和接受这套新理论；看后续进展要分开 12 月 19 日旧版与 12 月 25 日新版。</div>
+  </article>
+  <article>
+    <h3>特朗普不签芯片出口管制法案但让它自动成法：2027 年 1 月 1 日生效，扩大许可、定位验证与处罚</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>AP、CNN、CNBC（2026-12-27）；美国国会登记文本 S.6088《Export Controls Modernization Act of 2026》（govinfo）</span></div>
+    <p>发生了什么：美国国会两院此前一致通过 S.6088《2026 年出口管制现代化法案》，12 月 21 日送交白宫。特朗普 12 月 27 日在 Truth Social 表示不会签署、但也不否决，让它按“总统不签不退”的规则自动成为法律，<b>2027 年 1 月 1 日生效</b>。他称法案“不必要、损害对华关系”，但仍允许其推进。</p>
+    <p>法案要求什么：对受关注国家的先进集成电路出口、再出口和境内转移加严许可，并要求出口芯片带位置验证技术或其他防转移手段；商务部须在 60 天内发布最终规则，把通过互联网或云服务远程访问受控芯片也纳入许可。法案还把民事罚款上限从 30 万美元提高到 <b>120 万美元</b>，从交易价值的两倍提高到四倍；要求对向中国等国的特定许可通知国会，AP 报道指还禁止英伟达更先进的 Blackwell 芯片对华销售。</p>
+    <p>影响与边界：这是 12 月 25 日“准备签署”后的实质进展，但从生效到执行还要看商务部规则、许可清单与企业合规口径。中国商务部此前已警告将坚决反制，是否落地、覆盖哪些芯片和云服务仍待官方细则，不能把法条条文直接等同于所有现有对华销售立刻停止。</p>
+    <div class="links"><a class="ext-link" href="https://apnews.com/article/trump-china-chips-nvidia-controls-c71d4ef00d5decd2a4ab04734edd265d" target="_blank" rel="noopener noreferrer">↗ AP：特朗普不签但允许法案推进</a><a class="ext-link" href="https://www.cnn.com/2026/12/27/politics/trump-ai-chip-bill" target="_blank" rel="noopener noreferrer">↗ CNN：特朗普允许芯片出口法案生效</a><a class="ext-link" href="http://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html" target="_blank" rel="noopener noreferrer">↗ CNBC：不签也成法</a><a class="ext-link" href="https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm" target="_blank" rel="noopener noreferrer">↗ 国会登记文本 S.6088</a></div>
+    <div class="why"><b>怎么读</b>这条把 AI 芯片管制从行政令抬升为法律，政策反复空间变小；做算力采购、云服务和跨境业务的企业要按 1 月 1 日之后的新许可与定位要求预留合规时间。</div>
+  </article>
+  <article>
+    <h3>FT：AI 相关债务违约保险费升破纪录，Oracle 5 年期 CDS 超 420 个基点，2027 年发行或达 9,400 亿美元</h3>
+    <div class="src"><span class="tag t-one">单一来源</span><span>《金融时报》2026-12-27（付费墙）；韩联社、StockAnalysis 转引 FT 报道与 Morgan Stanley 数据；Hacker News 讨论（12-27）</span></div>
+    <p>核心数据：据 FT 12 月 27 日报道，为 AI 相关企业债务投保的信用违约互换（CDS，债务违约保险）成本本月升至历史高位。Oracle 5 年期 CDS 上周首次突破 <b>420 个基点</b>，相当于给 1,000 万美元债务买保险一年要 42 万美元；SpaceX 超过 300 个基点；CoreWeave 11 月底超过 1,400 个基点后略回落；SoftBank 本月约 600 个基点，为 2009 年金融危机以来最高。</p>
+    <p>为什么涨：报道把原因归于 AI 基建大举借债与风险集中。Morgan Stanley 预计 AI 相关债务发行量将从 2026 年约 6,500 亿美元升至 2027 年约 <b>9,400 亿美元</b>；超大云厂商相关 CDS 周交易量 9 月一度超过 90 亿美元，7 月还不到 20 亿美元，年底回落至约 40 亿美元，但全年周均交易量预计是 2025 年的 6 倍以上。投资者用它来对冲债务或押注 AI 回报不及预期。</p>
+    <p>怎么读：CDS 价格反映市场为风险投保的意愿和供需，不是违约概率的直接读数，也不代表这些公司马上会违约。AI 企业通过发债买芯片和建数据中心，把资本开支风险传到信用市场；若融资成本继续抬升，算力扩张节奏与利润兑现会更受约束。FT 原文有付费墙，数字来自其报道及韩联社、StockAnalysis 转引，属单一原始来源。</p>
+    <div class="links"><a class="ext-link" href="https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de" target="_blank" rel="noopener noreferrer">↗ Financial Times：AI 债务保险费创新高（付费墙）</a><a class="ext-link" href="https://www.yna.co.kr/view/AKR20261228020100009" target="_blank" rel="noopener noreferrer">↗ 韩联社：转引 FT 数据</a><a class="ext-link" href="https://stockanalysis.com/news/ai-default-insurance-records-oracle-softbank" target="_blank" rel="noopener noreferrer">↗ StockAnalysis：CDS 数据汇总</a><a class="ext-link" href="https://news.ycombinator.com/item?id=51077249" target="_blank" rel="noopener noreferrer">↗ Hacker News 讨论</a></div>
+    <div class="why"><b>怎么读</b>这是 AI 基建繁荣背后的融资成本温度计；读 CDS 要记住它既受违约风险影响，也受对冲和做空需求影响，不能把一个基点数字直接当崩盘预言。</div>
+  </article>
+  <article>
+    <h3>Epoch AI：英伟达 AI 芯片 2026 年占用全球 EUV 产能约 6% 至 9%，HBM 贡献约六成增量</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Epoch AI Data Insight（2026-12-22，12-27 在 Hacker News 获 339 分、267 评论）；模型估算，非代工厂审计数据</span></div>
+    <p>估算结论：Epoch AI 用英伟达 AI 芯片销量、每颗芯片需要的 EUV 曝光次数和 ASML 出货量建模，估算 2026 年生产英伟达 AI 芯片用到全球 EUV（极紫外光刻，先进芯片最关键的曝光设备）产能的 <b>6% 至 9%</b>，高于 2023 年的约 1%。按曝光次数算，从 2023 年约 70 万次增至 2026 年约 <b>1,300 万次</b>；2026 年英伟达用量增速约 1.7 倍，全球 EUV 产能同期约增 1.25 倍。</p>
+    <p>增量主要来自显存：HBM（高带宽内存）在英伟达 AI 芯片 EUV 曝光中的占比从 2023 年约 2% 升到 2026 年约 <b>58%</b>，估计区间 44% 至 66%，约六成新增曝光来自 HBM，因为新芯片带更多显存且 HBM 生产越来越多使用 EUV。按模型预测，2027 年第二季度总占比中值约 8.7%，5% 至 95% 区间为 6.4% 至 11.6%。</p>
+    <p>口径与局限：这是 Epoch 的估算，而非台积电、三星或英伟达披露的产线分配；逻辑芯片与 HBM 良率未公开，模型包含部分预测和仍可出售的带缺陷裸片，2026 年二季度以后销售数据部分基于预测。它说明 AI 芯片产能扩张会越来越受全球 EUV 供给约束，但不能倒推具体某家工厂的产能占用。</p>
+    <div class="links"><a class="ext-link" href="https://epoch.ai/data-insights/nvidia-euv-capacity-share" target="_blank" rel="noopener noreferrer">↗ Epoch AI：英伟达 AI 芯片占全球 EUV 产能份额</a><a class="ext-link" href="https://news.ycombinator.com/item?id=51073598" target="_blank" rel="noopener noreferrer">↗ Hacker News 讨论</a><a class="ext-link" href="https://epoch.ai/data/charts/nvidia-euv-capacity-share/nvidia_share_of_world_euv_capacity.csv" target="_blank" rel="noopener noreferrer">↗ 下载估算数据 CSV</a></div>
+    <div class="why"><b>怎么读</b>EUV 与 HBM 正成为 AI 算力扩张的物理瓶颈；这个估算有助于理解为什么存储和光刻设备价格、扩产节奏会牵动整个 AI 芯片链。</div>
+  </article>
+</section>
+
+<footer>
+  <p><b>来源</b>：官方与一手来源：Wispbyte 官网与公平使用政策，GitHub tangency-labs/solidcraft、README、官方文档与 Release，Perplexity 官方 LinkedIn 与 Aravind Srinivas X 帖，OpenAI Codex 负责人 @thsottiaux 的 X 帖，arXiv:2611.26510v2 与 AutoMaster 项目页，新华网全国住房城乡建设工作会议报道，国家统计局 1 至 11 月固定资产投资数据，新华财经/中国金融信息网五大期货交易所有价证券保证金通知解读，每日经济新闻袁海霞专访，财政部与 21 世纪经济报道，GitHub openai/math、MIT Andrew Sutherland 验证页与 Quanta，美国国会 S.6088 文本、AP、CNN、CNBC，Financial Times 与韩联社、StockAnalysis，Epoch AI。X 巡检全程只读，未点赞、关注、回复、转发或私信。</p>
+  <p class="note">标签含义：<span class="tag t-ok">已核实</span> 官方或多源一致；<span class="tag t-one">单一来源</span> 只有一家或一位作者；<span class="tag t-unk">未独立核实</span> 仅为社交平台说法。本简报为公开信息整理，不构成投资建议。生成于 2026-12-28 08:35（北京时间）。</p>
+</footer>
+
+</div>
+</body>
+</html>

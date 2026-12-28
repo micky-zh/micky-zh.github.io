@@ -19,6 +19,24 @@ article h2{margin:6px 0}article p{margin:6px 0;color:var(--mut)}.warn{color:var(
 <h1>AI</h1>
 <p class="sub">收录核实过的 AI 产品与开源、AI Agent（产品设计、记忆、长任务、工具调用、多 Agent 协作、研究报告），以及已确认工具的简洁使用说明。完整免费策略与领取记录见<a href="../claimed/">已确认</a>。</p>
 
+<article><span class="tag">AI 开源 · 2026-12-27 · Rust 参数化 CAD · MIT 或 Apache-2.0 · 早期</span>
+<h2>SolidCraft v0.75.0：Rust 开源参数化 3D CAD，界面、CLI 与 MCP 共用同一命令层</h2>
+<p>SolidCraft 是纯 Rust 写的开源参数化 3D CAD，提供 Windows、Linux 桌面和浏览器版（WASM，WebGPU/WebGL2），README 另列 macOS，并有 headless 命令行 <code>solidcraft-cli</code> 与本地 MCP 服务器。12 月 27 日发布 <b>v0.75.0</b>，新增按拉工具移动平面、筋与腹板根部圆角、自动中心线、跨曲面焊接点、每折弯半径、压缩 STEP 导入等。核验时 GitHub <b>23,212★ / 3,425 forks / 约 8,617 个开放 issue 或 PR</b>，代码许可 MIT OR Apache-2.0，名称、标志与图标另受品牌许可约束。</p>
+<p class="warn"><b>为什么适合 Agent 与成熟度边界：</b>官方文档写明，工具栏、对话框、脚本、CLI、控制通道和 MCP 全部调用同一套 JSON 命令层，能点出来的操作也能交给 Agent 执行；MCP 工具覆盖建模、改参数、检查几何、测量、截图、撤销重做、保存与导出，支持 STEP、IGES、3MF、STL、OBJ、glTF 等格式。但官方文档仍标 <b>early（早期）</b>，称草图、实体建模、参数、组件关节、钣金和塑料外壳子集可用，曲面、工程图、CAM 与仿真延期；这与 README 宣传的曲面和工程图口径不一。仓库 bug 修复密集，社区展示不等于生产验证，暂不宜直接替换成熟商用 CAD。</p>
+<p><a href="https://github.com/tangency-labs/solidcraft">GitHub →</a> · <a href="https://github.com/tangency-labs/solidcraft/releases/tag/v0.75.0">v0.75.0 Release →</a> · <a href="https://docs.solidcraft.io/">官方文档 →</a> · <a href="https://solidcraft.io/mcp/">MCP 与 Agent →</a> · <a href="https://x.com/bherbruckx/status/2137335127759876483">X 发布帖 →</a></p></article>
+
+<article><span class="tag">AI 产品 · 2026-12-27 · Perplexity 付费档 · 限时至 2027-01-31</span>
+<h2>Perplexity 付费订阅者限时免费用 DeepSeek V4.1 Flash 与 Amazon Ergo 1.0 作编排模型</h2>
+<p>Perplexity 官方 LinkedIn 与 CEO Aravind Srinivas 的 X 帖宣布，<b>付费 Pro、Max、Enterprise 订阅者</b>可在 Mac 应用、Windows 应用和 Perplexity CLI 中，选择 <b>DeepSeek V4.1 Flash</b> 或 <b>Amazon Ergo 1.0</b> 作为编排模型，在应用模型选择器或 CLI 的 <code>/model</code> 中切换。两款都是开放权重模型，与 Claude、GPT、Gemini、Grok 在同一个 Agent 工具框架里运行。</p>
+<p class="warn"><b>免费范围与边界（2026-12-27 官方公告）：</b>截至 2027 年 1 月 31 日，选择这两款模型作为 orchestrator（编排模型）时，按用量计费的 Token 不收费；CEO 帖称这是在 100,000 节日积分（约 $1,000）之外的新增福利。仅限付费订阅者，普通免费档不在内；仅限官方 Mac、Windows 应用与 CLI，不等于开放 API 免费。若把它们当子工具或在其他编排模型下调用，计费规则以官方为准，1 月 31 日后的价格未公布。</p>
+<p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7543072377388326912">官方 LinkedIn 公告 →</a> · <a href="https://x.com/AravSrinivas/status/2137298142605578241">CEO 原帖 →</a></p></article>
+
+<article><span class="tag">AI Agent · 2026-12-27 · 后训练研究 · arXiv 预印本</span>
+<h2>人大 AutoMaster / Skill-FT：同一教师靠“技能”改写示范，9B 学生终端任务从 26.59% 提到 35.58%</h2>
+<p>中国人民大学高瓴人工智能学院团队提出 Skill-FT 与 AutoMaster：教师模型做对题不代表示范值得学，成功轨迹里仍可能有未经支持的假设、无效重复或浅层验证。AutoMaster 让一个 LLM Agent 分析教师轨迹、编写自然语言“技能”约束教师行为、挑选更好的示范，再做监督微调。教师固定为 DeepSeek-V4-Pro-Preview，编排 Agent 用 Codex 与 GPT-6 Astra，学生是 Qwen3.5-4B/9B；对比保持同一教师、任务池、512 条轨迹和 SFT 配方。</p>
+<p class="warn"><b>结果与边界（论文自报，未独立复现）：</b>Terminal-Bench 2.1 上 9B 学生从基座 25.47% 到普通 SFT 26.59%，AutoMaster 为 <b>35.58%</b>，比普通 SFT 高 8.99 个百分点；4B 从 22.47% 到 28.09%。六个设置提升 1.42 至 8.99 个百分点，BrowseComp Lite-185 的 9B 为 46.85%→51.53%，Doc2Repo 为 36.05%→40.79%。误差棒来自同一权重的三次评测，不是三次独立重训；实验依赖强教师与 Coding Agent，只覆盖终端、搜索和软件工程三类任务，先在自己的任务集复现再投入。</p>
+<p><a href="https://arxiv.org/abs/2611.26510">arXiv →</a> · <a href="https://arxiv.org/html/2611.26510v2">HTML 全文 →</a> · <a href="https://aweai-team.github.io/AutoMaster">项目页 →</a> · <a href="https://github.com/RUCAIBox/AutoMaster">GitHub →</a> · <a href="https://x.com/jiqizhixin/status/2137241097797542100">X 报道帖 →</a></p></article>
+
 <article><span class="tag">AI Agent · 2026-12-27 下午 · Apache-2.0 · 多账号与群聊</span>
 <h2>“叠号”multi-agent-account-manager v0.9.15：跨端 AI 多账号隔离、群聊协作与本地 MCP</h2>
 <p><code>ldjx7/multi-agent-account-manager</code> 是 Tauri 2 做的 macOS / Windows / Android / iOS 工作台，把多个 AI 账号分别隔离登录、并列显示额度和重置时间，支持 Muse、Hark、Cue/Manus、豆包、ChatGPT、Gemini 以及自定义站点或 OpenAI 兼容 API。核验时 GitHub <b>2,100★ / 541 forks / 116 open issues</b>，Apache-2.0，最新稳定版 <b>v0.9.15</b> 发布于 2026-12-25。</p>
