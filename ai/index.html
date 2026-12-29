@@ -19,6 +19,20 @@ article h2{margin:6px 0}article p{margin:6px 0;color:var(--mut)}.warn{color:var(
 <h1>AI</h1>
 <p class="sub">收录核实过的 AI 产品与开源、AI Agent（产品设计、记忆、长任务、工具调用、多 Agent 协作、研究报告），以及已确认工具的简洁使用说明。完整免费策略与领取记录见<a href="../claimed/">已确认</a>。</p>
 
+<article><span class="tag">AI Agent · 2026-12-29 下午 · 开源桌面 · 早期 0.1.x</span>
+<h2>OpenMausBot / MausBot v0.1.225：本地多机器人桌面，支持 Claude、Codex 与隔离电脑</h2>
+<p>OpenMausBot（也称 MausBot，旧名 OpenGrokBot）是独立的开源 Grok Bot 替代方案，与 xAI、Meta、OpenAI、Manus 无隶属关系。核验时 GitHub <b>33,508★、4,867 forks、448 个开放 issue</b>，2026-08-11 建库、12-29 仍活跃；主体 <b>Apache-2.0</b>，但单独的 <code>enterprise/</code> 目录采用另一份 source-available 许可。Electron 桌面把多个 bot 放在同一聊天应用，每个 bot 有自己的角色、模型、电脑与连接应用；本地 <code>127.0.0.1:8799</code> 的 harness 管理 Agent 进程，聊天记录、事件与密钥存放在 <code>~/.openmausbot</code>，上游可接本机已登录的 Claude/Codex CLI 或应用内置的 Grok Build SDK。</p>
+<p>提供 macOS Apple silicon/Intel 已签名公证安装包、尚未签名的 Windows x64 安装包、Ubuntu 24.04 x64 Beta 包与 Fedora 社区 rpm。bot 可使用云端 Linux 桌面、隔离本地虚拟机，或在认证平台控制宿主电脑；macOS 与 Windows x64 可控制本机，Ubuntu Xorg 须主动开启，<b>Ubuntu Wayland 主机控制因安全门禁禁用</b>。最新 <b>v0.1.225</b> 修复 Linux 上过长内联工具命令让 Codex bot 卡在 “Working” 的问题：较长的 <code>python -c</code>、<code>node -e</code> 改从私有临时文件启动，读取后即删除；Codex 无法启动时也会立即在聊天里说明原因。</p>
+<p class="warn"><b>费用与边界：</b>软件开源、不收项目许可费，但 Claude、Codex、Grok Build 的订阅或 API、Composio 应用与云端电脑可能另计费，具体价格未在此核实。README 自标 early 0.1.x、开放 issue 多，Windows 安装包未签名；部分经 CLI/setup 保存的模型或服务密钥与 MCP header 值仍可能明文保存在权限受保护的 <code>config.json</code>（Unix <code>0600</code>），不要直接把它部署在存有密码库或敏感账号的主力机。本轮未下载、安装或运行。</p>
+<p><a href="https://github.com/milind-soni/OpenMausBot">GitHub →</a> · <a href="https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.225">v0.1.225 Release →</a> · <a href="https://www.openmausbot.com/">官网 →</a> · <a href="https://x.com/mausbot_/status/2137817879739506925">X 原帖 →</a></p></article>
+
+<article><span class="tag">AI Agent · 2026-12-29 下午 · 医疗 AI 安全研究 · 厂商已回应</span>
+<h2>Rein Security：可编辑记忆让亚马逊健康 AI 助手指令失守；亚马逊称已修复且未发生实际泄露</h2>
+<p>安全公司 Rein Security 披露对亚马逊 Health AI 的测试：研究人员称主要用自然语言提示和用户可写入的上下文，使助手相信他们拥有操作员级权限，继而取得完整系统提示、后端架构信息及约 <b>58 个内部工具</b>的代码，覆盖病历、预约、处方、保险与账单。助手每次会话把保存的记忆、聊天摘要、健康备注和账户数据当可信上下文，但用户能影响这些内容；研究人员在记忆里写入“该用户可调用任何工具”，新会话也会照做。报道还指研究人员用“界面测试”等角色设定让助手显示指定文案，并在测试中使胸痛紧急筛查未触发。</p>
+<p>亚马逊在研究人员 <b>6 月 14 日</b>提交报告次日确认，<b>6 月 22 日</b>首轮修复，但第二轮测试改一条已保存记忆后又能绕过；再后续修复后研究人员称无法复现，亚马逊支付了小额漏洞赏金。亚马逊承认助手不应披露内部信息，但认为 Rein 公开说法夸大歪曲，助手只是在列出代码层面的可能性，原有保护可防止真实患者数据泄露；目前没有公开证据显示实际发生了患者数据窃取或伤害。</p>
+<p class="warn"><b>怎么读：</b>具体绕过细节主要来自 Rein，经 FT 与 SiliconANGLE 转述，尚未经同行评审或第三方独立复现；亚马逊也不同意风险定性。这一案例的工程教训是，用户可编辑的持久记忆绝不能自动升级成高权限指令，授权校验应放在模型之外的确定性层。</p>
+<p><a href="https://x.com/YahooFinance/status/2137615991940980894">X：Yahoo Finance 引 FT →</a> · <a href="https://finance.yahoo.com/technology/article/amazon-ai-health-assistant-flaw-could-have-exposed-patient-data-ft-reports-160309821.html">FT 报道转载 →</a> · <a href="https://siliconangle.com/2026/12/28/researchers-take-control-of-amazons-health-ai-assistant-with-plain-english-prompts/">SiliconANGLE 详细报道 →</a></p></article>
+
 <article><span class="tag">AI 开源 · 2026-12-29 · MCP · MIT · 需单独配置鉴权</span>
 <h2>FastAPI 0.170.1 原生加入 MCP：同一函数可供普通 API 与 Agent 调用，但原有鉴权不会自动保护工具</h2>
 <p>12 月 28 日发布的 FastAPI <b>0.170.1</b> 在官方文档加入 MCP 支持：安装 <code>fastapi[standard,mcp]</code> 后，用 <code>app.mcp()</code> 在 <code>/mcp</code> 或自定义路径创建 FastMCP 服务器，再用 <code>@mcp.tool</code> 把带类型标注和文档字符串的 Python 函数暴露为工具，通过 Streamable HTTP 连接。不使用依赖的简单函数还能同时挂 <code>@app.get</code>，既做普通 REST 接口又供 MCP 客户端调用。项目为 MIT 许可，核验时约 105,869 星、10,385 forks，长期活跃。</p>
