@@ -19,6 +19,13 @@ article h2{margin:6px 0}article p{margin:6px 0;color:var(--mut)}.warn{color:var(
 <h1>待领候选</h1>
 <p class="sub">每天核实后值得领或试的免费资源候选放这里。仅在本人明确确认领到后，再移到<a href="../claimed/">已确认</a>。</p>
 
+<article><span class="tag">模型 API · 中国站 · 透明日志 · 尚未领取</span>
+<h2>AMD 中国站 Token Factory 免费托管模型 API：兼容 OpenAI 与 Anthropic，额度按 pts 每日重置</h2>
+<p>怎么领：打开官方控制台 <code>developer.amd.com.cn/radeon/tokenfactory</code>，登录后获取以 <code>rc-</code> 开头的 API Key，无需自己启动 GPU 实例。聊天请求走 <code>https://developer.amd.com.cn/radeon/api/v1/chat/completions</code>，兼容 OpenAI 客户端；另有 Anthropic Messages 接口，可接 Claude Code 等工具。官方模型目录列 DeepSeek-V4.1-Flash、Qwen4-35B-A3B、GLM-5.3-Flash、MiMo-V2.6-Flash、Hy4.1-flash、Muse-Glimmer-1.5-30B、Gemma-4-31B-IT 等，实际清单以 <code>GET /v1/models</code> 或控制台为准，平台可能调整模型。</p>
+<p class="warn"><b>免费策略（2026-12-29 实读 AMD 官方 Token Factory、用量、限流与条款；页面 12-26 更新）：</b>免费多久：官方称完全免费的试用与开发服务，未公布固定到期日，可随时增删模型、限流、暂停或终止；是否付费：当前免费，超额后官方建议改用自己的实例，未给个人付费续额度价格；续费多少：不适用；绑卡与自动续费：所读官方文档未说明是否需绑卡，也未提自动续费，本轮未注册实测；额度：以 pts 计量，不是钱也不是 GPU 积分，不消耗原有 GPU 积分，每天北京时间 00:00 重置，RPM、并发和每日上限按账号、Key 而异，文档里的 10 美元、30 RPM 只是示例。</p>
+<p>门槛与限制：只在中国站提供，定位为面向 AMD 硬件用户与开发者的试用服务，实际资格以控制台为准。禁止转售、代理或聚合给第三方、共享或买卖 Key、多账号及邮箱别名刷量。官方条款写明会记录提示词与输出，对话内容约滚动保留两天后删除、元数据更久，用于运营、排障和反滥用，不用于训练或出售；禁止向它发送个人信息、健康、金融等敏感数据或机密内容，服务无生产 SLA。X 帖另称支持手机号、邮箱、GitHub 登录且部分新账号需等待审核；是否绑卡所读官方文档未说明，本轮无法核实。</p>
+<p><a href="https://developer.amd.com.cn/radeon/tokenfactory">官方控制台 →</a> · <a href="https://amd-aim.github.io/radeon-cloud-docs/zh-cn/guides/token-factory/">使用教程 →</a> · <a href="https://amd-aim.github.io/radeon-cloud-docs/zh-cn/api/usage/">用量与配额 →</a> · <a href="https://amd-aim.github.io/radeon-cloud-docs/zh-cn/api/terms/">API 条款 →</a> · <a href="https://x.com/hodu382759/status/2137598327231496410">X 原帖 →</a></p></article>
+
 <article><span class="tag">应用主机 · 免绑卡 · 每两周登录 · 尚未领取</span>
 <h2>Wispbyte 免费 24/7 共享主机：512MB 内存、免绑卡、无续费，需每 14 天登录一次</h2>
 <p>怎么领：在官网 <code>wispbyte.com/client</code> 注册后选 Free Plan 创建服务器，支持 Node.js、Python、Java、C#、Bun 等 Docker 镜像，也可跑网站、后端、Telegram 机器人等轻量应用。官网免费对比表写明 <b>512MB（0.5GB）内存</b>、共享节点、24/7 在线；每个服务器只能跑一个 Discord 机器人，不能靠多开绕过限制。</p>

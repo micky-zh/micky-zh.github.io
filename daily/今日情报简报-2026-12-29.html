@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>今日情报简报 · 2026-12-29</title>
+<style>
+  :root{
+    color-scheme:light;
+    --ink:#14171a; --ink2:#3d454e; --ink3:#6b7683;
+    --line:#e3e6ea; --bg:#fbfaf8; --card:#fff;
+    --accent:#b3341f; --accent2:#0f5c4a;
+    --ok:#0f6b45; --okbg:#e7f3ec;
+    --one:#8a5a00; --onebg:#fbf1dc;
+    --unk:#5b6472; --unkbg:#eceff3;
+    --media-bg:#f7f5f0;
+    --link-bg:#f3f8f6; --link-line:#d7e5e0; --link-hover:#e7f3ec;
+    --th-bg:#f5f3ef;
+    --warn-bg:#fff8f5; --warn-line:#f0d6cd;
+    --underline:#cfdad6;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{
+      color-scheme:dark;
+      --ink:#e8eaed; --ink2:#c3cbd3; --ink3:#8f9aa5;
+      --line:#2e363c; --bg:#111416; --card:#191e22;
+      --accent:#ff7a63; --accent2:#6ed3b7;
+      --ok:#74dba4; --okbg:#17382a;
+      --one:#f0c06b; --onebg:#3a2d16;
+      --unk:#b4bfcc; --unkbg:#29323b;
+      --media-bg:#111518;
+      --link-bg:#142a24; --link-line:#294940; --link-hover:#1c3a31;
+      --th-bg:#20262b;
+      --warn-bg:#281c19; --warn-line:#5b372e;
+      --underline:#36564d;
+    }
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    line-height:1.75; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:860px;margin:0 auto;padding:48px 24px 80px}
+  header{border-bottom:3px solid var(--ink);padding-bottom:22px;margin-bottom:12px}
+  .kicker{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);font-weight:700}
+  h1{font-family:Georgia,"Songti SC","Noto Serif SC",serif;font-size:42px;line-height:1.2;margin:10px 0 6px;letter-spacing:-.01em}
+  .sub{color:var(--ink3);font-size:14px;margin:0}
+  .meta{display:flex;flex-wrap:wrap;gap:18px;margin-top:16px;font-size:13px;color:var(--ink3)}
+  .meta b{color:var(--ink2);font-weight:600}
+
+  .cover{margin:24px 0 28px;background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+  .cover img{display:block;width:100%;max-height:380px;object-fit:cover}
+  .cover figcaption{padding:8px 14px;font-size:12.5px;color:var(--ink3);border-top:1px solid var(--line)}
+
+  .lede{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);padding:22px 24px;margin:28px 0 36px;border-radius:2px}
+  .lede h2{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 12px;font-family:inherit}
+  .lede ol{margin:0;padding-left:20px}
+  .lede li{margin:6px 0}
+
+  section{margin:44px 0 0}
+  .sec-head{display:flex;align-items:baseline;gap:12px;border-top:1px solid var(--line);padding-top:18px}
+  .num{font-family:Georgia,serif;font-size:13px;color:var(--accent);font-weight:700;letter-spacing:.08em}
+  h2{font-family:Georgia,"Songti SC","Noto Serif SC",serif;font-size:24px;margin:0;letter-spacing:-.01em}
+  .hint{font-size:12.5px;color:var(--ink3);margin:4px 0 0 34px}
+
+  article{background:var(--card);border:1px solid var(--line);border-radius:2px;padding:20px 22px;margin:16px 0}
+  article h3{font-size:18px;line-height:1.45;margin:0 0 6px;font-weight:700}
+  .src{font-size:12.5px;color:var(--ink3);margin-bottom:12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  article p{margin:8px 0;color:var(--ink2);font-size:15px}
+  .media{margin:14px 0 10px;border:1px solid var(--line);border-radius:4px;overflow:hidden;background:var(--media-bg)}
+  .media img{display:block;width:100%;max-height:360px;object-fit:cover}
+  .media figcaption{padding:6px 12px;font-size:12px;color:var(--ink3);border-top:1px solid var(--line);background:var(--card)}
+  .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  .ext-link{display:inline-flex;align-items:center;gap:4px;font-size:12.5px;font-weight:600;color:var(--accent2);background:var(--link-bg);border:1px solid var(--link-line);border-bottom:1px solid var(--link-line);padding:3px 10px;border-radius:999px;text-decoration:none}
+  .ext-link:hover{background:var(--link-hover);border-color:var(--accent2)}
+  .why{border-top:1px dashed var(--line);margin-top:12px;padding-top:10px;font-size:14px;color:var(--ink2)}
+  .why b{color:var(--accent2);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;margin-right:6px}
+
+  .tag{display:inline-block;font-size:11px;font-weight:700;padding:1px 7px;border-radius:3px;letter-spacing:.04em;white-space:nowrap}
+  .t-ok{color:var(--ok);background:var(--okbg)}
+  .t-one{color:var(--one);background:var(--onebg)}
+  .t-unk{color:var(--unk);background:var(--unkbg)}
+
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:640px){.grid{grid-template-columns:1fr}h1{font-size:32px}}
+  .mini{background:var(--card);border:1px solid var(--line);padding:16px 18px;border-radius:2px}
+  .mini h4{margin:0 0 6px;font-size:15px}
+  .mini p{margin:0;font-size:13.5px;color:var(--ink2);line-height:1.65}
+
+  table{width:100%;border-collapse:collapse;background:var(--card);font-size:14px;margin:8px 0 4px}
+  th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink3);background:var(--th-bg)}
+  td:first-child{white-space:nowrap;color:var(--ink2);font-weight:600}
+
+  ul.plain{padding-left:18px;margin:8px 0}
+  ul.plain li{margin:5px 0;color:var(--ink2);font-size:14.5px}
+
+  .warn{background:var(--warn-bg);border:1px solid var(--warn-line);border-left:4px solid var(--accent)}
+  .warn h3{font-size:16px}
+
+  .feed{font-size:14px;color:var(--ink2)}
+  .feed b{color:var(--ink)}
+
+  footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;font-size:12.5px;color:var(--ink3)}
+  footer a,article a{color:var(--accent2);text-decoration:none;border-bottom:1px solid var(--underline)}
+  .note{font-size:12.5px;color:var(--ink3);margin-top:10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="kicker">Daily Intelligence Brief</div>
+  <h1>今日情报简报</h1>
+  <p class="sub">免费薅羊毛 · AI产品与开源 · AI Agent · 中国经济与化债 · 其他值得留的</p>
+  <div class="meta">
+    <span><b>2026 年 12 月 29 日（周二）</b></span>
+    <span>北京时间 08:48 更新</span>
+    <span>13 条 · 约 30 分钟</span>
+  </div>
+</header>
+
+
+
+<div class="lede">
+  <h2>三句话</h2>
+  <ol>
+    <li>① 免费薅羊毛：AMD 中国站 Token Factory 免费提供托管模型 API，官方称不消耗 GPU 积分，接口兼容 OpenAI 与 Anthropic；额度以 pts 计、每日北京时间 00:00 重置、因账号和 Key 而异，未公布固定到期日，所读官方文档也未说明是否绑卡，本轮未注册实测。② AI 产品与开源：FastAPI 0.170.1 原生集成 FastMCP，可把一个 Python 函数同时供普通 API 与 Agent 调用；但官方明确警告，FastAPI 原有依赖和全局登录校验不会自动保护 MCP 工具，必须另设认证。Meta 开源 MIT 许可的音乐分轨模型 Stem Fission，可拆人声、鼓、贝斯、其他并支持人声去混响，Large 档约 1.034B 参数、bf16 约需 7GB 显存；作者称听感可比真值音轨，尚无独立基准复验。</li>
+    <li>③ AI Agent：腾讯混元发布 Hypa，让编程智能体复用既有框架，通过 5 个机器人工具操作机器人，并用编程智能体搭建仿真环境；官方称 Hy4-Hypa 在 RoboDojo-Sim 与 RoboTwin 2.0 平均成功率从 34.0% 升至 64.7%，每任务平均成本从 1.28 美元降至 0.52 美元，成绩为腾讯自报、仍待独立复验。卡内基梅隆大学开源 FlashCUA，让开放视觉语言模型实时读屏并输出点击与按键，作者测得从截屏到点击约 100 至 114 毫秒；Codex 负责人最新承诺在北京时间今天 08:00 前再发一轮额度重置，截至出稿只有个人帖，未获到账确认。</li>
+    <li>④ 中国经济与化债：全国人大常委会 12 月 28 日二审人民银行法修订草案，拟把维护金融体系健康稳定、防范处置系统性金融风险写成宏观审慎管理目标；国家统计局同日最终核实 2025 年 GDP 现价总量 140.06 万亿元，比初步核算少 1,306 亿元，实际增长 5.0% 不变；12 月 28 日债市走强，10 年期国债收益率降至 1.524%，央行公开市场净投放 380 亿元，但截至出稿未见新增化债额度或新工具，券商“若正式确认”的条件句不是官宣。⑤ 其他值得留的：美军 12 月 28 日空袭古巴哈瓦那一处海军船厂，美方称打击导弹与无人机项目却未拿出证据，古巴否认威胁、宣布断绝剩余外交关系并要求美外交人员撤离；Anthropic 员工确认 Claude Desktop 曾在部分账号测试隐藏设备检查模块 Umber Finch，用于识别账号农场和转售者，称不读聊天并已关闭；孙绍骋涉嫌受贿案由黑龙江大庆检方提起公诉，检方指控其非法收受财物数额特别巨大，是否定罪仍待法院审理。</li>
+  </ol>
+</div>
+
+<section>
+  <div class="sec-head"><span class="num">①</span><h2>免费薅羊毛</h2></div>
+  <p class="hint">只收近 7 天新增、官网可核实，并写明费用、续费、绑卡与到期日的候选；未发现新的可靠名额时不硬凑，也不重复旧条目。</p>
+  <article>
+    <h3>AMD 中国站 Token Factory 免费提供托管模型 API：兼容 OpenAI 与 Anthropic，额度按 pts 每日重置</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>AMD Radeon Cloud 官方文档 Token Factory、用量和配额、限流、API 使用条款（页面 2026-12-26 更新，12-29 实读）；@hodu382759、@zsy041025 X 帖（2026-12-28）</span></div>
+    <p>怎么用：官方控制台在 <code>developer.amd.com.cn/radeon/tokenfactory</code>，登录后获取以 rc- 开头的 API Key，不需要购买或启动 GPU 实例。聊天接口是 <code>https://developer.amd.com.cn/radeon/api/v1/chat/completions</code>，兼容 OpenAI 客户端；另有 Anthropic Messages 接口，可接 Claude Code 等兼容工具。官方模型目录列出 <b>DeepSeek-V4.1-Flash、Qwen4-35B-A3B、GLM-5.3-Flash、MiMo-V2.6-Flash、Hy4.1-flash、Muse-Glimmer-1.5-30B、Gemma-4-31B-IT</b>，另有语音合成、向量和文档识别接口；平台会不定期调整模型，实际可用清单以 <code>GET /v1/models</code> 或控制台卡片为准。</p>
+    <p>免费策略：<b>免费多久</b>：官方称完全免费的试用与开发服务，没有公布固定到期日，可随时增删模型、限流、暂停或终止；<b>是否付费</b>：当前免费，超额后官方建议改用自己的实例部署，未给个人付费续额度价格；<b>续费多少</b>：不适用，无个人订阅续费；<b>绑卡与自动续费</b>：所读官方文档未说明是否需绑卡，也未提自动续费，本轮未注册实测；<b>额度</b>：以 pts 计量，不是钱，也不是积分，不消耗原有 GPU 算力积分。每日上限按北京时间自然日累计，每天 <b>00:00 重置</b>；每分钟请求数和并发数按账号、API Key 限制，不同账号额度不同，文档中的 10 美元、30 RPM 等只是示例，不能当统一额度。</p>
+    <p>门槛、限制与隐私：官方写明 Token Factory <b>只在中国站提供</b>，定位为面向 AMD 硬件用户与开发者的试用服务，具体注册资格以控制台为准。条款禁止转售或通过代理、网关、聚合平台把访问权给第三方，也禁止共享、买卖 Key 和用多账号、邮箱别名刷额度。官方条款明确会记录 API 请求，<b>包括提示词与模型输出</b>，对话内容当前滚动保留约两天后删除，元数据保留更久用于用量核算，发生滥用调查或法律义务时可延长；这些内容仅用于运营、排障、反滥用和执行条款，不用于训练、不出售。条款禁止处理个人信息、健康、金融等敏感数据，也不要把机密内容发进去；无生产可用性承诺，不适合关键业务。</p>
+    <div class="links"><a class="ext-link" href="https://developer.amd.com.cn/radeon/tokenfactory" target="_blank" rel="noopener noreferrer">↗ AMD Token Factory 控制台</a><a class="ext-link" href="https://amd-aim.github.io/radeon-cloud-docs/zh-cn/guides/token-factory/" target="_blank" rel="noopener noreferrer">↗ 官方使用文档</a><a class="ext-link" href="https://amd-aim.github.io/radeon-cloud-docs/zh-cn/api/usage/" target="_blank" rel="noopener noreferrer">↗ 用量和配额</a><a class="ext-link" href="https://amd-aim.github.io/radeon-cloud-docs/zh-cn/api/rate-limits/" target="_blank" rel="noopener noreferrer">↗ 限流规则</a><a class="ext-link" href="https://amd-aim.github.io/radeon-cloud-docs/zh-cn/api/terms/" target="_blank" rel="noopener noreferrer">↗ API 使用条款</a><a class="ext-link" href="https://x.com/hodu382759/status/2137598327231496410" target="_blank" rel="noopener noreferrer">↗ X：@hodu382759 原帖</a><a class="ext-link" href="https://x.com/zsy041025/status/2137566391062405558" target="_blank" rel="noopener noreferrer">↗ X：@zsy041025 原帖</a></div>
+    <div class="why"><b>怎么读</b>它适合零成本试用国产和开源模型、做原型或实验；不是无限量或可转售的生产 API。把它当会保存约两天对话的公开试用环境，别传隐私或机密，也别把 X 帖里的“免绑卡”等说法当成已实测。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">②</span><h2>AI产品与开源</h2></div>
+  <p class="hint">先看项目解决什么问题，再看许可、代码、活跃度与限制。</p>
+  <article>
+    <h3>FastAPI 0.170.1 原生加入 MCP：一个函数同时做 API 与 Agent 工具，但原有鉴权不会自动保护工具</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>FastAPI 官方 MCP 教程、GitHub fastapi/fastapi 与 v0.170.1 Release（2026-12-29 核）；Hacker News 讨论（核验时 195 分、44 条评论）</span></div>
+    <p>怎么用：12 月 28 日发布的 FastAPI <b>0.170.1</b> 已把 MCP 支持纳入官方文档，安装 <code>fastapi[standard,mcp]</code> 后，用 <code>app.mcp()</code> 即可在 <code>/mcp</code> 或自定义路径创建 FastMCP 服务器，再用 <code>@mcp.tool</code> 把带类型标注和文档字符串的 Python 函数暴露为工具，连接方式为 Streamable HTTP。对不使用依赖的简单函数，同一个函数还可以同时挂 <code>@app.get</code>，既作为网页 API 又供 MCP 客户端发现和调用。</p>
+    <p>最重要的安全提醒：官方教程用警告框明确写明，<b>默认任何能访问 MCP 服务器的人都能调用其工具</b>，FastAPI 的依赖注入，包括全局依赖和原本保护 REST 接口的登录校验，<b>不会自动应用到 MCP 工具</b>；只写 FastAPI 的 <code>Depends()</code> 还可能被 FastMCP 当成可由客户端填写的参数。要为 MCP 单独启用保护，必须在创建时传入 FastMCP 的 <code>auth</code> 认证提供程序，或使用 FastMCP 自己的依赖机制。</p>
+    <p>成熟度与边界：仓库为 MIT 许可，核验时约 <b>105,869 星、10,385 forks</b>，长期非常活跃；Hacker News 上多数讨论肯定它降低了给现有 FastAPI 项目加 MCP 的门槛，也有人提醒它主要是把 FastMCP 打包并统一版本，已经在用两者的人未必获得新能力。真正风险不在协议，而在把内部函数或敏感操作直接暴露成 Agent 工具；官方教程给出的是可运行起点，生产部署仍需单独做认证、授权范围和未授权调用测试。本轮未新建服务实测。</p>
+    <div class="links"><a class="ext-link" href="https://fastapi.tiangolo.com/tutorial/mcp/" target="_blank" rel="noopener noreferrer">↗ FastAPI：官方 MCP 教程</a><a class="ext-link" href="https://github.com/fastapi/fastapi" target="_blank" rel="noopener noreferrer">↗ GitHub：fastapi/fastapi</a><a class="ext-link" href="https://github.com/fastapi/fastapi/releases/tag/0.170.1" target="_blank" rel="noopener noreferrer">↗ v0.170.1 Release</a><a class="ext-link" href="https://gofastmcp.com/docs/servers/auth/authentication" target="_blank" rel="noopener noreferrer">↗ FastMCP：认证文档</a><a class="ext-link" href="https://news.ycombinator.com/item?id=51086720" target="_blank" rel="noopener noreferrer">↗ Hacker News 讨论</a></div>
+    <div class="why"><b>怎么读</b>它让已有 FastAPI 后端更容易被 Agent 调用，但“网页接口有登录”不等于“MCP 工具安全”。最该先做的是给 MCP 单独加认证，并确认哪些内部函数不应暴露。</div>
+  </article>
+  <article>
+    <h3>Meta 开源 Stem Fission：MIT 音乐分轨模型，Large 与 Small 两档，支持四轨分离和人声去混响</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>GitHub facebookresearch/stem-fission 与官方 README（2026-12-29 核，12-23 建库、12-26 最后推送）；Hacker News Show HN 讨论（核验时 38 分、8 条评论）</span></div>
+    <p>项目与能力：Facebook Research 在 GitHub 开源 <b>Stem Fission</b>，MIT 许可，核验时 57 星、4 forks、无公开 issue，属于刚发布的研究代码。输入一首歌，默认输出 <code>vocals</code>、<code>drums</code>、<code>bass</code>、<code>other</code> 四轨；另一个人声去混响模型 <code>dereverb-v1-Large</code> 把已分离人声再拆成 vocals 与 reverb。官方给出两档四轨模型：<b>v1-Large</b> 总参数 1.034B、权重 4.1GB、bf16 约需 7GB 显存；<b>v1-Small</b> 444M 参数、权重 1.8GB、bf16 约需 4GB 显存，作者称约快 40 倍；去混响模型为 909M 参数、权重 3.6GB、bf16 约需 7GB。</p>
+    <p>实现与限制：需要 Python 3.11 或更新版本，强烈建议 GPU。公开的是参考推理代码，未提供调优内核，作者也直言推理本身未针对速度优化；歌曲按有重叠的 8 秒片段分离，Large 档可多轮修正，Small 档只有单轮。WAV 开箱可用，MP3、FLAC 等要另装 TorchCodec 所需系统库；输出为 32 位浮点。作者在 README 称平均而言人类听众把输出评为与真值音轨一样好，但这是<b>作者自报评测</b>，未见独立复验。</p>
+    <p>社区反馈与适用性：Hacker News 上用户主要追问与 MUSDB18-HQ、现有工具如 Demucs 的对照，以及管弦乐、电子乐、爵士乐、低音与打击乐等不同曲风是否适用；作者发帖后到核验时未见清晰的独立盲测结果。它提供完整 Python 推理代码与开放权重，适合本地试验伴奏提取、采样清理或人声去混响，但仓库很新，复杂编曲和冷门乐器的效果应自己先小样本试听。本轮未下载权重或跑推理。</p>
+    <div class="links"><a class="ext-link" href="https://github.com/facebookresearch/stem-fission" target="_blank" rel="noopener noreferrer">↗ GitHub：facebookresearch/stem-fission</a><a class="ext-link" href="https://github.com/facebookresearch/stem-fission/blob/main/README.md" target="_blank" rel="noopener noreferrer">↗ 官方 README 与模型规格</a><a class="ext-link" href="https://news.ycombinator.com/item?id=51094636" target="_blank" rel="noopener noreferrer">↗ Hacker News：Show HN 讨论</a></div>
+    <div class="why"><b>怎么读</b>想做本地音乐分轨或人声清理，它多了一个 MIT 许可的新选择；但大模型要 7GB 显存、推理未优化，且听感结论来自作者，先用自己常听的曲风对比现有工具更靠谱。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">③</span><h2>AI Agent</h2></div>
+  <p class="hint">产品设计、记忆、长任务、工具调用、多 Agent 协作、电脑操控与研究报告。</p>
+  <article>
+    <h3>腾讯混元发布 Hypa：让编程智能体用 5 个机器人工具控制机器人，官方称仿真成功率 34.0% 升至 64.7%</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span class="tag t-one">单一来源</span><span>腾讯混元官方研究页 hy.tencent.com/research/hypa 与 @TencentHunyuan 官方帖（2026-12-28 13:20 UTC）；成绩为腾讯自报，尚无独立复验或公开论文</span></div>
+    <p>做了什么：腾讯混元 12 月 28 日公布 <b>Hypa</b>，目标是把数字编程智能体扩展到物理世界。官方说法不是另造一个只会在聊天框回答的机器人模型，而是复用现有编程智能体框架，给它们接上 <b>5 个机器人工具</b>，同时让编程智能体批量生成仿真环境和任务。它属于机器人操控 Agent 的研究，而不是已经可买到的家用机器人产品。</p>
+    <p>官方成绩：腾讯称在 <b>Hy4 Base</b> 上用 30 万条通用智能体轨迹和 10 万条机器人轨迹做后训练，得到 Hy4-Hypa。在留出任务和场景上，Hy4 到 Hy4-Hypa 的 RoboDojo 成功率为 <b>24.1% 升至 62.3%</b>，RoboTwin 2.0 C2R 为 <b>44.0% 升至 67.0%</b>，平均 <b>34.0% 升至 64.7%</b>；每任务平均成本从 <b>1.28 美元降至 0.52 美元</b>。在训练中没见过的 RoboCasa365 移动单臂厨房机器人设置上，官方称整体成功率从 <b>23% 升至 46%</b>，其中 50 项原子任务 36% 升至 66%，50 项复合任务 10% 升至 26%。</p>
+    <p>怎么读与边界：这些数字说明的是腾讯在固定基座双臂桌面任务训练后，向另一种机器人形态迁移的相对提升，而且都是<b>腾讯自报的评测结果</b>，目前没有第三方复现、论文或已公开的完整训练代码可独立核对。官方仅说计划开源 Hypa，核验时不能当成已经拿到全部权重和代码；仿真成功率更不等于真机可靠运行。值得注意的是它把机器人动作接口做成通用编码 Agent 能调用的工具层，这个设计方向比单次成绩更有参考价值。</p>
+    <div class="links"><a class="ext-link" href="https://hy.tencent.com/research/hypa" target="_blank" rel="noopener noreferrer">↗ 腾讯混元：Hypa 官方研究页</a><a class="ext-link" href="https://x.com/TencentHunyuan/status/2137539261385826754" target="_blank" rel="noopener noreferrer">↗ X：@TencentHunyuan 发布主帖</a><a class="ext-link" href="https://x.com/TencentHunyuan/status/2137539271741554919" target="_blank" rel="noopener noreferrer">↗ 官方：后训练与基准成绩</a><a class="ext-link" href="https://x.com/TencentHunyuan/status/2137539273897422889" target="_blank" rel="noopener noreferrer">↗ 官方：未见机器人的迁移结果</a></div>
+    <div class="why"><b>怎么读</b>值得关注的是把机器人控制封装成编码 Agent 可复用的工具接口；但成绩由腾讯自己公布，且仍是仿真和受限任务，先等独立复现、真机测试与代码开源再判断实际能力。</div>
+  </article>
+  <article>
+    <h3>CMU 开源 FlashCUA：视觉语言模型实时读屏操作电脑，作者测得 Click Grid 从截屏到点击约 100 毫秒</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span class="tag t-one">单一来源</span><span>GitHub Pranjal2041/FlashCUA、官方 README 与 CMU L3 项目页（2026-12-29 核）；速度与效果为作者自测，尚无第三方复验；@RealtimeAIAgent X 帖（2026-12-28）</span></div>
+    <p>项目与能力：卡内基梅隆大学研究者 Pranjal Aggarwal 与 Sean Welleck 开源 <b>FlashCUA</b>，Apache-2.0 许可，12 月 18 日建库，至北京时间 12 月 29 日仍在更新；核验时 672 星、61 forks、9 个开放 issue。用户给出打字或语音指令，视觉语言模型读取屏幕，再把点击和键盘按键流式传回桌面。官方 README 称在 Click Grid 测试中，从截屏到点击耗时约 <b>100 毫秒</b>（Qwen4-35B-A3B 跑在一张 B300 上）或约 <b>114 毫秒</b>（DeepSeek-V4.1-Flash-1214 跑在四张 B300 上），两者都没有额外训练。这是作者自测口径，不是所有桌面任务的平均速度。</p>
+    <p>怎么试与成本：Windows 11 有原生客户端，包含桌面面板、命令行以及面向 RTX 3090 的 NInfer 源码；Linux x86-64 快速上手使用隔离的私有 X11 虚拟桌面，需要 Python 3.12、Rust、Xvfb 等。仓库有不需要 GPU、权重或云凭证的脚本化回复冒烟测试，但若要在真实桌面跑 Qwen4，README 明确写会启动<b>付费 B300 GPU</b>，还要自备匹配的模型权重、分词器与处理器；服务脱离终端后仍可能持续计费，直到执行停止命令。</p>
+    <p>隐私与成熟度：真实运行默认保存截图和提示词，官方建议只在可信网络的隔离桌面使用，并先读隐私和部署说明。它属于开放模型的电脑操控参考实现，代码可审计是优点，但模型权重许可、GPU 成本和提示注入风险仍需自己承担。X 上第三方账号另称其 Realtime Bench 1.5 得分 46.7%、是最强开源 Agent，这些榜单说法未写入本次核验的 README，不作已确认结论。</p>
+    <div class="links"><a class="ext-link" href="https://github.com/Pranjal2041/FlashCUA" target="_blank" rel="noopener noreferrer">↗ GitHub：Pranjal2041/FlashCUA</a><a class="ext-link" href="https://cmu-l3.github.io/blog/2026/flashcua/" target="_blank" rel="noopener noreferrer">↗ CMU L3：FlashCUA 项目页</a><a class="ext-link" href="https://github.com/Pranjal2041/FlashCUA/blob/main/live/README.md" target="_blank" rel="noopener noreferrer">↗ 官方隐私与部署说明</a><a class="ext-link" href="https://x.com/RealtimeAIAgent/status/2137599100258582561" target="_blank" rel="noopener noreferrer">↗ X：@RealtimeAIAgent 讨论帖</a></div>
+    <div class="why"><b>怎么读</b>适合想在隔离环境自建实时电脑操控 Agent 的开发者参考；真正上手前先准备 RTX 3090 或付费 B300，算清持续计费、截图隐私和模型许可，别直接把主力工作桌面交出去。</div>
+  </article>
+  <article>
+    <h3>Codex 负责人承诺北京时间今天 08:00 前再发一轮额度重置，截至出稿只有个人帖、未见官方到账确认</h3>
+    <div class="src"><span class="tag t-one">单一来源</span><span>OpenAI Codex 负责人 @thsottiaux 的 X 帖（2026-12-28 23:03 UTC，即北京时间 12-29 07:03）；仅为个人账号承诺，OpenAI 未发正式公告</span></div>
+    <p>最新承诺：Tibo（@thsottiaux）在北京时间 12 月 29 日 07:03 发帖称，团队想过发布一些“间谍软件”，但决定按计划在太平洋标准时间下午 4 点前发布一轮重置。换算成北京时间，截止点就是 <b>12 月 29 日 08:00</b>，早于本期出稿。</p>
+    <p>核验到哪一步：截至出稿，只读巡检能看到这条个人帖和前一天“重置有点卡住但已完成、明天还有一个”的预告，<b>未见 OpenAI 官方公告、支持页面说明或 Tibo 在 08:00 后的到账确认</b>。帖子没有说明覆盖哪些套餐、重置多少额度、是否所有账户都有，更没有第三方能查看你的账户。因此它是单一来源的时间承诺，不能写成已经到账。</p>
+    <p>怎么核对：直接看自己的 Codex 或 ChatGPT 用量面板是否重置、下一次重置时间是否变化；没有变化可能是分批发放、套餐不符、承诺再次延期或只是额度类型不同。若需要稳定额度，不应把未确认的预告当作可靠资源。</p>
+    <div class="links"><a class="ext-link" href="https://x.com/thsottiaux/status/2137685978311720999" target="_blank" rel="noopener noreferrer">↗ X：@thsottiaux 最新承诺帖</a><a class="ext-link" href="https://x.com/thsottiaux/status/2136995950824673692" target="_blank" rel="noopener noreferrer">↗ X：@thsottiaux 前一天预告帖</a></div>
+    <div class="why"><b>怎么读</b>把它当作“应该很快就到”的信号，而不是已兑现；真正有用的核验只有自己的账户用量页。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">④</span><h2>中国经济与化债</h2></div>
+  <p class="hint">先看政策信号，再看数据，最后看市场与外部反馈；区分官宣、数据修订与券商观点。</p>
+  <article>
+    <h3>【政策信号】人民银行法修订草案二审：拟明确宏观审慎管理目标，补上金融科技、网络安全与非法金融活动治理职责</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>新华社报道，21 世纪经济报道 2026-12-28 16:56 转载；十四届全国人大常委会第二十六次会议 12 月 28 日二审草案</span></div>
+    <p>新增了什么：十四届全国人大常委会第二十六次会议 12 月 28 日对《中国人民银行法》修订草案进行二次审议。新华社报道，草案拟<b>增加宏观审慎管理目标</b>，明确其目标是维护金融体系的整体健康与稳定、防范处置系统性金融风险；同时完善中国人民银行职责，增加按照规定负责金融科技相关工作、指导金融业网络安全和信息化工作的内容。</p>
+    <p>其他修订方向：草案明确央行作为国家中央银行，依法从事有关国际金融活动、国际信息交流和跨境监督管理合作，参与全球金融治理；增加打击非法从事信用评级、银行间债券市场、货币市场等非法金融活动的规定，并完善违反该法的法律责任。该法修订草案今年 6 月已初次审议并公开征求意见，本次是继续审议，不是已经表决通过并施行。</p>
+    <p>怎么读：货币政策之外，把宏观审慎管理和系统性风险防范写进法律目标，意味着监管视野更强调金融体系整体稳定；把金融科技、网络安全和非法金融活动写入职责，则更贴近数字金融和跨市场风险的现实。后续还要看最终条文、配套规则和执法尺度，不能把单次二审直接等同于某类资产马上有新政策利好。</p>
+    <div class="links"><a class="ext-link" href="https://www.21jingji.com/article/20261228/herald/6fce7c4efdc6a868b191a0428e3fdb49.html" target="_blank" rel="noopener noreferrer">↗ 21 世纪经济报道转新华社：人民银行法修改</a><a class="ext-link" href="https://www.21jingji.com/article/20261224/herald/93ac7ede5a13e5303e7e19a3bb12766b.html" target="_blank" rel="noopener noreferrer">↗ 21 世纪经济报道：三部金融法律草案将审议</a></div>
+    <div class="why"><b>怎么读</b>这是金融监管框架的修法信号，不是降准降息这种即时操作；关注点在系统性风险、金融科技和跨市场非法活动最终如何写入条文并执行。</div>
+  </article>
+  <article>
+    <h3>【数据】2025 年 GDP 最终核实：现价总量 140.06 万亿元，较初步核算下修 1,306 亿元，实际增长 5.0% 不变</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>国家统计局《关于 2025 年国内生产总值最终核实的公告》及附表，2026-12-28 09:30 发布</span></div>
+    <p>核实结果：国家统计局 12 月 28 日根据统计年报、财政部财政决算和有关部门年度财务资料，公布 2025 年 GDP 最终核实数。现价总量为 <b>1,400,573 亿元</b>，约 140.06 万亿元，比初步核算数<b>减少 1,306 亿元</b>；按不变价格计算，比上年增长 <b>5.0%</b>，与初步核算数相同。这是年度核算的例行修订，不是对 2026 年增长的新预测。</p>
+    <p>结构细节：最终核实表中，第一产业增加值 93,501 亿元、增长 4.0%；第二产业 495,560 亿元、增长 4.0%；第三产业 811,512 亿元、增长 5.7%，占 GDP 的 57.9%。行业里，工业增长 5.5%、制造业增长 5.9%，建筑业下降 2.4%、房地产业下降 0.3%，信息传输、软件和信息技术服务业增长 11.8%、租赁和商务服务业增长 10.2%。</p>
+    <p>怎么读：总量下修 1,306 亿元相对 140 万亿元规模很小，实际增速未变，说明最终数据总体延续了初步核算的增长图景；但结构上，房地产和建筑业在 2025 年仍是负增长，信息服务和商务服务明显更强。公告同时发布核算说明和分行业数据，引用时不要把现价总量与不变价增速混成一个口径，也不要把 2025 年的最终核实误写成 2026 年全年数据。</p>
+    <div class="links"><a class="ext-link" href="https://www.stats.gov.cn/sj/zxfb/202612/t20261228_1966164.html" target="_blank" rel="noopener noreferrer">↗ 国家统计局：2025 年 GDP 最终核实公告与附表</a></div>
+    <div class="why"><b>怎么读</b>看增速用不变价，看规模用现价；这次修订幅度很小、实际增长仍为 5.0%，更值得记的是行业分化，不是把例行核实当成新数据冲击。</div>
+  </article>
+  <article>
+    <h3>【市场与外部】年末债市走强：10 年期国债收益率降至 1.524%，央行单日净投放 380 亿元</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>新华财经《债市日报：12 月 28 日》（记者张煜），21 世纪经济报道 2026-12-28 18:09 转载；行情截至当日发稿</span></div>
+    <p>市场表现：12 月 28 日国债期货主力合约全线收涨，30 年期主力涨 <b>0.58%</b> 报 119.9，10 年期涨 <b>0.16%</b> 报 110.615，5 年期涨 0.09%，2 年期涨 0.04%。银行间现券收益率多数下行约 0.5 至 1 个基点，其中 10 年期国债“26附息国债16”下行 0.8 个基点报 <b>1.524%</b>，30 年期“26超长特别国债06”下行 0.25 个基点报 1.9005%，10 年期国开债下行 0.3 个基点报 1.612%。</p>
+    <p>资金面：央行公告称 12 月 28 日开展 <b>560 亿元隔夜逆回购</b>，操作利率 1.25%，全额满足一级交易商需求；当日有 180 亿元逆回购到期，据此计算单日<b>净投放 380 亿元</b>。不过临近年末资金利率多数上行，隔夜 Shibor 涨 1.5 个基点至 1.253%，7 天期涨 3.15 个基点至 1.322%，14 天期涨 4.75 个基点至 1.358%，说明短端跨年资金并不便宜。</p>
+    <p>风险品与外部背景：中证转债指数当天下跌 0.85% 报 408.58，成交 588 亿元，部分个券大跌，说明债市走强并没有带来风险资产普涨。新华财经引述机构观点认为，监管信号更多影响交易节奏而非直接改变趋势，央行也在释放避免机构交易过度拥挤、单边预期持续升温的信号。机构观点只是判断，不构成投资建议；这里能确认的是年末流动性投放与债市走强并存。</p>
+    <div class="links"><a class="ext-link" href="https://www.21jingji.com/article/20261228/herald/434dfb0e62e5b62cb15346feb6316b0c.html" target="_blank" rel="noopener noreferrer">↗ 21 世纪经济报道转新华财经：债市日报 12 月 28 日</a></div>
+    <div class="why"><b>怎么读</b>债价涨对应收益率降，长端走强与央行净投放同时出现，但跨年短端资金利率仍上行；别把常规流动性操作直接解读成新一轮降息或化债放水。</div>
+  </article>
+  <article>
+    <h3>【化债专栏小结】年末债市走强不是化债新政：截至出稿未见新增额度，券商“若正式确认”只是条件句</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>新华财经债市日报（2026-12-28）与方正证券观点；财政部、全国财政工作会议既往公开信息（2026-12-24 至 12-26）</span></div>
+    <p>本期结论：截至北京时间 12 月 29 日 08:48，官方公开信息中<b>没有发现 12 月 28 日至 29 日新增地方政府隐性债务置换额度、新增专项化债工具或调整 2027 年化债目标的新公告</b>。12 月 24 日至 26 日全国财政工作会议及既定年度安排已在 12 月 27 日至 28 日日报说明，不能把旧部署换日重报成今天的新增量。</p>
+    <p>别误读券商条件句：新华财经 12 月 28 日债市日报引述方正证券称，“化债政策若正式确认，有助于缓解弱资质城投的融资接续压力，但难以完全扭转区域和主体分化”。这是对<b>未来假设情形</b>的分析，不是宣布政策已出台；同一篇报道讨论的债市走强、央行净投放和国债收益率下行，也都是常规货币与市场信号，不能当成新增化债额度。</p>
+    <p>接下来盯什么：一是 2027 年既定专项债安排的实际发行节奏和资金落地，二是融资平台退出后能否靠自身经营现金流承接经营性债务，三是拖欠企业账款清偿与银行接续安排；四是新增隐性债务是否被严格约束。只要没有官方文件、预算或发行公告，就应把“可能”“若确认”“预期”与已经实施的化债政策分开记录。</p>
+    <div class="links"><a class="ext-link" href="https://www.21jingji.com/article/20261228/herald/434dfb0e62e5b62cb15346feb6316b0c.html" target="_blank" rel="noopener noreferrer">↗ 新华财经：12 月 28 日债市日报（含方正证券观点）</a><a class="ext-link" href="https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202612/t20261225_4007323.htm" target="_blank" rel="noopener noreferrer">↗ 财政部：2027 年财政工作部署（既往安排）</a></div>
+    <div class="why"><b>怎么读</b>判断化债要看额度、发行与平台现金流是否真的改善；年末债市涨跌和券商假设场景不等于新政策，尤其不要把“若正式确认”读成“已经确认”。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">⑤</span><h2>其他值得留的</h2></div>
+  <p class="hint">经济、管理、商业、科技与官方公开通报；重大国际事件只写可交叉核实的事实并区分各方说法。</p>
+  <article>
+    <h3>美军空袭古巴哈瓦那海军船厂并引发外交断交；美方称打击导弹与无人机项目，却未提供古巴构成威胁的证据</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>美联社 2026-12-28 报道（OPB 转载，四位记者署名，更新至美东 22:02）；路透社 12-28 美方声明、马克龙表态与古巴官媒报道；各方争议主张均按原归属引述</span></div>
+    <p>发生了什么：美联社 12 月 28 日报道，美国在周一黎明前对古巴首都哈瓦那的一座<b>海军船厂</b>发动空袭，声称打击的是导弹与无人机项目。美国总统特朗普称古巴构成对美国的“直接威胁”，并在记者会上说古巴拥有数分钟即可打到美国的无人机；报道明确指出，<b>美方没有提供证据</b>证明古巴拥有这类能力或构成迫在眉睫的威胁。古巴国家媒体及当地画面确认哈瓦那港遭袭，古巴政府否认拥有或发展威胁美国的进攻性武器。</p>
+    <p>外交与军事后果：古巴宣布<b>断绝与美国剩余的外交关系</b>，下令美国外交人员撤出哈瓦那，并指责美方违反国际法。美联社称这是美古数十年来最严重的关系破裂，也是自 1961 年美国支持的猪湾事件以来针对古巴最重大的已知军事行动。古巴总统迪亚斯-卡内尔称古巴不希望军事升级，但会强硬回应；截至该报道更新，古巴没有立即军事报复。特朗普则表示愿意与古巴领导层对话，同时称“我们还没完”，不排除进一步打击。</p>
+    <p>国际反应与核验边界：路透社报道，法国总统马克龙呼吁美国保持克制，并谴责袭击违反国际法。多家媒体还转述联合国秘书长古特雷斯呼吁降级局势，但具体措辞本次未逐字读到，不作为引文。美方关于被摧毁目标性质、古巴威胁程度和行动合法性的说法存在争议，不能写成已独立证实；古巴是否抓获人员、伤亡数字或进一步断航等社交媒体传言，本次未获可靠来源交叉确认，均不收录。</p>
+    <div class="links"><a class="ext-link" href="https://www.opb.org/article/2026/12/28/us-strikes-cuba-in-a-major-escalation-after-threatening-the-island-for-months/" target="_blank" rel="noopener noreferrer">↗ 美联社报道（OPB 转载，含后续更新）</a><a class="ext-link" href="https://www.reuters.com/world/americas/trump-says-us-military-launched-precision-strike-against-cuba-2026-12-28/" target="_blank" rel="noopener noreferrer">↗ 路透社：美国对古巴军事目标发动长期威胁后的攻击</a><a class="ext-link" href="https://www.reuters.com/world/americas/macron-calls-us-strikes-cuba-violation-international-law-2026-12-28/" target="_blank" rel="noopener noreferrer">↗ 路透社：马克龙称袭击违反国际法</a><a class="ext-link" href="https://www.reuters.com/world/americas/cuban-state-media-confirms-us-strikes-havana-port-2026-12-28/" target="_blank" rel="noopener noreferrer">↗ 路透社：古巴官媒确认哈瓦那港遭袭</a></div>
+    <div class="why"><b>怎么读</b>这是快速升级的地缘政治事件，市场和安全影响可能外溢；读后续报道要把美方对目标性质的宣称、古巴的否认和独立证据分开，未证实伤亡与军事细节先别转。</div>
+  </article>
+  <article>
+    <h3>Anthropic 确认 Claude Desktop 曾在部分账号测试隐藏设备检查 Umber Finch，称用于抓账号农场与转售者且不读聊天</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span class="tag t-one">单一来源</span><span>Anthropic 工程师 @addyosmani 的 X 声明（2026-12-27 19:55 UTC）；TNW 深度报道（12-28）；LiteLoaderCC 逆向报告与 LayoutXML 检查脚本；Hacker News 相关讨论（核验时主帖 2,867 分、757 条评论）</span></div>
+    <p>被发现的是什么：外部开发者团队 LiteLoaderCC 在逆向 Claude Desktop 时发现一个名为 <b>Umber Finch</b> 的加密模块。据 TNW 报道，它随应用安装在本地，需 Anthropic 服务器发送密钥和检查清单才能启动；开发者把模块离线跑在 Windows 上，观察它可发出 153 项查询、生成 136 个字段的报告，涉及机器标识、安全芯片相关证明、杀毒软件状态、用户名、开放端口，并统计 5 秒内按键与鼠标事件次数但未记录具体按了哪个键。这些是<b>离线能力测试</b>，不等于它已对所有用户收集了这些信息。</p>
+    <p>Anthropic 如何回应：Anthropic 工程师 Addy Osmani 在 X 上确认，“这是在一些 Claude Desktop 账号上进行的测试，用于帮助我们抓住账号农场和转售 Claude 访问权的人，这违反我们的政策”；他称测试<b>没有读取聊天</b>，并且已经关闭，如果未来决定把它作为反滥用机制的一部分，会再说明运作方式。TNW 引用另一段回应称，Anthropic 在该帖补充若采用会更透明；但截至报道时，公司没有公开测试覆盖多少账号、实际收集什么、数据保留多久或是否导致封号。</p>
+    <p>已移除到哪一步与未核实项：TNW 援引 Sulat 对官方安装包的检查称，12 月 28 日发布的 <b>20.3155.2 与 19.39161.8</b> 已不含该文件，12 月 24 日的 20.3155.1 仍含，未更新的旧版可能还有；LiteLoaderCC 在 Mac 与 Windows 的 20.3155.2 检查未见痕迹，但无法确认是否换了别的机制。关于实际发送内容，研究者录到的一次真实会话里服务器只请求了 26 项，返回 20 个可读字段、一个硬件密钥证明和无法解密的加密报告，未发现读取聊天文本的查询，但并非每条命令都能解码。因此“具备类似监控软件的高权限探测能力”有技术依据，“Anthropic 窃取聊天或已对所有人部署”则是超出证据的推断。</p>
+    <div class="links"><a class="ext-link" href="https://x.com/addyosmani/status/2137276318526148657" target="_blank" rel="noopener noreferrer">↗ X：Anthropic 工程师 Addy Osmani 声明</a><a class="ext-link" href="https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic" target="_blank" rel="noopener noreferrer">↗ TNW：Anthropic 移除隐藏检查的报道</a><a class="ext-link" href="https://github.com/LayoutXML/Umber-Finch-check" target="_blank" rel="noopener noreferrer">↗ GitHub：Umber-Finch 检查脚本与版本说明</a><a class="ext-link" href="https://github.com/LiteLoaderCC/claude-risk-control-report" target="_blank" rel="noopener noreferrer">↗ GitHub：LiteLoaderCC 逆向报告</a><a class="ext-link" href="https://news.ycombinator.com/item?id=51080837" target="_blank" rel="noopener noreferrer">↗ Hacker News：主讨论</a></div>
+    <div class="why"><b>怎么读</b>对普通用户的实用动作是检查并更新 Claude Desktop 到最新版，别把重要密码和敏感文件交给未审查的桌面 Agent；对事件本身，应区分已确认的隐藏测试、研究者测到的能力上限和尚未证实的实际收集范围。</div>
+  </article>
+  <article>
+    <h3>【官方通报】孙绍骋涉嫌受贿案被提起公诉：检方指控其非法收受他人财物数额特别巨大</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>新华社 2026-12-28 10:02 报道，人民网转载最高人民检察院消息；案件尚处法院审理前阶段，指控未经判决确认</span></div>
+    <p>案件进展：新华社 12 月 28 日从最高人民检察院获悉，十四届全国人大社会建设委员会原副主任委员<b>孙绍骋涉嫌受贿一案</b>，由国家监察委员会调查终结并移送检察机关审查起诉。最高检依法以涉嫌受贿罪对其作出逮捕决定，指定黑龙江省大庆市人民检察院审查起诉；近日大庆市检察院已向大庆市中级人民法院<b>提起公诉</b>。</p>
+    <p>指控内容：检察机关起诉指控，孙绍骋利用担任山西省委常委、统战部部长，退役军人事务部党组书记、部长，内蒙古自治区党委书记等职务上的便利，以及职权或地位形成的便利条件，为他人谋取利益，非法收受他人财物，<b>数额特别巨大</b>，依法应当以受贿罪追究刑事责任。通报还称审查起诉阶段依法告知了诉讼权利、讯问了被告人并听取辩护人意见。</p>
+    <p>怎么读：这是涉嫌受贿案从调查、逮捕进入公诉阶段的新进展，比此前纪委通报更接近审判，但不等于已经定罪。起诉书指控是否成立、具体受贿金额和最终量刑，仍要等法院依法审理判决；传播时应保留“涉嫌”“指控”等限定，不能把检方指控改写成判决事实。</p>
+    <div class="links"><a class="ext-link" href="http://society.people.com.cn/n1/2026/1228/c1008-40859083.html" target="_blank" rel="noopener noreferrer">↗ 人民网转新华社：孙绍骋涉嫌受贿案被提起公诉</a></div>
+    <div class="why"><b>怎么读</b>这是官方公开的司法进展，不是网络传闻；关注后续法院开庭与判决，别在未判前把指控当成确定结论。</div>
+  </article>
+</section>
+
+<footer>
+  <p><b>来源</b>：官方与一手来源：AMD Radeon Cloud 文档 Token Factory、用量和配额、限流、API 使用条款及开发者控制台，@hodu382759、@zsy041025 的 X 帖；FastAPI 官方 MCP 教程、GitHub fastapi/fastapi、v0.170.1 Release 与 Hacker News 讨论；GitHub facebookresearch/stem-fission README 与 Show HN 讨论；腾讯混元官方研究页、@TencentHunyuan 官方 X 帖；GitHub Pranjal2041/FlashCUA、CMU L3 项目页、README 与 @RealtimeAIAgent X 帖；@thsottiaux X 帖；新华社关于人民银行法修订草案二审的报道、国家统计局 2025 年 GDP 最终核实公告及附表、新华财经债市日报；美联社报道、路透社报道；Anthropic 工程师 @addyosmani X 声明、TNW 报道、LiteLoaderCC 逆向报告、LayoutXML 检查脚本与 Hacker News 讨论；新华社关于孙绍骋案的报道。X 巡检全程只读，未点赞、关注、回复、转发或私信。</p>
+  <p class="note">标签含义：<span class="tag t-ok">已核实</span> 官方或多源一致；<span class="tag t-one">单一来源</span> 只有一家或一位作者；<span class="tag t-unk">未独立核实</span> 仅为社交平台说法。本简报为公开信息整理，不构成投资建议。生成于 2026-12-29 08:48（北京时间）。</p>
+</footer>
+
+</div>
+</body>
+</html>

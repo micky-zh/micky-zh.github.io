@@ -19,6 +19,30 @@ article h2{margin:6px 0}article p{margin:6px 0;color:var(--mut)}.warn{color:var(
 <h1>AI</h1>
 <p class="sub">收录核实过的 AI 产品与开源、AI Agent（产品设计、记忆、长任务、工具调用、多 Agent 协作、研究报告），以及已确认工具的简洁使用说明。完整免费策略与领取记录见<a href="../claimed/">已确认</a>。</p>
 
+<article><span class="tag">AI 开源 · 2026-12-29 · MCP · MIT · 需单独配置鉴权</span>
+<h2>FastAPI 0.170.1 原生加入 MCP：同一函数可供普通 API 与 Agent 调用，但原有鉴权不会自动保护工具</h2>
+<p>12 月 28 日发布的 FastAPI <b>0.170.1</b> 在官方文档加入 MCP 支持：安装 <code>fastapi[standard,mcp]</code> 后，用 <code>app.mcp()</code> 在 <code>/mcp</code> 或自定义路径创建 FastMCP 服务器，再用 <code>@mcp.tool</code> 把带类型标注和文档字符串的 Python 函数暴露为工具，通过 Streamable HTTP 连接。不使用依赖的简单函数还能同时挂 <code>@app.get</code>，既做普通 REST 接口又供 MCP 客户端调用。项目为 MIT 许可，核验时约 105,869 星、10,385 forks，长期活跃。</p>
+<p class="warn"><b>关键安全提醒：</b>官方教程明确警告，默认任何能访问 MCP 服务器的人都能调用工具；FastAPI 的依赖注入，包括全局依赖与原本保护 REST 接口的登录校验，<b>不会自动应用到 MCP 工具</b>，只写 <code>Depends()</code> 还可能被 FastMCP 当成客户端可填写的参数。必须用 <code>app.mcp(auth=...)</code> 传入 FastMCP 认证提供程序，或使用 FastMCP 自己的依赖机制。Hacker News 讨论指出它主要是把 FastMCP 打包并统一版本，已经在用两者的人未必获得新能力；价值在于降低现有后端接入 Agent 的门槛，上线前仍应测试未授权调用。</p>
+<p><a href="https://fastapi.tiangolo.com/tutorial/mcp/">官方 MCP 教程 →</a> · <a href="https://github.com/fastapi/fastapi/releases/tag/0.170.1">v0.170.1 →</a> · <a href="https://gofastmcp.com/docs/servers/auth/authentication">FastMCP 认证 →</a> · <a href="https://news.ycombinator.com/item?id=51086720">HN 讨论 →</a></p></article>
+
+<article><span class="tag">AI 开源 · 2026-12-29 · 音乐分轨 · MIT · 研究代码</span>
+<h2>Meta 开源 Stem Fission：MIT 音乐分轨模型，Large 与 Small 两档，支持四轨分离和人声去混响</h2>
+<p>Facebook Research 开源 <b>Stem Fission</b>，MIT 许可，核验时 57 星、4 forks。默认把歌曲分成 <code>vocals</code>、<code>drums</code>、<code>bass</code>、<code>other</code> 四轨，另有去混响模型把人声拆成 vocals 与 reverb。<b>v1-Large</b> 为 1.034B 参数、权重 4.1GB、bf16 约需 7GB 显存；<b>v1-Small</b> 为 444M 参数、权重 1.8GB、约需 4GB 显存，作者称约快 40 倍。需要 Python 3.11+，推荐 GPU；WAV 开箱可用，MP3、FLAC 要另装系统库。</p>
+<p class="warn"><b>成熟度与边界：</b>公开的是参考推理代码，未提供调优内核，作者称推理速度未优化；歌曲按重叠的 8 秒片段分离，只有 Large 支持多轮精修。作者表示平均而言人类听众把输出评为与真值音轨一样好，但这是作者自报评测，没有独立复验。Hacker News 用户追问与 MUSDB18-HQ、Demucs 的对比，以及管弦乐、电子乐、爵士与冷门乐器效果，讨论中未见清晰独立盲测。适合本地小样本试听，不宜把作者结论外推到所有曲风。</p>
+<p><a href="https://github.com/facebookresearch/stem-fission">GitHub →</a> · <a href="https://github.com/facebookresearch/stem-fission/blob/main/README.md">官方 README →</a> · <a href="https://news.ycombinator.com/item?id=51094636">Show HN →</a></p></article>
+
+<article><span class="tag">AI Agent · 2026-12-28 · 机器人操控 · 官方自报成绩 · 待独立复验</span>
+<h2>腾讯混元 Hypa：让编程智能体用 5 个机器人工具控制机器人，官方称仿真成功率 34.0% 升至 64.7%</h2>
+<p>腾讯混元 12 月 28 日公布 <b>Hypa</b>，复用现有编程智能体框架，给它们接上 5 个机器人工具，并让编程智能体批量构建仿真环境。官方称在 Hy4 Base 上用 30 万条通用智能体轨迹和 10 万条机器人轨迹后训练得到 Hy4-Hypa：在留出任务和场景上，RoboDojo 成功率 <b>24.1% → 62.3%</b>，RoboTwin 2.0 C2R <b>44.0% → 67.0%</b>，平均 <b>34.0% → 64.7%</b>，每任务平均成本 <b>$1.28 → $0.52</b>。在训练没见过的 RoboCasa365 移动单臂厨房机器人设置上，整体成功率 <b>23% → 46%</b>，50 项原子任务 36% → 66%，50 项复合任务 10% → 26%。</p>
+<p class="warn"><b>怎么读：</b>这是腾讯自报结果，核验时没有第三方复现、公开论文或完整训练代码可独立核对；官方仅说计划开源 Hypa，不能当成全部权重和代码已发布。它训练于固定基座双臂桌面任务，上述迁移仍是受限评测，仿真成绩不等于真机可靠。值得关注的是把机器人控制做成通用编码 Agent 可调用的工具层。</p>
+<p><a href="https://hy.tencent.com/research/hypa">官方研究页 →</a> · <a href="https://x.com/TencentHunyuan/status/2137539261385826754">X 发布主帖 →</a> · <a href="https://x.com/TencentHunyuan/status/2137539271741554919">基准与成本 →</a> · <a href="https://x.com/TencentHunyuan/status/2137539273897422889">迁移结果 →</a></p></article>
+
+<article><span class="tag">AI Agent · 2026-12-29 · 电脑操控 · Apache-2.0 · 作者自测延迟</span>
+<h2>CMU 开源 FlashCUA：视觉语言模型实时读屏操作电脑，作者测得 Click Grid 从截屏到点击约 100 毫秒</h2>
+<p>卡内基梅隆大学研究者 Pranjal Aggarwal 与 Sean Welleck 开源 <b>FlashCUA</b>，Apache-2.0 许可，12 月 18 日建库，至 12 月 29 日仍更新；核验时 672 星、61 forks。用户给打字或语音指令，视觉语言模型读取屏幕，再把点击与按键流式送回桌面。README 称 Click Grid 从截屏到点击约 <b>100 毫秒</b>（Qwen4-35B-A3B，单张 B300）或约 <b>114 毫秒</b>（DeepSeek-V4.1-Flash-1214，四张 B300），都未额外训练；这是作者自测口径，不是所有任务平均速度。</p>
+<p class="warn"><b>上手成本与隐私：</b>Windows 11 有原生客户端，含面板、CLI 与面向 RTX 3090 的 NInfer 源码；Linux x86-64 快速上手用隔离的私有 X11 虚拟桌面。真实桌面跑 Qwen4 会启动<b>付费 B300 GPU</b>，需自备权重、分词器等文件，服务脱离终端后仍可能继续计费，直到执行停止命令。默认保存截图和提示词，应只在可信网络的隔离桌面使用并先读隐私说明。第三方账号的榜单得分未写入 README，本页不作确认。</p>
+<p><a href="https://github.com/Pranjal2041/FlashCUA">GitHub →</a> · <a href="https://cmu-l3.github.io/blog/2026/flashcua/">CMU L3 项目页 →</a> · <a href="https://github.com/Pranjal2041/FlashCUA/blob/main/live/README.md">隐私与部署 →</a></p></article>
+
 <article><span class="tag">AI 开源 · 2026-12-27 · Rust 参数化 CAD · MIT 或 Apache-2.0 · 早期</span>
 <h2>SolidCraft v0.75.0：Rust 开源参数化 3D CAD，界面、CLI 与 MCP 共用同一命令层</h2>
 <p>SolidCraft 是纯 Rust 写的开源参数化 3D CAD，提供 Windows、Linux 桌面和浏览器版（WASM，WebGPU/WebGL2），README 另列 macOS，并有 headless 命令行 <code>solidcraft-cli</code> 与本地 MCP 服务器。12 月 27 日发布 <b>v0.75.0</b>，新增按拉工具移动平面、筋与腹板根部圆角、自动中心线、跨曲面焊接点、每折弯半径、压缩 STEP 导入等。核验时 GitHub <b>23,212★ / 3,425 forks / 约 8,617 个开放 issue 或 PR</b>，代码许可 MIT OR Apache-2.0，名称、标志与图标另受品牌许可约束。</p>
