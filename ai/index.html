@@ -19,6 +19,26 @@ article h2{margin:6px 0}article p{margin:6px 0;color:var(--mut)}.warn{color:var(
 <h1>AI</h1>
 <p class="sub">收录核实过的 AI 产品与开源、AI Agent（产品设计、记忆、长任务、工具调用、多 Agent 协作、研究报告），以及已确认工具的简洁使用说明。完整免费策略与领取记录见<a href="../claimed/">已确认</a>。</p>
 
+<article><span class="tag">AI 开源 · 2026-12-30 下午 · 无头浏览器 · Apache-2.0 · 独立引擎</span>
+<h2>Obscura：Rust + V8 的无头浏览器开源引擎，面向 Agent 与网页抓取并兼容 Playwright/Puppeteer CDP</h2>
+<p>Obscura 是 Apache-2.0 的独立无头浏览器引擎，用 Rust 写主体、V8 执行 JavaScript，不启动 Chromium 进程。核验时 GitHub <b>46,530★、3,814 forks、580 个开放 issue</b>，2026-04-13 建库、12-28 仍更新。它提供 CLI、MCP 和 Chrome DevTools Protocol 接口，已有 Playwright/Puppeteer 脚本可通过 CDP 连接，支持截图、录屏、导出 PDF、填表与多页并行抓取；官网还列出托管版 Obscura Cloud 候补名单。</p>
+<p>README 的官方基准称静态 HTML 51 ms、JS+XHR+fetch 84 ms、动态脚本 78 ms，对应 Chrome 约 500/800/700 ms；另有 997 页抓取 4.67 秒对 35.70 秒的仓库自制对比。这些都是项目自测，未见独立第三方在相同硬件、网络与页面集上复验。</p>
+<p class="warn"><b>费用与边界：</b>开源引擎为 Apache-2.0，本地使用无许可费且 README 承诺不设功能门槛；机器、代理与托管云服务另计，Obscura Cloud 价格和上线时间未公布，不是现成免费额度。独立引擎在长尾 CSS、部分 Web API、媒体播放、合成器效果和字体渲染上可能与 Chromium 不同，标准构建不含完整 WebGL（另有实验性预览）；开放 issue 多，用于登录、支付或反爬站点前须按目标站点做回归测试并遵守对方条款。本轮未下载安装或实跑。</p>
+<p><a href="https://github.com/h4ckf0r0day/obscura">GitHub →</a> · <a href="https://obscura.sh">官网 →</a> · <a href="https://github.com/h4ckf0r0day/obscura-benchmark">基准仓库 →</a> · <a href="https://x.com/777iiikk/status/2138168198457380962">X 原帖 →</a></p></article>
+
+<article><span class="tag">AI Agent · 2026-12-30 下午 · Muse 工作区 · MIT · 文档蓝图非安装包</span>
+<h2>Muse OS：MIT 的桌面工作区开源蓝图，让 Muse 按 BUILD.md 自建文件、编辑器与安全终端</h2>
+<p>Muse OS 是社区项目，核验时 GitHub <b>265★、27 forks、0 个开放 issue</b>，2026-12-27 建库、12-29 更新，采用 MIT；明确声明与 Meta 无关联或背书。<b>它不是操作系统，也不是开箱即用的安装包或可安装 skill</b>：仓库主要提供 <code>BUILD.md</code>、<code>SPEC.md</code> 与素材，让已有 Muse 为自己的实例一次性自建浏览器内工作区，参考构建使用虚拟工作区文件管理、拖放上传/ZIP 下载、Monaco+Vim、白名单纯解析终端和 CPU/内存/磁盘监控。</p>
+<p>参考构建按运行盘约 150 GiB 的一半设置约 75 GiB 配额，单文件上限 256 MiB；其他实例容量不同，应实测。写入被限制在虚拟工作区，上传文件只当数据，不提供宿主 SSH、真实 shell 或任意程序执行。项目本身 MIT 无许可费，但必须先有可用的 Muse 环境，Muse 服务费用本轮未核，不能当作免费云主机。</p>
+<p class="warn"><b>怎么读：</b>它的价值是给 Muse/Agent 工作区提供一份可自建、边界清晰的参考规格，适合愿意按文档搭建和验收的人；不是拿来即用的桌面系统，也不是经过独立安全审计的远程管理工具。本轮未让 Muse 构建或运行。</p>
+<p><a href="https://github.com/fuzionix/muse-os">GitHub →</a> · <a href="https://github.com/fuzionix/muse-os/blob/main/BUILD.md">BUILD.md →</a> · <a href="https://x.com/suancaifish16/status/2137929992021348393">X 原帖 →</a></p></article>
+
+<article><span class="tag">AI Agent · 2026-12-30 下午 · 并行编程 Agent · SUL-1.0 源可见 · 非 OSI 开源</span>
+<h2>Zoes：并行调度 Claude Code、Codex 等 Agent 的 Rust 原生控制台，独立 worktree、统一审批与检查点回退</h2>
+<p>Zoes 是 Rust 编写的原生 Agent 开发台，核验时 GitHub <b>479★、43 forks、16 个开放 issue</b>，2026-09-30 建库、12-30 仍活跃。可调度 Claude Code、Codex、Cursor CLI、OpenCode、Pi 等 CLI，每个 Agent 独立 Git worktree，支持 Board 排队、从聊天委派、统一 Inbox 审批命令、查看 diff、按单轮检查点回退聊天与文件、创建 PR、后台续跑、定时任务、SSH 连其他机器，以及配合 Tailscale 的 iPhone 通知。支持 macOS 13+、Linux x86-64（glibc 2.35+）与 Windows x64；macOS 已签名公证，Linux/Windows 未签名。</p>
+<p class="warn"><b>费用与许可：</b>当前版本采用 Sustainable Use License 1.0（SUL-1.0），是 <b>source-available，不是 MIT/Apache 等 OSI 开源许可</b>；允许个人、非商业或内部业务使用修改，非商业可免费分发，但商业分发或付费托管需另获许可（早期 MIT 版本不改变现行条款）。Zoes 本身不提供模型额度，需自行登录 Agent CLI 并承担 Claude、Codex 等订阅或 API 费用。</p>
+<p><a href="https://github.com/usezoes/zoes">GitHub →</a> · <a href="https://zoes.dev/docs/">官方文档 →</a> · <a href="https://github.com/usezoes/zoes/blob/main/LICENSE">SUL-1.0 许可 →</a> · <a href="https://x.com/guanmo_ai/status/2137858667168874892">X 原帖 →</a></p></article>
+
 <article><span class="tag">AI 开源 · 2026-12-30 · 离线 TTS · Apache-2.0 · 仅英文</span>
 <h2>Kanti TTS 开源 Kanti Tiny：引擎、权重和英文词典共 259,878 字节，可在 CPU 与 ESP32 本地发声</h2>
 <p>Kanti TTS 开源 <b>Kanti Tiny</b>，Apache-2.0，整包合计 259,878 字节（约 254 KiB），含引擎代码 32,192 字节、语音权重 189,893 字节、英文发音数据 35,376 字节与查表 2,417 字节。纯 C99、无需 Python 或外置模型文件，输出 24 kHz 单声道 PCM，可编译为 WebAssembly 在浏览器运行（官网示例限 160 字符），也可烧进 ESP32。核验时 GitHub 183★ / 13 forks。</p>
