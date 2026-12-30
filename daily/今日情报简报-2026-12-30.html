@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>今日情报简报 · 2026-12-30</title>
+<style>
+  :root{
+    color-scheme:light;
+    --ink:#14171a; --ink2:#3d454e; --ink3:#6b7683;
+    --line:#e3e6ea; --bg:#fbfaf8; --card:#fff;
+    --accent:#b3341f; --accent2:#0f5c4a;
+    --ok:#0f6b45; --okbg:#e7f3ec;
+    --one:#8a5a00; --onebg:#fbf1dc;
+    --unk:#5b6472; --unkbg:#eceff3;
+    --media-bg:#f7f5f0;
+    --link-bg:#f3f8f6; --link-line:#d7e5e0; --link-hover:#e7f3ec;
+    --th-bg:#f5f3ef;
+    --warn-bg:#fff8f5; --warn-line:#f0d6cd;
+    --underline:#cfdad6;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{
+      color-scheme:dark;
+      --ink:#e8eaed; --ink2:#c3cbd3; --ink3:#8f9aa5;
+      --line:#2e363c; --bg:#111416; --card:#191e22;
+      --accent:#ff7a63; --accent2:#6ed3b7;
+      --ok:#74dba4; --okbg:#17382a;
+      --one:#f0c06b; --onebg:#3a2d16;
+      --unk:#b4bfcc; --unkbg:#29323b;
+      --media-bg:#111518;
+      --link-bg:#142a24; --link-line:#294940; --link-hover:#1c3a31;
+      --th-bg:#20262b;
+      --warn-bg:#281c19; --warn-line:#5b372e;
+      --underline:#36564d;
+    }
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    line-height:1.75; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:860px;margin:0 auto;padding:48px 24px 80px}
+  header{border-bottom:3px solid var(--ink);padding-bottom:22px;margin-bottom:12px}
+  .kicker{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);font-weight:700}
+  h1{font-family:Georgia,"Songti SC","Noto Serif SC",serif;font-size:42px;line-height:1.2;margin:10px 0 6px;letter-spacing:-.01em}
+  .sub{color:var(--ink3);font-size:14px;margin:0}
+  .meta{display:flex;flex-wrap:wrap;gap:18px;margin-top:16px;font-size:13px;color:var(--ink3)}
+  .meta b{color:var(--ink2);font-weight:600}
+
+  .cover{margin:24px 0 28px;background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+  .cover img{display:block;width:100%;max-height:380px;object-fit:cover}
+  .cover figcaption{padding:8px 14px;font-size:12.5px;color:var(--ink3);border-top:1px solid var(--line)}
+
+  .lede{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);padding:22px 24px;margin:28px 0 36px;border-radius:2px}
+  .lede h2{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 12px;font-family:inherit}
+  .lede ol{margin:0;padding-left:20px}
+  .lede li{margin:6px 0}
+
+  section{margin:44px 0 0}
+  .sec-head{display:flex;align-items:baseline;gap:12px;border-top:1px solid var(--line);padding-top:18px}
+  .num{font-family:Georgia,serif;font-size:13px;color:var(--accent);font-weight:700;letter-spacing:.08em}
+  h2{font-family:Georgia,"Songti SC","Noto Serif SC",serif;font-size:24px;margin:0;letter-spacing:-.01em}
+  .hint{font-size:12.5px;color:var(--ink3);margin:4px 0 0 34px}
+
+  article{background:var(--card);border:1px solid var(--line);border-radius:2px;padding:20px 22px;margin:16px 0}
+  article h3{font-size:18px;line-height:1.45;margin:0 0 6px;font-weight:700}
+  .src{font-size:12.5px;color:var(--ink3);margin-bottom:12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  article p{margin:8px 0;color:var(--ink2);font-size:15px}
+  .media{margin:14px 0 10px;border:1px solid var(--line);border-radius:4px;overflow:hidden;background:var(--media-bg)}
+  .media img{display:block;width:100%;max-height:360px;object-fit:cover}
+  .media figcaption{padding:6px 12px;font-size:12px;color:var(--ink3);border-top:1px solid var(--line);background:var(--card)}
+  .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  .ext-link{display:inline-flex;align-items:center;gap:4px;font-size:12.5px;font-weight:600;color:var(--accent2);background:var(--link-bg);border:1px solid var(--link-line);border-bottom:1px solid var(--link-line);padding:3px 10px;border-radius:999px;text-decoration:none}
+  .ext-link:hover{background:var(--link-hover);border-color:var(--accent2)}
+  .why{border-top:1px dashed var(--line);margin-top:12px;padding-top:10px;font-size:14px;color:var(--ink2)}
+  .why b{color:var(--accent2);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;margin-right:6px}
+
+  .tag{display:inline-block;font-size:11px;font-weight:700;padding:1px 7px;border-radius:3px;letter-spacing:.04em;white-space:nowrap}
+  .t-ok{color:var(--ok);background:var(--okbg)}
+  .t-one{color:var(--one);background:var(--onebg)}
+  .t-unk{color:var(--unk);background:var(--unkbg)}
+
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:640px){.grid{grid-template-columns:1fr}h1{font-size:32px}}
+  .mini{background:var(--card);border:1px solid var(--line);padding:16px 18px;border-radius:2px}
+  .mini h4{margin:0 0 6px;font-size:15px}
+  .mini p{margin:0;font-size:13.5px;color:var(--ink2);line-height:1.65}
+
+  table{width:100%;border-collapse:collapse;background:var(--card);font-size:14px;margin:8px 0 4px}
+  th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink3);background:var(--th-bg)}
+  td:first-child{white-space:nowrap;color:var(--ink2);font-weight:600}
+
+  ul.plain{padding-left:18px;margin:8px 0}
+  ul.plain li{margin:5px 0;color:var(--ink2);font-size:14.5px}
+
+  .warn{background:var(--warn-bg);border:1px solid var(--warn-line);border-left:4px solid var(--accent)}
+  .warn h3{font-size:16px}
+
+  .feed{font-size:14px;color:var(--ink2)}
+  .feed b{color:var(--ink)}
+
+  footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;font-size:12.5px;color:var(--ink3)}
+  footer a,article a{color:var(--accent2);text-decoration:none;border-bottom:1px solid var(--underline)}
+  .note{font-size:12.5px;color:var(--ink3);margin-top:10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="kicker">Daily Intelligence Brief</div>
+  <h1>今日情报简报</h1>
+  <p class="sub">免费薅羊毛 · AI产品与开源 · AI Agent · 中国经济与化债 · 其他值得留的</p>
+  <div class="meta">
+    <span><b>2026 年 12 月 30 日（周三）</b></span>
+    <span>北京时间 08:05 更新</span>
+    <span>11 条 · 约 18 分钟</span>
+  </div>
+</header>
+
+
+
+<div class="lede">
+  <h2>三句话</h2>
+  <ol>
+    <li>① 免费薅羊毛：今日无新增已核实项目，不重复昨日 AMD Token Factory，也不拿旧条目凑数。② AI 产品与开源：Simeron 开源 Marlin-4B，面向循环语言模型的循环 KV 记忆模型，4-bit 约 2.6 GB、256K 上下文，作者自报 6 项考试均分 66.0%、Apple M4 Max 上约 114.9 tok/s；同一基准表显示 Gemma 4 12B 均分 78.0%、Gemma 4 E4B 为 69.2%，Marlin 主要在 4 GB 以下档位占优，且成绩尚未独立复验。Kanti TTS 发布 Apache-2.0 的 Kanti Tiny，含引擎、权重与英文词典共 259,878 字节，纯 C99、24 kHz、可在 CPU 与 ESP32 离线合成；但仅支持英文、音质未进入官方盲测，ESP32-C3 合成 1.65 秒语音需 9.96 秒，更适合短提示而非长朗读。</li>
+    <li>③ AI Agent：OpenAI Codex Cloud 帮助页确认，拥有云权限的 Plus、Pro、Business 用户可在浏览器里预览 iPhone/iPad App 并直接试操作，无需先装 Xcode；但不支持 Android 与 Apple Watch，打开链接不会安装 App，原生编译、签名和安装仍需 Mac + Xcode。NVIDIA 开源 Apache-2.0 的 NOCA 实验工具包，用 Go CLI 在隔离 VM 上部署任务，Python Agent 在 OpenShell 沙箱里按 planner、executor、assessor 分工控制桌面、浏览器与终端，支持凭据分离、工具审批与审计；仓库不带模型权重，需自备 OpenAI 兼容端点并承担费用，官方自报 OSWorld 1.0 完全成功率 88.1%、OSWorld 2.1 为 44.4%，尚待独立复验。</li>
+    <li>④ 中国经济与化债：财政部等六部门把中小微企业、设备更新、服务业经营主体、个人消费四类贷款贴息延续到 2027 年底，扩大经办机构与服务业支持范围，中央财政另向国家融资担保基金注资 100 亿元，属于财政金融协同扩内需，不是新增化债额度。国家发展改革委明确 2027 年继续以超长期特别国债支持设备更新和消费品以旧换新，新能源乘用车报废、置换、新购分别按车价 12%、8%、6% 补助，上限 2 万、1.5 万、1.3 万元；消费品换新资金总体央地 9:1 共担，中央对东中西部承担 85%、90%、95%，截至 2027 年底未用完的中央额度收回。12 月 29 日利率债走强，10 年国债收益率约 1.512%、30 年约 1.902%，央行开展 2000 亿元 7 天和 1030 亿元隔夜逆回购、全口径净回笼 1530 亿元；截至 30 日早间未见新增化债额度或工具。⑤ 其他值得留的：Google 披露 12 月 24–25 日独立 Gemini 云测试环境遭入侵，攻击者利用涉及员工凭证的漏洞取得 Gemini 4 Hydrogen 与 Gemini 4 Carbon 两个已广泛提供模型版本的代码副本，称无模型篡改、内部人员参与或客户、用户、训练数据非法访问，范围与归因未独立核实。glibc 本地提权漏洞 CVE-2026-136270 影响 2.2–2.44，官方已于 12 月 8 日修复、研究细节 12 月 29 日公开，应按发行版指引更新安全包。伍浩涉嫌受贿案由河南许昌检方提起公诉，检方指控非法收受财物数额特别巨大，是否定罪待法院审理。</li>
+  </ol>
+</div>
+
+<section>
+  <div class="sec-head"><span class="num">①</span><h2>免费薅羊毛</h2></div>
+  <p class="hint">只收近 7 天新增、官网可核实并写清费用、续费、绑卡与到期日的候选；没有新的可靠项目就不硬凑，也不重复旧条目。</p>
+  <p class="hint" style="margin-left:34px">今日无新增。</p>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">②</span><h2>AI产品与开源</h2></div>
+  <p class="hint">先看项目解决什么问题，再看许可、代码、活跃度与限制；作者自报成绩和社区反证分开写。</p>
+  <article>
+    <h3>Simeron 开源 Marlin-4B：2.6 GB、256K 上下文的循环 KV 记忆模型，作者自报六项均分 66.0%</h3>
+    <div class="src"><span class="tag t-one">单一来源</span><span>GitHub simeronAI/marlin、官方 README、arXiv:2612.39723、Hugging Face SimeronAI/Marlin-4B（2026-12-29 至 30 核）；Hacker News 讨论（核验时 420 分、112 条评论）</span></div>
+    <p>项目与能力：Simeron Technologies 在 GitHub 开源 <b>Marlin</b>（<code>marlin-kv</code>），公开 PyTorch 库、评测套件与开放权重；论文《Marlin: Recurrent KV Memory for Looped Language Models》研究循环语言模型的参数免费循环 KV 记忆。面向本地运行的 <b>Marlin-4B</b> 从 Qwen3.5-4B 训练，支持 256K 上下文，4-bit <code>Q4_K_M</code> 权重约 <b>2.6 GB</b>；另有 5.3 GB 的 Marlin-9B 和基于 NVIDIA Dory 2.0-4B 的 Marlin-4B-Dory。README 写明 marlin-kv、Marlin-4B、Marlin-9B 为 <b>Apache-2.0</b>，Marlin-4B-Dory 沿用上游 <b>OpenMDW-1.1</b>；GitHub API 对仓库根许可识别为 <code>NOASSERTION</code>，因此不能笼统说整个仓库及所有模型都采用同一许可。</p>
+    <p>作者自报数字：官方评测表称 Marlin-4B 在 6 项考试均分 <b>66.0%</b>，在 Apple M4 Max 上解码约 <b>114.9 tok/s</b>，并在 4 GB 以下开放模型中领先；同一表格里，更大的 Gemma 4 12B 均分为 <b>78.0%</b>，Gemma 4 E4B（8B 总参数）为 <b>69.2%</b>，两者均高于 Marlin-4B。仓库提供评测代码与原始结果，但截至本轮均为作者自测口径，未见独立第三方复验。</p>
+    <p>社区反馈与成熟度：Hacker News 多位评论者质疑初始对比选用较旧模型、基准覆盖偏窄；作者随后在 README 补入 Gemma 4、Ministral 3、Devstral 2 等较新对手，结果显示 Marlin-4B 并非全面领先，优势主要是体积小、解码快。仓库 12 月 24 日才创建，属于很新的研究预览，适合想在小内存本地环境尝鲜新架构的开发者，不宜直接当成熟生产首选。本轮未下载权重或跑推理。</p>
+    <div class="links"><a class="ext-link" href="https://github.com/simeronAI/marlin" target="_blank" rel="noopener noreferrer">↗ GitHub：simeronAI/marlin</a><a class="ext-link" href="https://arxiv.org/abs/2612.39723" target="_blank" rel="noopener noreferrer">↗ 论文 arXiv:2612.39723</a><a class="ext-link" href="https://huggingface.co/SimeronAI/Marlin-4B" target="_blank" rel="noopener noreferrer">↗ Hugging Face：Marlin-4B</a><a class="ext-link" href="https://news.ycombinator.com/item?id=51105330" target="_blank" rel="noopener noreferrer">↗ Hacker News 讨论</a></div>
+    <div class="why"><b>怎么读</b>省内存和高速解码是亮点，但作者自己的基准表已列出均分更高的模型。先看自己的显存/内存上限与任务是否在这些窄评测覆盖范围内，再决定是否尝鲜；把它当研究预览，不是全能小模型。</div>
+  </article>
+  <article>
+    <h3>Kanti TTS 发布 Kanti Tiny：引擎、权重与英文词典共 259,878 字节，纯 C99 可在 CPU 与 ESP32 离线发声</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>GitHub kantiai/kanti-tts README、Kanti TTS 官网、Hugging Face kantiml/kanti-tiny（2026-12-29 至 30 核）；Hacker News Show HN 讨论（核验时 211 分、77 条评论）</span></div>
+    <p>项目与能力：Kanti TTS 开源 <b>Kanti Tiny</b>，Apache-2.0，定位是把神经语音合成塞进微控制器和浏览器。整包合计 <b>259,878 字节</b>（约 254 KiB），包含引擎代码 32,192 字节、语音权重 189,893 字节、英文发音数据 35,376 字节与查表数据 2,417 字节。它用纯 C99 编写，不需要 Python、ONNX Runtime 或外置模型文件，输出 24 kHz 单声道 PCM；可编译成 WebAssembly 在浏览器运行（官网示例限 160 字符），也有面向 ESP32 的固件。</p>
+    <p>性能与限制：README 写无需动态内存分配，官网列引擎约需 501,932 字节工作内存。实测 ESP32-C3 160 MHz 合成 “Hello, I am Kanti.” 用时 <b>9.96 秒</b>，语音本身 1.65 秒，约每 1 秒语音要算 6 秒，不适合连续长朗读。它<b>仅支持英文</b>；官方承认生僻词约五分之一读错、生僻姓名超过三分之一读错，可改写拼读修正。Kanti Tiny 的音质在官网标为 <b>Unrated</b>，尚未进入官方盲听听测；更大的 Kanti Small（约 5.4 MB）目前只有演示，权重尚未开放。</p>
+    <p>许可与数据边界：代码、权重和文档均为 Apache-2.0，可商用，但分发须随产品附带 <code>NOTICE</code> 与 <code>CMUDICT-LICENSE</code>，名称与标志不在许可内。README 说明训练音频约 11 小时，来自其专有数据集：先用 Ming-3.0-tts-0.5B 合成，再自行筛选与对齐；训练数据与训练代码未随仓库开放。Hacker News 评论称赞体积和完全离线能力，也质疑音质、非英语支持及数据透明度。本轮未下载编译或盲听。</p>
+    <div class="links"><a class="ext-link" href="https://kantiai.com/" target="_blank" rel="noopener noreferrer">↗ Kanti TTS 官网与在线演示</a><a class="ext-link" href="https://github.com/kantiai/kanti-tts" target="_blank" rel="noopener noreferrer">↗ GitHub：kantiai/kanti-tts</a><a class="ext-link" href="https://huggingface.co/kantiml/kanti-tiny" target="_blank" rel="noopener noreferrer">↗ Hugging Face：kanti-tiny</a><a class="ext-link" href="https://news.ycombinator.com/item?id=51104266" target="_blank" rel="noopener noreferrer">↗ Hacker News：Show HN</a></div>
+    <div class="why"><b>怎么读</b>适合嵌入式短提示、离线按键播报或实验；别把它当高质量通用 TTS 或中英双语引擎。它真正稀缺的是把引擎、权重和词典压到约 254 KiB，还能在微控制器本地发声。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">③</span><h2>AI Agent</h2></div>
+  <p class="hint">产品设计、记忆、长任务、工具调用、多 Agent 协作、电脑操控与研究报告；区分官方可用性与厂商自报成绩。</p>
+  <article>
+    <h3>OpenAI Codex Cloud 加入 iPhone/iPad 浏览器预览：可试操作界面，但编译、签名、安装仍需 Mac + Xcode</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>OpenAI Help Center《Using Codex Cloud》（页面接口更新时间 UTC 2026-12-28 18:30，北京时间 12-29 凌晨；12-30 早间复核）</span></div>
+    <p>新增能力：OpenAI 官方 Codex Cloud 帮助页确认，拥有 Codex Cloud 访问权限的 <b>ChatGPT Plus、Pro、Business</b> 用户，可以在浏览器中预览 iPhone 或 iPad App，不必先搭好 Xcode。在云任务里描述要构建的 App，让 Codex 显示预览，即可在浏览器里试控制界面，再把想改的地方告诉 Codex 继续改。想在手机上试，需要登录拥有该云环境的同一账号，并打开聊天中的私有链接。</p>
+    <p>边界与限制：官方写明预览只支持 iPhone 与 iPad App 开发，<b>不支持 Android 与 Apple Watch</b>；打开预览链接<b>不会安装 App</b>，要构建、签名并安装原生 App，仍需要一台装了 Xcode 的 Mac。页面同时提醒审查改动与测试结果后再使用工作成果。它缩短的是从描述到可试原型、改 UI 的反馈环，不是把 iOS 发布流程搬到云端。</p>
+    <p>怎么看：这是官方帮助文档而非第三方爆料，能力本身已核实；实际体验仍是分权限开放，普通 ChatGPT 免费账号不能用。不要读成「无需 Mac 即可上架 App」或「云里能跑完整 iOS 模拟器」；本轮未登录 Codex Cloud 实测预览效果。</p>
+    <div class="links"><a class="ext-link" href="https://help.openai.com/en/articles/20001545-using-codex-cloud" target="_blank" rel="noopener noreferrer">↗ OpenAI 官方帮助：Using Codex Cloud</a></div>
+    <div class="why"><b>怎么读</b>对做 iOS/iPad 原型的人是更顺的闭环：直接看界面、点按钮、继续改；但真机安装与上架仍要 Mac、Xcode 和签名。先确认账号档位与云权限，再把它用在原型和 UI 迭代。</div>
+  </article>
+  <article>
+    <h3>NVIDIA 开源 NOCA 实验工具包：OpenShell 沙箱里多角色 Agent 控制隔离 VM，自报 OSWorld 1.0 完全成功率 88.1%</h3>
+    <div class="src"><span class="tag t-one">单一来源</span><span>GitHub NVIDIA/NOCA、官方 README、arXiv:2612.29645（2026-12-29 至 30 核，核验时约 14,505 星、1,305 forks、12-29 仍更新）；Hacker News 讨论（核验时 29 分、1 条评论）与 Product Hunt 上板</span></div>
+    <p>项目是什么：NVIDIA 在 GitHub 开源 <b>NOCA（NVIDIA Open Computer Agent）</b>，项目代码为 Apache-2.0，定位是研究安全电脑操控的实验性工具包，覆盖桌面应用、浏览器与终端。Go CLI 用 Multipass 或通过 SSH 连接自有机器来准备隔离目标 VM，并创建 NVIDIA OpenShell 沙箱承载 Python Agent；Agent 通过 HTTPS 上的 VM 服务控制目标机，模型请求经 CLI 路由，模型供应商凭据留在沙箱外。</p>
+    <p>角色与安全控制：planner 提出步骤，executor 通过电脑、浏览器或终端工具执行，assessor 对照任务要求评估结果。规划与执行可配置不同的 OpenAI-compatible 端点，assessor 使用 planner 的配置；也支持 MCP 工具与直接控制器请求。运行中可设置工具审批、回复人工输入请求，并保留任务事件、动作与结果供审计。其研究重点是沙箱策略、凭据分离和审批如何约束 Agent 访问与操作。</p>
+    <p>成本与证据边界：仓库<b>不捆绑模型权重</b>，必须自备模型端点与凭证并承担费用，还要准备 VM 和 Multipass/SSH 环境，不是装上就能用的消费级助手。README 自报在 Claude Opus 5.5 配置下，OSWorld 1.0 完全成功 <b>88.1%</b>（含部分分 90.8%）、OSWorld 2.1 完全成功 <b>44.4%</b>（含部分分 83.0%），并链接公开运行记录；这属于 NVIDIA 在其配置下的自报结果，未见独立复验，Product Hunt 上板与 Hacker News 低讨论度也不等于充分社区验证。本轮未部署 VM 实测。</p>
+    <div class="links"><a class="ext-link" href="https://github.com/NVIDIA/NOCA" target="_blank" rel="noopener noreferrer">↗ GitHub：NVIDIA/NOCA</a><a class="ext-link" href="https://arxiv.org/abs/2612.29645" target="_blank" rel="noopener noreferrer">↗ 论文 arXiv:2612.29645</a><a class="ext-link" href="https://news.ycombinator.com/item?id=50986171" target="_blank" rel="noopener noreferrer">↗ Hacker News 讨论</a></div>
+    <div class="why"><b>怎么读</b>值得看的是把 Agent 关进沙箱、目标机隔离、供应商凭据不入沙箱、动作审批与审计这套安全工程框架；研究电脑操控可复现实验再上。要搭 VM、自付模型费用，普通用户不适合直接拿它当日常助手。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">④</span><h2>中国经济与化债</h2></div>
+  <p class="hint">按政策信号、数据、市场与外部逐层看；财政贴息与消费补贴要同新增化债额度分开判断。</p>
+  <article>
+    <h3>【政策信号】四类贷款贴息延续到 2027 年底：经办机构扩围、服务业支持范围放宽，中央另向融资担保基金注资 100 亿元</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>财政部《关于延续并优化实施财政金融协同促内需政策有关工作的通知》（财金〔2026〕165号，2026-12-29 发布）；新华社报道（2026-12-29）</span></div>
+    <p>延长与扩围：财政部会同国家发展改革委、工业和信息化部、商务部、中国人民银行、金融监管总局发布通知，把<b>中小微企业、设备更新、服务业经营主体、个人消费</b>四类贷款贴息政策统一延续实施至 <b>2027 年 12 月 31 日</b>，到期后可视情研究延长；通知自 2027 年 1 月 1 日起施行。经办机构扩围：开展相关信贷业务的银行均可办理中小微企业与服务业贴息；个人消费贴息经办机构扩大到银行、消费金融公司和汽车金融公司。</p>
+    <p>支持范围与流程：服务业贴息原支持餐饮住宿、健康、养老、托育、家政、文化娱乐、旅游、体育、数字、绿色、零售等 11 类消费领域，现把《生活性服务业统计分类（2019）》相关行业一并纳入，不含居民金融服务。居民在政策实施期内发生的符合条件消费可享最长 1 年贴息。中小微企业与服务业贴息要求经办银行完善规程并按月扣减，财政、行业管理等部门加强指导、<b>不再开展事前审核</b>；同时加强联合监督抽查，违规经办机构可被停止经办资格，经办机构对无确切证据证明失职或履职不到位者原则上尽职免责。</p>
+    <p>担保与政策含义：中央财政向国家融资担保基金<b>增加注资 100 亿元</b>，用于国家融资担保基金向省级担保机构注资，实施国家—省—市三级政府性融资担保的股权投资与业务联动，优先支持就业创业、风险补偿、扩规模、降费率成效较好的机构。整体是用财政贴息和担保资本金撬动银行信贷、降低居民与企业融资成本，属于扩内需和财政金融协同，不是新增隐性债务置换额度。</p>
+    <div class="links"><a class="ext-link" href="http://jrs.mof.gov.cn/zhengcefabu/phjr/202612/t20261229_4007619.htm" target="_blank" rel="noopener noreferrer">↗ 财政部：财金〔2026〕165号通知原文</a><a class="ext-link" href="https://www.news.cn/fortune/20261229/3de3f43e11664e658c6b130e7129e042/c.html" target="_blank" rel="noopener noreferrer">↗ 新华社报道</a></div>
+    <div class="why"><b>怎么读</b>政策利好的是合规贷款的成本与可得性，不是债务豁免或财政直接替借款人还本金；银行仍要做审贷和资金流向监控。看后续效果要看实际投放、贴息资金预算与违规追责，而不是只数政策品类。</div>
+  </article>
+  <article>
+    <h3>【政策信号/数据】2027 年“两新”继续：超长期特别国债支持，新能源乘用车报废、置换、新购分层补助，消费品资金央地 9:1 共担</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>国家发展改革委、财政部《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》（发改环资〔2026〕1897号）、答记者问及补助标准附件（2026-12-29）</span></div>
+    <p>资金安排：2027 年继续实施大规模设备更新和消费品以旧换新，安排<b>超长期特别国债</b>支持设备更新，并直接向地方安排资金支持消费品以旧换新。直接向地方安排的消费品换新资金总体按 <b>9:1</b> 央地共担，中央对东部、中部、西部承担比例分别为 <b>85%、90%、95%</b>；地方超出中央与地方配套额度的部分自行承担，中央不再负担。截至 <b>2027 年 12 月 31 日</b>未用完的中央下达消费品换新资金额度收回中央。</p>
+    <p>补贴标准与品类：官方补助标准附件对个人消费者换购、新购新能源乘用车及新能源皮卡分三档：报废符合条件的旧乘用车或皮卡并购买新能源乘用车或皮卡，按车价 <b>12%</b> 补助、上限 <b>2 万元</b>；置换更新按车价 <b>8%</b>、上限 <b>1.5 万元</b>；新购按车价 <b>6%</b>、上限 <b>1.3 万元</b>，具体旧车条件与地方执行细则以官方附件和各地公告为准。消费品换新聚焦新能源乘用车替代、家庭安全节能适老改造与家庭清洁机器人、北方地区取暖“煤改气”壁挂炉换新；设备更新强化住宅老旧电梯、老旧小区加梯、二次供水、城市管理运维车辆和生态环境监测等方向。</p>
+    <p>官方数据与财政纪律：答记者问称，2024 年、2025 年、2026 年前 11 个月，设备工器具购置投资分别同比增长 <b>15.7%、11.8%、8.5%</b>，装备制造业增加值分别增长 <b>7.7%、9.2%、10.2%</b>。通知同时要求严禁虚列、虚报、以拨代支，打击“先涨后补”与骗补套补。整体是扩内需和产业升级的财政安排，不是地方政府隐性债务置换工具。</p>
+    <div class="links"><a class="ext-link" href="https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261229_1410918.html" target="_blank" rel="noopener noreferrer">↗ 国家发展改革委：2027 年“两新”政策通知</a><a class="ext-link" href="https://www.ndrc.gov.cn/xxgk/jd/jd/202612/t20261229_1410922.html" target="_blank" rel="noopener noreferrer">↗ 官方答记者问</a><a class="ext-link" href="https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/P020261229649544948749.pdf" target="_blank" rel="noopener noreferrer">↗ 官方补助标准附件（PDF）</a></div>
+    <div class="why"><b>怎么读</b>买车或换家电的读者可以按官方档位估算，但别把上限当无条件到手金额；对市场观察者，关键是央地分担、地方超额自担和年底额度回收，说明政策既加力也更强调资金效率与纪律。</div>
+  </article>
+  <article>
+    <h3>【市场与外部】12 月 29 日利率债走强：10 年国债收益率约 1.512%，央行净回笼 1530 亿元并开展 7 天期操作衔接跨年</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>新华财经《债市日报：12月29日》、财联社 2026-12-29 报道（现券收益率引用 Wind 数据）</span></div>
+    <p>债券市场：12 月 29 日国债期货主力全线收涨，银行间利率债收益率多数下行、短端更强。财联社截至 16:30 的现券数据显示，10 年期国债活跃券 260016 下行 0.8bp 报 <b>1.512%</b>，30 年期国债活跃券 2600006 下行 1.2bp 报 <b>1.902%</b>，10 年期国开债活跃券 260205 下行 1.3bp 报 <b>1.597%</b>。新华财经发稿时口径为 10 年国债下行 0.75bp 报 1.5125%、30 年下行 1bp 报 1.904%、10 年国开下行 1bp 报 1.60%，两处差异来自发稿时点。</p>
+    <p>流动性操作：央行 12 月 29 日开展 <b>1030 亿元隔夜逆回购</b>（操作利率 1.25%）和 <b>2000 亿元 7 天期逆回购</b>；当日有 560 亿元隔夜和 4000 亿元 14 天期逆回购到期，全口径实现<b>净回笼 1530 亿元</b>。Shibor 短端多数上行，隔夜、7 天、14 天分别升 0.3、3.0、0.2 个基点；银行间回购定盘利率多数持平。信用债表现分化，中低评级与部分弱资质城投偏弱。</p>
+    <p>怎么读：单日公开市场净回笼不能直接当作货币政策转向收紧，7 天期投放与隔夜操作是在跨年节点衔接期限、满足机构需求；机构也提示跨年扰动下短端资金可能边际收敛。利率债走强、资金利率短端上行与信用分层同时出现，更值得关注的是流动性结构而非“降息化债”。截至 30 日早间没有新增化债额度或工具。</p>
+    <div class="links"><a class="ext-link" href="https://www.cnfin.com/yw-lb/detail/20261229/4515271_1.html" target="_blank" rel="noopener noreferrer">↗ 新华财经：12 月 29 日债市日报</a><a class="ext-link" href="https://www.cls.cn/detail/2575805" target="_blank" rel="noopener noreferrer">↗ 财联社：12 月 29 日债市收盘报道</a></div>
+    <div class="why"><b>怎么读</b>收益率下行反映的是跨年资金与机构配债行为，不等于新化债政策；净回笼也要和投放工具、到期结构及资金价格一起看。对普通读者，别把单日行情解释成“央行转向”或“要大规模放水”。</div>
+  </article>
+  <article>
+    <h3>【化债专栏小结】贷款贴息续期与 2027 年“两新”是扩内需，不是新增化债额度</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>财政部、国家发展改革委 2026-12-29 公开文件；截至 2026-12-30 早间公开信息核对</span></div>
+    <p>今日无新增进展：截至北京时间 12 月 30 日早间，官方公开信息中未见新增地方政府隐性债务置换额度、新化债工具或调整化债目标的新公告。此前已报道的财政与货币例行会议不再换日重报成今天的新增量。</p>
+    <p>为何不算化债：四类贷款贴息延续与扩围，是用财政资金分担合规贷款利息、降低居民和企业融资成本；2027 年“两新”以超长期特别国债撬动设备投资和消费。两者都扩大内需、涉及财政加力，但都不涉及置换存量隐性债务，也没有增加地方政府隐性债务限额；债券利率下行同样只是市场与流动性信号。</p>
+    <p>后续盯什么：一是既定化债和专项债安排的发行节奏与资金落地，二是融资平台退出后的经营现金流与经营性债务接续，三是拖欠企业账款清偿进度，四是新增隐性债务约束和违规追责是否执行。没有官方文件、预算或发行公告时，不使用“新增万亿化债”“政策确认”等说法。</p>
+    <div class="links"><a class="ext-link" href="http://jrs.mof.gov.cn/zhengcefabu/phjr/202612/t20261229_4007619.htm" target="_blank" rel="noopener noreferrer">↗ 财政部：财政金融协同促内需通知</a><a class="ext-link" href="https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261229_1410918.html" target="_blank" rel="noopener noreferrer">↗ 国家发展改革委：2027 年“两新”通知</a></div>
+    <div class="why"><b>怎么读</b>贴息、消费补贴、专项债和隐性债务置换是不同工具；对企业现金流和居民成本有帮助的政策，也要按实际工具归类。判断化债进展仍看额度、发行、平台现金流与拖欠账款，而不是把扩内需政策混为化债。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">⑤</span><h2>其他值得留的</h2></div>
+  <p class="hint">经济管理、商业科技与官方通报；安全事件只据公开披露，注明未证实边界。</p>
+  <article>
+    <h3>Google 披露 Gemini 独立测试环境遭入侵：两个已广泛提供模型版本的代码被复制，称无模型篡改或客户数据泄露</h3>
+    <div class="src"><span class="tag t-one">单一来源</span><span>Google Security Blog（2026-12-29）及 Hacker News 讨论（核验时约 1,471 分、742 条评论）</span></div>
+    <p>官方披露：Google 安全团队称，<b>2026 年 12 月 24 日至 25 日</b>，公司托管 Gemini 模型的独立云测试环境遭网络入侵。攻击者利用一项涉及员工凭证的漏洞，取得两个已广泛提供 AI 模型版本的代码副本：<b>Gemini 4 Hydrogen</b> 与 <b>Gemini 4 Carbon</b>。安全团队已阻断攻击者对测试环境的访问。</p>
+    <p>Google 的定性：公告称没有迹象显示发生模型篡改、内部人员参与，或客户、用户、训练数据被未经授权访问；也没有迹象显示攻击者触及包括未发布下一代模型在内的其他模型。Google 称产品和业务继续正常运行，正配合执法部门调查并识别攻击者，并提到业内存在多起访问、蒸馏或外渗 AI 模型代码的尝试。</p>
+    <p>核验边界：以上是 Google 的单方公告，外部无法独立检查其日志或确认攻击者身份、动机与全部外渗范围。博客只说取得“code”副本，未明确是源代码、权重还是其他代码；漏洞的技术细节也未披露。Hacker News 上大量评论猜测与模型权重有关，但猜测不能写成官方事实。</p>
+    <div class="links"><a class="ext-link" href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/" target="_blank" rel="noopener noreferrer">↗ Google 官方安全公告</a><a class="ext-link" href="https://news.ycombinator.com/item?id=51104011" target="_blank" rel="noopener noreferrer">↗ Hacker News 讨论</a></div>
+    <div class="why"><b>怎么读</b>值得记住的是 Google 亲口确认有模型代码从测试环境外渗，而不是社区对“权重被偷”的放大解读。对企业的直接提醒是审查员工凭证、测试环境隔离与最小权限；对读者，官方披露范围和独立核实要分开。</div>
+  </article>
+  <article>
+    <h3>glibc 本地提权漏洞 CVE-2026-136270：影响 2.2 至 2.44，12 月 8 日已修复、12 月 29 日公开研究细节</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Wakefield Research 研究说明（2026-12-29）、glibc 官方安全公告 GLIBC-SA-2026-0033 与修复提交（2026-12-08）</span></div>
+    <p>漏洞概况：安全团队 Wakefield Research 公开有 26 年历史的 glibc 本地提权漏洞 <b>CVE-2026-136270</b>，官方公告编号 GLIBC-SA-2026-0033，影响 glibc <b>2.2 至 2.44</b>，CVSS 评分 <b>7.8</b>。根因是在 setuid 等安全执行环境中，<code>OUTPUT_CHARSET</code> 未被列入敏感环境变量过滤名单，错误消息翻译时的字符集处理可导致越界写入，本地低权限用户可借此提升为 root。</p>
+    <p>触发条件：攻击者需要能控制本地环境变量并触发调用 glibc 的 setuid 程序，同时目标系统要具备相关翻译语言包及含 2020 年解析/终止改动或相应回移补丁的 glibc 版本。研究者在 Debian、Ubuntu、RHEL、Fedora、Amazon Linux、Arch 上复现；Alpine 等 musl 系统不适用，多数剥离翻译的容器和最简服务器通常不满足条件。此处不列利用步骤或代码。</p>
+    <p>修复与处置：glibc 团队与各发行版已于 <b>2026 年 12 月 8 日</b>发布修复，研究细节在 12 月 29 日公开。Debian、Ubuntu、RHEL 等用户应按各自发行版安全公告更新 glibc 及受影响的本地化包，并按公告建议重启相关服务或系统；只更新内核或只删语言包都不能替代安装官方修复。本轮未编写或运行利用代码。</p>
+    <div class="links"><a class="ext-link" href="https://wakefield.co/research/glibc-local-privilege-escalation" target="_blank" rel="noopener noreferrer">↗ Wakefield Research 研究说明（不含利用代码）</a><a class="ext-link" href="https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0033;hb=HEAD" target="_blank" rel="noopener noreferrer">↗ glibc 官方公告 GLIBC-SA-2026-0033</a></div>
+    <div class="why"><b>怎么读</b>这是本地提权，不是远程无条件拿下所有 Linux；真正风险取决于是否有 setuid 程序、语言包与未修版本。服务器、桌面和自定义容器都应检查并更新 glibc 安全包，别因“容器很小”就假定绝不会中招。</div>
+  </article>
+  <article>
+    <h3>【官方通报】伍浩涉嫌受贿案被公诉：检方指控非法收受财物数额特别巨大，曾任国家发改委秘书长、中科院科创中心主任</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>最高人民检察院 2026-12-29 消息；央视新闻、北京青年报（光明网转载）2026-12-29 报道</span></div>
+    <p>案件进展：据最高人民检察院 12 月 29 日消息，中国科学院科技创新发展中心原党委副书记、主任伍浩涉嫌受贿一案，由国家监察委员会调查终结并移送检察机关审查起诉。经最高检指定管辖，河南省人民检察院依法以涉嫌受贿罪对伍浩作出逮捕决定；河南省许昌市人民检察院已向许昌市中级人民法院提起公诉。</p>
+    <p>检方指控：检察机关指控，伍浩利用担任国家发展和改革委员会高技术产业司信息化处副处长、信息产业处处长、新兴产业一处处长，高技术产业司副司长、司长，国家发展改革委副秘书长、秘书长等职务上的便利及职权、地位形成的便利条件，为他人谋取利益，非法收受他人财物，<b>数额特别巨大</b>，依法应以受贿罪追究刑事责任。</p>
+    <p>程序状态：检察机关在审查起诉阶段已告知被告人诉讼权利、讯问并听取辩护人意见。目前这是检方提起公诉时的指控，未经法院判决，应坚持无罪推定；是否构成犯罪、具体金额与刑罚均待审判公开，不应把指控写成已定罪，也不要与近期其他受贿案混淆。</p>
+    <div class="links"><a class="ext-link" href="https://news.cctv.com/2026/12/29/ARTIXWWLwwJFh4q0uXJegJWz261229.shtml" target="_blank" rel="noopener noreferrer">↗ 央视新闻：河南检察机关依法对伍浩涉嫌受贿案提起公诉</a><a class="ext-link" href="https://m.gmw.cn/2026-12/29/content_1304599193.htm" target="_blank" rel="noopener noreferrer">↗ 北京青年报（光明网转载）详细报道</a></div>
+    <div class="why"><b>怎么读</b>官方通报勾勒出其从国家发改委高技术产业司到副秘书长、秘书长，再到中科院科创中心主任的任职轨迹与受贿指控；但现阶段只可确认案件进入公诉程序，定罪与量刑仍看法院最终裁判。</div>
+  </article>
+</section>
+
+<footer>
+  <p><b>来源</b>：官方与一手来源：GitHub simeronAI/marlin、README、arXiv:2612.39723 与 Hugging Face SimeronAI/Marlin-4B；Kanti TTS 官网与 GitHub kantiai/kanti-tts README、Hugging Face kantiml/kanti-tiny；OpenAI Help Center《Using Codex Cloud》官方文档；GitHub NVIDIA/NOCA、README、arXiv:2612.29645；财政部财金〔2026〕165号通知与新华社；国家发展改革委发改环资〔2026〕1897号通知、答记者问及补助标准附件；新华财经债市日报与财联社；Google Security Blog；Wakefield Research 研究说明与 glibc 官方公告 GLIBC-SA-2026-0033；央视新闻、北京青年报。Hacker News 讨论用于社区反馈、反证与热度口径。说明：本轮 X 只读巡检因浏览器工具参数传递故障未完成，未使用或编造任何 X 原帖链接；上述事实均以官方页面、GitHub、Hacker News 及公开报道核验。</p>
+  <p class="note">标签含义：<span class="tag t-ok">已核实</span> 官方或多源一致；<span class="tag t-one">单一来源</span> 只有一家或一位作者；<span class="tag t-unk">未独立核实</span> 仅为社交平台说法。本简报为公开信息整理，不构成投资建议。生成于 2026-12-30 08:05（北京时间）。</p>
+</footer>
+
+</div>
+</body>
+</html>

@@ -19,6 +19,30 @@ article h2{margin:6px 0}article p{margin:6px 0;color:var(--mut)}.warn{color:var(
 <h1>AI</h1>
 <p class="sub">收录核实过的 AI 产品与开源、AI Agent（产品设计、记忆、长任务、工具调用、多 Agent 协作、研究报告），以及已确认工具的简洁使用说明。完整免费策略与领取记录见<a href="../claimed/">已确认</a>。</p>
 
+<article><span class="tag">AI 开源 · 2026-12-30 · 离线 TTS · Apache-2.0 · 仅英文</span>
+<h2>Kanti TTS 开源 Kanti Tiny：引擎、权重和英文词典共 259,878 字节，可在 CPU 与 ESP32 本地发声</h2>
+<p>Kanti TTS 开源 <b>Kanti Tiny</b>，Apache-2.0，整包合计 259,878 字节（约 254 KiB），含引擎代码 32,192 字节、语音权重 189,893 字节、英文发音数据 35,376 字节与查表 2,417 字节。纯 C99、无需 Python 或外置模型文件，输出 24 kHz 单声道 PCM，可编译为 WebAssembly 在浏览器运行（官网示例限 160 字符），也可烧进 ESP32。核验时 GitHub 183★ / 13 forks。</p>
+<p class="warn"><b>性能与边界：</b>README 写无需动态分配，官网列引擎约需 501,932 字节工作内存。ESP32-C3 160 MHz 合成 “Hello, I am Kanti.” 用时 9.96 秒、语音本身 1.65 秒，约每 1 秒语音要算 6 秒，不适合连续长朗读。仅支持英文，官方称罕见词约 1/5、罕见姓名超过 1/3 读错；Kanti Tiny 音质官网标为 Unrated，尚未进入官方盲听听测；Kanti Small 5.4 MB 只有演示、权重尚未开放。训练音频约 11 小时，由团队用 Ming-3.0-tts-0.5B 合成后筛选对齐，训练数据与训练代码未随仓库开放。可商用但分发须附 NOTICE 与 CMUDICT-LICENSE。</p>
+<p><a href="https://kantiai.com/">官网与演示 →</a> · <a href="https://github.com/kantiai/kanti-tts">GitHub →</a> · <a href="https://huggingface.co/kantiml/kanti-tiny">Hugging Face →</a> · <a href="https://news.ycombinator.com/item?id=51104266">HN 讨论 →</a></p></article>
+
+<article><span class="tag">AI 开源 · 2026-12-30 · 循环 KV 记忆 · 研究预览 · 作者自报</span>
+<h2>Simeron 开源 Marlin-4B：2.6 GB、256K 上下文的循环 KV 记忆模型，作者自报六项均分 66.0%</h2>
+<p>Simeron Technologies 开源 <b>Marlin</b>（<code>marlin-kv</code>），公开 PyTorch 库、评测套件与开放权重，研究循环语言模型的参数免费循环 KV 记忆。Marlin-4B 从 Qwen3.5-4B 训练，支持 256K 上下文，4-bit <code>Q4_K_M</code> 约 2.6 GB；另有 5.3 GB 的 Marlin-9B 与基于 NVIDIA Dory 2.0-4B 的 Marlin-4B-Dory。README 写 marlin-kv、Marlin-4B、Marlin-9B 为 Apache-2.0，Dory 版沿用 OpenMDW-1.1，并非所有模型同一许可；核验时 GitHub 198★ / 4 forks，12-24 建库。</p>
+<p class="warn"><b>作者自报与反证：</b>官方评测表称 Marlin-4B 六项考试均分 66.0%，Apple M4 Max 上约 114.9 tok/s，在 4 GB 以下开放模型中领先；同一表格里 Gemma 4 12B 均分 78.0%、Gemma 4 E4B（8B）69.2%，都高于 Marlin-4B。Hacker News 多人质疑初始对比偏旧、基准覆盖窄，作者随后补入 Gemma 4、Ministral 3、Devstral 2 等较新结果；Marlin 的优势主要是小体积与解码速度，并非全面领先。全部成绩为作者自测，尚无独立复验，适合研究预览或小内存尝鲜，不宜直接当成熟生产首选。</p>
+<p><a href="https://github.com/simeronAI/marlin">GitHub →</a> · <a href="https://arxiv.org/abs/2612.39723">论文 →</a> · <a href="https://huggingface.co/SimeronAI/Marlin-4B">Hugging Face →</a> · <a href="https://news.ycombinator.com/item?id=51105330">HN 讨论 →</a></p></article>
+
+<article><span class="tag">AI Agent · 2026-12-29 · 官方文档 · 云端 App 预览</span>
+<h2>OpenAI Codex Cloud 支持 iPhone/iPad 浏览器预览：可试操作界面，但编译、签名、安装仍需 Mac + Xcode</h2>
+<p>OpenAI 官方 Codex Cloud 帮助页确认，拥有 Codex Cloud 权限的 <b>ChatGPT Plus、Pro、Business</b> 用户可在浏览器中预览 iPhone 或 iPad App，无需先设置 Xcode。在云任务中描述 App、让 Codex 显示预览，即可在浏览器里试控制界面并继续让 Codex 修改；想在手机上试，须用拥有该云环境的同一账号登录，并打开聊天里的私有链接。</p>
+<p class="warn"><b>边界：</b>官方写明只支持 iPhone 与 iPad App 开发，<b>不支持 Android 与 Apple Watch</b>；打开预览链接不会安装 App，要构建、签名并安装原生 App 仍需一台装有 Xcode 的 Mac。它缩短的是原型和 UI 反馈环，不是无需 Mac 就能上架或运行完整 iOS 模拟器。本轮未登录 Codex Cloud 实测。</p>
+<p><a href="https://help.openai.com/en/articles/20001545-using-codex-cloud">OpenAI 官方帮助文档 →</a></p></article>
+
+<article><span class="tag">AI Agent · 2026-12-29 · 电脑操控 · Apache-2.0 · 实验工具包</span>
+<h2>NVIDIA 开源 NOCA：OpenShell 沙箱里的多角色 Agent 操控隔离 VM，自报 OSWorld 1.0 完全成功率 88.1%</h2>
+<p>NVIDIA 开源 <b>NOCA（NVIDIA Open Computer Agent）</b>，项目代码 Apache-2.0，核验时 GitHub 约 14,505★ / 1,305 forks、12-29 仍更新。Go CLI 用 Multipass 或 SSH 准备目标 VM，Python Agent 跑在 NVIDIA OpenShell 沙箱内，通过 HTTPS 控制目标机桌面、浏览器和终端；planner 提步骤、executor 调工具执行、assessor 对照要求评估，可配置不同 OpenAI-compatible 模型端点、工具审批、人工输入和任务审计，模型供应商凭据不进入沙箱。</p>
+<p class="warn"><b>成本与证据边界：</b>仓库不捆绑模型权重，须自备模型端点与 Key 并承担费用，还要准备 VM 和 Multipass/SSH，定位是研究安全电脑操控的实验性工具包，不是消费级现成助手。README 自报 Claude Opus 5.5 配置下，OSWorld 1.0 完全成功 88.1%（含部分分 90.8%）、OSWorld 2.1 完全成功 44.4%（含部分分 83.0%），属厂商自报、未见独立复验；Hacker News 核验时仅 29 分、1 条评论，社区验证有限。</p>
+<p><a href="https://github.com/NVIDIA/NOCA">GitHub →</a> · <a href="https://arxiv.org/abs/2612.29645">论文 →</a> · <a href="https://news.ycombinator.com/item?id=50986171">HN 讨论 →</a></p></article>
+
 <article><span class="tag">AI Agent · 2026-12-29 下午 · 开源桌面 · 早期 0.1.x</span>
 <h2>OpenMausBot / MausBot v0.1.225：本地多机器人桌面，支持 Claude、Codex 与隔离电脑</h2>
 <p>OpenMausBot（也称 MausBot，旧名 OpenGrokBot）是独立的开源 Grok Bot 替代方案，与 xAI、Meta、OpenAI、Manus 无隶属关系。核验时 GitHub <b>33,508★、4,867 forks、448 个开放 issue</b>，2026-08-11 建库、12-29 仍活跃；主体 <b>Apache-2.0</b>，但单独的 <code>enterprise/</code> 目录采用另一份 source-available 许可。Electron 桌面把多个 bot 放在同一聊天应用，每个 bot 有自己的角色、模型、电脑与连接应用；本地 <code>127.0.0.1:8799</code> 的 harness 管理 Agent 进程，聊天记录、事件与密钥存放在 <code>~/.openmausbot</code>，上游可接本机已登录的 Claude/Codex CLI 或应用内置的 Grok Build SDK。</p>
