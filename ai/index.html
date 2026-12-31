@@ -19,6 +19,24 @@ article h2{margin:6px 0}article p{margin:6px 0;color:var(--mut)}.warn{color:var(
 <h1>AI</h1>
 <p class="sub">收录核实过的 AI 产品与开源、AI Agent（产品设计、记忆、长任务、工具调用、多 Agent 协作、研究报告），以及已确认工具的简洁使用说明。完整免费策略与领取记录见<a href="../claimed/">已确认</a>。</p>
 
+<article><span class="tag">AI Agent · 2026-12-31 下午 · 多 Agent 监控 · Apache-2.0 · Remote 收费</span>
+<h2>Agent HUD：本地免费的多 Agent 状态面板，集中看额度、Token 与会话，跨网络 Remote 收费</h2>
+<p>Agent HUD 是 Rust/Tauri 的本地 Agent 监控面板，GitHub 项目为 <b>Apache-2.0</b>，核验时约 2,411★、236 forks，最新正式版 <b>v0.7.25</b>（2026-12-30）。它可统一查看 Claude Code、Codex 等 <b>27 种 Agent</b> 的额度、Token、会话状态，支持 macOS、iPhone/Apple Watch、Android Beta 与 Chrome 扩展；同一局域网内用 iPhone 查看额度、Token 与会话免费。</p>
+<p class="warn"><b>费用与平台边界：</b>桌面 App 本地使用免费，本地核心以 Apache-2.0 开源；<b>Agent HUD Remote 是唯一付费功能</b>，用于跨网络同步、手机继续对话与批准，当前仅支持 Mac。美国 App Store 列价：1 台 Mac $9.99/月或 $99.99/年，2 台 $15.99/$159.99，3 台 $19.99/$199.99；每个 Apple 账号首次订阅免费一周。系统要求 macOS 14+；Windows 10/11 x64 与 Linux x86_64 仍是未签名 preview，Windows 目前只能同一局域网连手机，Linux 还不能连手机。官方称源码自建版不上传，正式发行版按隐私政策处理；本轮未安装或授权连接。</p>
+<p><a href="https://github.com/jazzenchen/agent-hud-open">GitHub →</a> · <a href="https://agenthud.app">官网 →</a> · <a href="https://agenthud.app/docs/en/">文档 →</a> · <a href="https://x.com/yyyole/status/2138453558316118340">X 原帖 →</a></p></article>
+
+<article><span class="tag">AI Agent · 2026-12-31 下午 · Muse 协作方法 · MIT · Markdown 文档包</span>
+<h2>Muse 自用指南：MIT 的 Markdown 方法与拓扑包，把单聊助手拆成 1 主聊、多个旁聊和定时任务</h2>
+<p>该项目为 <b>MIT</b>，核验时约 274★、54 forks，2026-12-13 建库、12-18 最后推送，最新 Release 为 v1.6.3；主体是 Markdown 文档与拓扑图，不是可执行软件。它把 Muse 组织为 <b>1 个主聊总管 + 5–8 个部门旁聊 + 2–4 个项目旁聊 + 10–20 个定时任务</b>，给出 13 步落地流程与 16 项机制，涵盖记忆分层、上下文压缩 5 次预警/8 次换新聊、证据式验收、加密复活备份与先审核后自升级。</p>
+<p class="warn"><b>边界：</b>作者只实测过 Muse，其他 Agent 未验证。README 的安装仍通过 <code>npx skills add erick-hj010/muse-self-guide</code> 拉取内容，安装前应审阅命令与脚本；另附 6 个可选技能包默认不装，其中涉及 VPN 自动订阅、临时邮箱、免费额度查询等，需逐个审代码、许可和合规性，不应把整套可选包当成已审核推荐。本轮未安装或运行。</p>
+<p><a href="https://github.com/erick-hj010/muse-self-guide">GitHub →</a> · <a href="https://github.com/erick-hj010/muse-self-guide/blob/main/README.md">README →</a> · <a href="https://github.com/erick-hj010/muse-self-guide/releases">Releases →</a> · <a href="https://x.com/Juzi6869/status/2138417096510116288">X 原帖 →</a></p></article>
+
+<article><span class="tag">AI Agent · 2026-12-31 下午 · 编程 Agent 工程流 · pstack MIT · 模型另计</span>
+<h2>pstack：Cursor 官方插件仓库里的 MIT 编程 Agent 工程流，60 个技能与 22 个 playbooks</h2>
+<p>2026-12-31 实读 GitHub API、README 与 LICENSE：<code>pstack</code> 位于 <b>cursor/plugins</b> 仓库，pstack 子目录自带 <b>MIT</b> 许可（Copyright 2026 Lauren Tan）；<code>pstack/skills</code> 下有 <b>60 个技能目录</b>，<code>poteto-mode/playbooks</code> 下有 <b>22 个 playbooks</b>。作者署名为 Lauren Tan（poteto），README 自述曾在 Meta、Netflix 任职并参与 React Compiler，现于 Cursor 工作。整个 cursor/plugins 仓库核验时约 33,461★、3,553 forks，这是集合仓库热度，不等于 pstack 单独热度。</p>
+<p class="warn"><b>安装、费用与证据：</b>Cursor 用 <code>/add-plugin pstack</code>；Claude Code 先 <code>/plugin marketplace add cursor/plugins</code>，再 <code>/plugin install pstack@cursor-plugins</code>，之后 <code>/setup-pstack</code> 选模型、<code>/poteto-mode</code> 选工程工作流。技能免费，但<b>底层模型仍按 Cursor/Claude 等订阅或 API 计费</b>，不含模型额度。README 的“少写、写得更可验证”是作者方法论，未由独立基准复验；X 流传的“月合并 PR 809→10,926、开发者 15→183、3127 PR/月”在仓库中无依据，未当成事实。cursor/plugins 根目录没有统一 license，不能把整个集合仓库都当成 MIT；多 Agent 技能可调用本地命令，启用前应检查具体技能与工具权限。本轮未安装或运行。</p>
+<p><a href="https://github.com/cursor/plugins/tree/main/pstack">GitHub pstack →</a> · <a href="https://github.com/cursor/plugins/blob/main/pstack/README.md">README →</a> · <a href="https://github.com/cursor/plugins/blob/main/pstack/LICENSE">MIT 许可 →</a> · <a href="https://x.com/Tanghulu188/status/2138226597555822817">X 原帖 1 →</a> · <a href="https://x.com/libhhv/status/2137916304212574469">X 原帖 2 →</a></p></article>
+
 <article><span class="tag">AI 产品 · 2026-12-31 · 图像生成与编辑 · 托管 API · 非开源</span>
 <h2>阿里发布 Qwen-Image-3.5：生图与编辑一体，10 张参考图、100+ 轮一致编辑、原生 RGBA 透明底</h2>
 <p>Qwen-Image-3.5 是统一的文生图、图生图与多轮编辑模型。官方文档写单次请求最多支持 <b>10 张参考图</b>，可混合人物、商品、背景和风格，支持区域选择、掩码与画笔标注，并称可在 <b>100 多轮</b>编辑中保持像素级一致，直接输出四通道 RGBA 透明底；文本渲染支持数十种语言，采用新的 agentic 架构。</p>
