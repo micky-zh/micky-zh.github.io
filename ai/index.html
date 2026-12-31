@@ -19,6 +19,24 @@ article h2{margin:6px 0}article p{margin:6px 0;color:var(--mut)}.warn{color:var(
 <h1>AI</h1>
 <p class="sub">收录核实过的 AI 产品与开源、AI Agent（产品设计、记忆、长任务、工具调用、多 Agent 协作、研究报告），以及已确认工具的简洁使用说明。完整免费策略与领取记录见<a href="../claimed/">已确认</a>。</p>
 
+<article><span class="tag">AI 产品 · 2026-12-31 · 图像生成与编辑 · 托管 API · 非开源</span>
+<h2>阿里发布 Qwen-Image-3.5：生图与编辑一体，10 张参考图、100+ 轮一致编辑、原生 RGBA 透明底</h2>
+<p>Qwen-Image-3.5 是统一的文生图、图生图与多轮编辑模型。官方文档写单次请求最多支持 <b>10 张参考图</b>，可混合人物、商品、背景和风格，支持区域选择、掩码与画笔标注，并称可在 <b>100 多轮</b>编辑中保持像素级一致，直接输出四通道 RGBA 透明底；文本渲染支持数十种语言，采用新的 agentic 架构。</p>
+<p class="warn"><b>价格与边界：</b>QwenCloud 国际部署按输入/输出图分别计费：1K 输入 $0.008/张、1K 输出 $0.012/张、2K 输出 $0.024/张，其他区域单价略有差异。本轮只在官方博客与文档看到 QwenCloud 托管 API，未见可下载权重或开源许可，不能当作开源或本地免费模型；更快、更准、保留未改区域更好属于厂商自报，未见独立复验。</p>
+<p><a href="https://qwen.ai/blog?id=qwen-image-3.5">Qwen 官方博客 →</a> · <a href="https://docs.qwencloud.com/models/qwen-image-3-5">模型文档与定价 →</a></p></article>
+
+<article><span class="tag">AI 工程 · 2026-12-31 · AMD MI350X · TLX 内核 · 官方自测</span>
+<h2>PyTorch、Meta、AMD 用 TLX 内核加速 Muse Spark Open：解码提速 19–61%，但显存占用翻倍</h2>
+<p>PyTorch 博客介绍用 Meta 的 TLX（硬件原生 Triton 扩展）为 <b>Muse Spark Open</b>（816B 总参数、每 token 激活约 42B 的 MXFP4 MoE）重写解码内核，在 8 张 AMD MI350X 上相对 SGLang 1.0.0 把每输出 token 时间降到原来的 19–61%。batch 1 从 9.34 ms 降到 3.59 ms（13 → 34 tokens/s/GPU），batch 64 从 25.38 ms 降到 20.47 ms（278 → 349 tokens/s/GPU）。</p>
+<p class="warn"><b>代价与证据：</b>加载时单卡权重占用从 <b>87.4 GB 升至 186.5 GB</b>，KV cache 池从 <b>19.2M 缩至 3.1M tokens</b>，长上下文部署需更多 GPU。官方称 GSM8K、AIME26、GPQA Diamond、MindCube、Video-MME 的配对差异 95% 区间均包含零，但这些均是厂商自测，未见独立复现；本轮未实跑。</p>
+<p><a href="https://pytorch.org/blog/faster-muse-spark-open-decoding-on-amd-mi350x-with-tlx-kernels/">PyTorch 官方博客 →</a></p></article>
+
+<article><span class="tag">AI 工具 · 2026-12-31 · Google 官方 · Apache-2.0 · Beta</span>
+<h2>Google 开源 gemini-api CLI：让 Codex、Claude Code 用一条命令调用 Gemini 生图、视频、音乐、TTS 与托管 Agent</h2>
+<p>Google 开源 <b>gemini-api</b> CLI，Apache-2.0，单一无状态 Go 二进制，覆盖 macOS、Linux、Windows 的 amd64/arm64。它为已有 shell 权限的编程 Agent 与 CI 提供 Gemini API 能力：图像、视频、音乐、单/双人语音与自定义音色、PDF/媒体/YouTube 分析、转录、结构化判断，以及 Deep Research 与沙箱 Agent；文件直接落盘、stdout 只返回路径，支持 --dry-run 与 JSON/TOON 输出。</p>
+<p class="warn"><b>费用与状态：</b>CLI 本身免费开源，但调用按 Gemini API 配额与账单计费；README 明确默认文本、分析、图像、视频和音乐模型需要<b>付费 API Key</b>，Free-tier 选项须按工作流文档配置，不等于无限免费。项目仍在 beta、版本间可能破坏兼容，且 Google 不接受外部 PR；本轮未配置 Key 或实际调用。</p>
+<p><a href="https://github.com/google-gemini/gemini-api-cli">GitHub →</a> · <a href="https://aistudio.google.com/docs/cli">官方文档 →</a> · <a href="https://github.com/google-gemini/gemini-api-cli/releases">Releases →</a></p></article>
+
 <article><span class="tag">AI 开源 · 2026-12-30 下午 · 无头浏览器 · Apache-2.0 · 独立引擎</span>
 <h2>Obscura：Rust + V8 的无头浏览器开源引擎，面向 Agent 与网页抓取并兼容 Playwright/Puppeteer CDP</h2>
 <p>Obscura 是 Apache-2.0 的独立无头浏览器引擎，用 Rust 写主体、V8 执行 JavaScript，不启动 Chromium 进程。核验时 GitHub <b>46,530★、3,814 forks、580 个开放 issue</b>，2026-04-13 建库、12-28 仍更新。它提供 CLI、MCP 和 Chrome DevTools Protocol 接口，已有 Playwright/Puppeteer 脚本可通过 CDP 连接，支持截图、录屏、导出 PDF、填表与多页并行抓取；官网还列出托管版 Obscura Cloud 候补名单。</p>
@@ -168,11 +186,11 @@ article h2{margin:6px 0}article p{margin:6px 0;color:var(--mut)}.warn{color:var(
 <p class="warn"><b>使用与费用：</b>Clash 是面向 iPhone、iPad、Mac 与 Apple TV 的规则型代理客户端，<code>ProjectClash/Clash-Client</code> 以 GPL-3.0 开源，约 702★、2026-12-18 仍有更新；正式版经 App Store 分发，本轮未见新增收费条款，实际价格以商品页为准。让 Agent 改规则可能接触订阅链接与网络凭据，先备份并限制权限，不要用来自动绕过安全控制。</p>
 <p><a href="https://x.com/ClashbyClash/status/2136695158183952602">X 官方公告 →</a> · <a href="https://www.clash.md/">官网 →</a> · <a href="https://github.com/ProjectClash/Clash-Client">GitHub →</a></p></article>
 
-<article><span class="tag">AI 产品 · 2026-12-26 · ChatGPT 与 Codex · 暂不开放 API</span>
+<article><span class="tag">AI 产品 · 2026-12-31 更新 · ChatGPT 与 Codex · 暂不开放 API</span>
 <h2>OpenAI 在 ChatGPT 与 Codex 上线声音生成（音效、环境声、器乐与语音）</h2>
-<p>帮助页确认可在对话中生成或叠加高保真立体声音频，包括写实音效、环境声、器乐与语音。ChatGPT 需切换到 Work 模式并使用较高推理档，Instant 不可用；目前面向 ChatGPT 付费档与 Codex 在网页和桌面端逐步开放，具体到账以账户显示为准。</p>
-<p class="warn"><b>使用与费用：</b>官方写明有使用额度限制但未公布次数；该功能不通过 API 提供，也没有单独定价页，按现有订阅规则使用。边界是不支持整首歌曲或歌词演唱、克隆声音或模仿在世艺人风格。</p>
-<p><a href="https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex">官方帮助 →</a> · <a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">发布说明 →</a> · <a href="https://deploymentsafety.openai.com/sound/safety-and-policy-evaluations">安全评估 →</a></p></article>
+<p>帮助页确认可在 ChatGPT 与 Codex 中生成并叠加高保真立体声音频，包括写实音效、环境声、器乐与语音。该能力面向所有付费 ChatGPT 档位，网页端与桌面端全球可用、符合条件者默认开启；ChatGPT 内需使用 Work 并开启更高推理，Instant 不可用，有额度限制。OpenAI 开发者博客还介绍 GPT-6.3 Astra 可按声音逐个写提示词、交给音频模型生成、再用音频理解试听并迭代——是目前最清楚的 Agent 音效工作流。</p>
+<p class="warn"><b>使用与边界：</b>该功能目前不通过 API 提供，无单独定价；不能上传音频作为参考、编辑已有音频或去除背景噪音，也不支持声音克隆。官方未公布具体额度次数，按现有付费订阅规则使用。</p>
+<p><a href="https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex">官方帮助 →</a> · <a href="https://developers.openai.com/blog/how-to-make-your-3d-worlds-sound-better">开发者博客 →</a></p></article>
 
 <article><span class="tag">AI 开源 · 2026-12-26 · MIT · 1M 上下文 · 560B MoE</span>
 <h2>inclusionAI Ling-3.3-flash（560B 总参数、每 token 激活 25B、文本图像视频输入）</h2>

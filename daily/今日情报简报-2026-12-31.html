@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>今日情报简报 · 2026-12-31</title>
+<style>
+  :root{
+    color-scheme:light;
+    --ink:#14171a; --ink2:#3d454e; --ink3:#6b7683;
+    --line:#e3e6ea; --bg:#fbfaf8; --card:#fff;
+    --accent:#b3341f; --accent2:#0f5c4a;
+    --ok:#0f6b45; --okbg:#e7f3ec;
+    --one:#8a5a00; --onebg:#fbf1dc;
+    --unk:#5b6472; --unkbg:#eceff3;
+    --media-bg:#f7f5f0;
+    --link-bg:#f3f8f6; --link-line:#d7e5e0; --link-hover:#e7f3ec;
+    --th-bg:#f5f3ef;
+    --warn-bg:#fff8f5; --warn-line:#f0d6cd;
+    --underline:#cfdad6;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{
+      color-scheme:dark;
+      --ink:#e8eaed; --ink2:#c3cbd3; --ink3:#8f9aa5;
+      --line:#2e363c; --bg:#111416; --card:#191e22;
+      --accent:#ff7a63; --accent2:#6ed3b7;
+      --ok:#74dba4; --okbg:#17382a;
+      --one:#f0c06b; --onebg:#3a2d16;
+      --unk:#b4bfcc; --unkbg:#29323b;
+      --media-bg:#111518;
+      --link-bg:#142a24; --link-line:#294940; --link-hover:#1c3a31;
+      --th-bg:#20262b;
+      --warn-bg:#281c19; --warn-line:#5b372e;
+      --underline:#36564d;
+    }
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    line-height:1.75; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:860px;margin:0 auto;padding:48px 24px 80px}
+  header{border-bottom:3px solid var(--ink);padding-bottom:22px;margin-bottom:12px}
+  .kicker{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);font-weight:700}
+  h1{font-family:Georgia,"Songti SC","Noto Serif SC",serif;font-size:42px;line-height:1.2;margin:10px 0 6px;letter-spacing:-.01em}
+  .sub{color:var(--ink3);font-size:14px;margin:0}
+  .meta{display:flex;flex-wrap:wrap;gap:18px;margin-top:16px;font-size:13px;color:var(--ink3)}
+  .meta b{color:var(--ink2);font-weight:600}
+
+  .cover{margin:24px 0 28px;background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+  .cover img{display:block;width:100%;max-height:380px;object-fit:cover}
+  .cover figcaption{padding:8px 14px;font-size:12.5px;color:var(--ink3);border-top:1px solid var(--line)}
+
+  .lede{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);padding:22px 24px;margin:28px 0 36px;border-radius:2px}
+  .lede h2{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 12px;font-family:inherit}
+  .lede ol{margin:0;padding-left:20px}
+  .lede li{margin:6px 0}
+
+  section{margin:44px 0 0}
+  .sec-head{display:flex;align-items:baseline;gap:12px;border-top:1px solid var(--line);padding-top:18px}
+  .num{font-family:Georgia,serif;font-size:13px;color:var(--accent);font-weight:700;letter-spacing:.08em}
+  h2{font-family:Georgia,"Songti SC","Noto Serif SC",serif;font-size:24px;margin:0;letter-spacing:-.01em}
+  .hint{font-size:12.5px;color:var(--ink3);margin:4px 0 0 34px}
+
+  article{background:var(--card);border:1px solid var(--line);border-radius:2px;padding:20px 22px;margin:16px 0}
+  article h3{font-size:18px;line-height:1.45;margin:0 0 6px;font-weight:700}
+  .src{font-size:12.5px;color:var(--ink3);margin-bottom:12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  article p{margin:8px 0;color:var(--ink2);font-size:15px}
+  .media{margin:14px 0 10px;border:1px solid var(--line);border-radius:4px;overflow:hidden;background:var(--media-bg)}
+  .media img{display:block;width:100%;max-height:360px;object-fit:cover}
+  .media figcaption{padding:6px 12px;font-size:12px;color:var(--ink3);border-top:1px solid var(--line);background:var(--card)}
+  .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  .ext-link{display:inline-flex;align-items:center;gap:4px;font-size:12.5px;font-weight:600;color:var(--accent2);background:var(--link-bg);border:1px solid var(--link-line);border-bottom:1px solid var(--link-line);padding:3px 10px;border-radius:999px;text-decoration:none}
+  .ext-link:hover{background:var(--link-hover);border-color:var(--accent2)}
+  .why{border-top:1px dashed var(--line);margin-top:12px;padding-top:10px;font-size:14px;color:var(--ink2)}
+  .why b{color:var(--accent2);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;margin-right:6px}
+
+  .tag{display:inline-block;font-size:11px;font-weight:700;padding:1px 7px;border-radius:3px;letter-spacing:.04em;white-space:nowrap}
+  .t-ok{color:var(--ok);background:var(--okbg)}
+  .t-one{color:var(--one);background:var(--onebg)}
+  .t-unk{color:var(--unk);background:var(--unkbg)}
+
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:640px){.grid{grid-template-columns:1fr}h1{font-size:32px}}
+  .mini{background:var(--card);border:1px solid var(--line);padding:16px 18px;border-radius:2px}
+  .mini h4{margin:0 0 6px;font-size:15px}
+  .mini p{margin:0;font-size:13.5px;color:var(--ink2);line-height:1.65}
+
+  table{width:100%;border-collapse:collapse;background:var(--card);font-size:14px;margin:8px 0 4px}
+  th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink3);background:var(--th-bg)}
+  td:first-child{white-space:nowrap;color:var(--ink2);font-weight:600}
+
+  ul.plain{padding-left:18px;margin:8px 0}
+  ul.plain li{margin:5px 0;color:var(--ink2);font-size:14.5px}
+
+  .warn{background:var(--warn-bg);border:1px solid var(--warn-line);border-left:4px solid var(--accent)}
+  .warn h3{font-size:16px}
+
+  .feed{font-size:14px;color:var(--ink2)}
+  .feed b{color:var(--ink)}
+
+  footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;font-size:12.5px;color:var(--ink3)}
+  footer a,article a{color:var(--accent2);text-decoration:none;border-bottom:1px solid var(--underline)}
+  .note{font-size:12.5px;color:var(--ink3);margin-top:10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="kicker">Daily Intelligence Brief</div>
+  <h1>今日情报简报</h1>
+  <p class="sub">免费薅羊毛 · AI产品与开源 · AI Agent · 中国经济与化债 · 其他值得留的</p>
+  <div class="meta">
+    <span><b>2026 年 12 月 31 日（周四）</b></span>
+    <span>北京时间 08:30 更新</span>
+    <span>13 条 · 约 19 分钟</span>
+  </div>
+</header>
+
+
+
+<div class="lede">
+  <h2>三句话</h2>
+  <ol>
+    <li>① 免费薅羊毛：Steel.dev 推出 Launch 档，月费 $0、一次性赠送 $30 credits，到账后 90 天有效、免绑卡，含 10 个并发浏览器会话；credits 可抵扣浏览器小时、代理流量、验证码与 /scrape，按官方单价全用在浏览器小时约合 300 小时，但不是固定 300 小时套餐，代理、验证码和 Stealth Browser 需验证并至少充值 $10。② AI 产品与开源：阿里发布 Qwen-Image-3.5，支持文生图、图生图、10 张参考图、100 多轮一致编辑和原生 RGBA 透明底，QwenCloud 国际部署 1K 输入 $0.008/张、1K 输出 $0.012/张、2K 输出 $0.024/张，本轮仅见托管 API、未见开放权重；PyTorch、Meta、AMD 用 TLX 内核把 Muse Spark Open 在 8×MI350X 上的解码提速 19–61%，代价是单卡加载权重从 87.4 GB 升到 186.5 GB、KV 池从 19.2M 缩到 3.1M tokens；Google 开源 Apache-2.0 的 gemini-api CLI，单一 Go 二进制让 Codex、Claude Code 等调用 Gemini 生图、视频、音乐、TTS 与托管 Agent，但默认模型需付费 API Key、CLI 仍在 beta。</li>
+    <li>③ AI Agent：OpenAI 在 ChatGPT 与 Codex 上线文本生成音效、环境声、器乐和语音，所有付费 ChatGPT 档位全球可用、默认开启；ChatGPT 内需用 Work 并开启更高推理，Instant 不可用，暂不开放 API，也不支持上传参考音频、编辑已有音频、去噪或声音克隆。</li>
+    <li>④ 中国经济与化债：发改委下达 2027 年第一批超长期特别国债资金，约 490 亿元支持约 2500 个设备更新项目、400 亿元支持消费品以旧换新；外汇局公布 9 月末全口径外债余额 17.3301 万亿元、等值 2.5731 万亿美元，较 6 月末增 749 亿美元、短期占 60%，11 月货物和服务贸易顺差 7062 亿元、等值 1052 亿美元；美联储 12 月会议纪要显示全员支持加息 25 个基点至 4.00–4.25%，多数认为通胀风险偏上行，点阵图 2027 年利率中位数 4.6%；审计署整改报告披露融资平台“假退出”和违规新增隐性债务，4 县 7 家平台退出后仍有 21.47 亿元未化解，未见新增置换额度。⑤ 其他：加州 AB 1609 明年 1 月 1 日生效，大型企业须在现有客服渠道提供转人工路径并披露聊天机器人；Ladybird 发布原生 Windows alpha 2026.53.0，仅支持 x64；Withings 撤回限制替代 Android 系统的改动，27.01 版 1 月 4 日恢复访问；NYT 报道 SpaceX 用 Anthropic 模型改进 Grok，Musk 公开反驳并称已恢复访问，双方各执一词。</li>
+  </ol>
+</div>
+
+<section>
+  <div class="sec-head"><span class="num">①</span><h2>免费薅羊毛</h2></div>
+  <p class="hint">只收近 7 天新增、官网可核实并写清费用、续费、绑卡与到期日的候选；没有新的可靠项目就不硬凑，也不重复旧条目。</p>
+  <article>
+    <h3>Steel.dev Launch 免费档：一次性 $30 浏览器自动化 credit、90 天有效、免绑卡，含 10 个并发会话</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Steel 官方文档 Pricing、Limits 与 FAQ（2026-12-31 核）；X 原帖 @fzc8848848（2026-12-30，自称刚实测到账）</span></div>
+    <p>项目与额度：Steel 是面向 AI Agent 的云端浏览器基础设施，提供无头浏览器会话与 /scrape 等接口。官方定价页列出 Launch 计划：月费 $0 + 用量计费，赠送<b>一次性 $30 credits</b>，自到账起 <b>90 天内有效</b>；官方写明不需要信用卡。每个组织最多 <b>10 个并发浏览器会话</b>、每分钟 60 次会话创建。credits 可抵扣浏览器小时、代理流量、验证码和 /scrape 调用，不是只能用于其中一项。</p>
+    <p>费用与限制：按官方单价 $0.10/浏览器小时、$10/GB 代理流量、$3/千次验证码、$5/千次 /scrape，把 $30 全用在浏览器小时约等于 <b>300 小时</b>，但这只是单一计费项的换算，不是固定赠送的 300 小时包。余额归零后官方会拒绝新会话，直到另行充值；自动充值需自己开启，<b>不是默认自动续费</b>。Scale 档为 $250/月并含每月 $100 credits，Enterprise 按合同。普通浏览器无需额外验证；代理、验证码和 Stealth Browser 需验证账号并至少加 <b>$10 付费 credits</b>，加后的余额仍按量消费。</p>
+    <p>边界：$30 是一次性额度，90 天到期后不会每月续给；Launch 计划本身未公布结束日，官方未承诺长期免费，未来价格与条款可调整。X 原帖作者称“刚实测到账”，本轮只核到官方条款，未注册或确认到账。</p>
+    <div class="links"><a class="ext-link" href="https://steel.dev/docs/platform/pricing" target="_blank" rel="noopener noreferrer">↗ Steel 官方定价文档</a><a class="ext-link" href="https://steel.dev/pricing" target="_blank" rel="noopener noreferrer">↗ 官方定价页</a><a class="ext-link" href="https://steel.dev/faq" target="_blank" rel="noopener noreferrer">↗ 官方 FAQ</a><a class="ext-link" href="https://x.com/fzc8848848/status/2138299326547845153" target="_blank" rel="noopener noreferrer">↗ X 原帖</a></div>
+    <div class="why"><b>怎么读</b>适合短期测试 Agent 自动化、抓取或截图流程；先确认 90 天到期时间和 $10 验证门槛，不要把一次性 $30 当作永久免费额度。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">②</span><h2>AI产品与开源</h2></div>
+  <p class="hint">先看项目解决什么问题，再看许可、代码、活跃度与限制；作者自报成绩和社区反证分开写。</p>
+  <article>
+    <h3>阿里发布 Qwen-Image-3.5：生图与编辑一体，支持 10 张参考图、100+ 轮一致编辑和 RGBA 透明底</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Qwen 官方博客《Qwen-Image-3.5正式发布：生编一体，百轮如初》、QwenCloud 模型文档与定价（2026-12-30 发布，12-31 核）</span></div>
+    <p>能力：Qwen-Image-3.5 是统一的图像生成与编辑模型，覆盖文生图、图生图和多轮连续编辑。官方文档列明单次请求最多支持 <b>10 张参考图</b>，可混合人物、商品、背景与风格参考，支持区域选择、掩码和画笔标注；官方称可在 <b>100 多轮</b>迭代编辑中保持像素级一致性，并直接输出四通道 <b>RGBA 透明底</b>，适合商品图、Logo、图标和 sprite sheet，省去抠图步骤。文本渲染支持数十种语言，模型采用新的 agentic 架构增强知识能力。</p>
+    <p>价格与获取：QwenCloud 国际部署按输入、输出图分别计费，<b>1K 输入 $0.008/张、1K 输出 $0.012/张、2K 输出 $0.024/张</b>，其他部署区单价略有差异。本轮在官方博客与文档只看到 QwenCloud 托管 API，未见可下载权重或开源许可，因此不能把它当成开源或本地免费模型。官方宣称的更快、指令理解更准、保留未改区域更好属于厂商自报，未见独立复验。</p>
+    <div class="links"><a class="ext-link" href="https://qwen.ai/blog?id=qwen-image-3.5" target="_blank" rel="noopener noreferrer">↗ Qwen 官方博客</a><a class="ext-link" href="https://docs.qwencloud.com/models/qwen-image-3-5" target="_blank" rel="noopener noreferrer">↗ QwenCloud 模型文档与定价</a></div>
+    <div class="why"><b>怎么读</b>电商修图、海报迭代和透明素材是直接场景；但它是付费托管 API，先小图小批量验证编辑一致性与账单，再考虑进生产。</div>
+  </article>
+  <article>
+    <h3>PyTorch、Meta、AMD 用 TLX 内核加速 Muse Spark Open 解码：吞吐最高约 2.6 倍，但显存换速度</h3>
+    <div class="src"><span class="tag t-one">单一来源</span><span>PyTorch 官方博客（2026-12-30），Muse Spark Open 在 8×AMD MI350X（TP8/EP8）上的官方自测，未见独立复验</span></div>
+    <p>做了什么：PyTorch 博客介绍用 Meta 的 TLX（硬件原生 Triton 扩展）编写内核，替换 Muse Spark Open 在 AMD MI350X 上原本由 AITER、FlyDSL、PyTorch 与 SGLang Triton 提供的解码内核，通过算子融合与 tensor-parallel expert 实现加速。测试对象是 816B 总参数、每 token 约激活 42B 的 MXFP4 MoE 模型，跑在 8 张 MI350X 上，基线为原版 SGLang 1.0.0。</p>
+    <p>成绩：batch size 1 到 64 时，每输出 token 时间（TPOT）下降 <b>19–61%</b>；batch 1 从 9.34 ms 降到 3.59 ms，单 GPU 吞吐 13 → 34 tokens/s；batch 64 从 25.38 ms 降到 20.47 ms，吞吐 278 → 349 tokens/s。官方在 GSM8K、AIME26、GPQA Diamond、MindCube、Video-MME 上报告所有配对差异的 95% 区间都包含 0，例如 GSM8K 为 97.80% 对 97.73%，即在所测数据集上未检测到统计显著的精度回归。</p>
+    <p>代价与边界：为了让内核常驻，加载时每卡权重占用由 <b>87.4 GB 升至 186.5 GB</b>，KV cache 池从 <b>19.2M tokens 缩到 3.1M tokens</b>；吞吐提升是以更大的显存占用和更短的可用上下文容量换来的，长上下文部署可能需要更多 GPU。数据全部来自官方自测，未见第三方在相同配置复现；本轮未复算或实跑。</p>
+    <div class="links"><a class="ext-link" href="https://pytorch.org/blog/faster-muse-spark-open-decoding-on-amd-mi350x-with-tlx-kernels/" target="_blank" rel="noopener noreferrer">↗ PyTorch 官方博客</a></div>
+    <div class="why"><b>怎么读</b>关注 AMD 推理性能的人可研究其融合与 tensor-parallel 做法；真正上线前先算清 186.5 GB/卡和 KV 池缩水能否承受长上下文需求。</div>
+  </article>
+  <article>
+    <h3>Google 开源 gemini-api CLI：给 Codex、Claude Code 一个命令调用 Gemini 生图、视频、音乐、TTS 与研究 Agent</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>GitHub google-gemini/gemini-api-cli README 与 Apache-2.0 许可、官方 AI Studio CLI 文档（2026-12-31 核，核验时约 6,092★）</span></div>
+    <p>是什么：Google 开源 gemini-api CLI，Apache-2.0，单一无状态 Go 二进制，支持 macOS、Linux、Windows 的 amd64 与 arm64。它不替代交互式编程 Agent，而是给已有 shell 权限的 Codex、Claude Code、Cursor、Antigravity 或 CI 提供 Gemini API 能力：生成、编辑、抠图、放大图像，生成视频与音乐，单人或双人 TTS 与自定义音色，分析 PDF、媒体和公开 YouTube 链接，转录音频视频，做结构化判断，以及运行 Deep Research 和沙箱 Agent。</p>
+    <p>工程与费用：命令把文件直接写到磁盘、只在 stdout 返回路径，避免把 base64 塞进 Agent 上下文；支持 --dry-run 预检、JSON/TOON 输出、退出码和无交互模式。工具本身开源免费，但调用仍消耗 Gemini API 配额：README 明确默认的文本、分析、图像、视频和音乐模型需要<b>付费 API Key</b>，Free-tier 选项需按工作流文档自行配置，不代表无限免费。CLI 仍在 beta、版本间可能破坏兼容；Google 明确不接受外部 PR。本轮未设置 Key 或实际调用。</p>
+    <div class="links"><a class="ext-link" href="https://github.com/google-gemini/gemini-api-cli" target="_blank" rel="noopener noreferrer">↗ GitHub 仓库</a><a class="ext-link" href="https://aistudio.google.com/docs/cli" target="_blank" rel="noopener noreferrer">↗ Google AI Studio CLI 文档</a><a class="ext-link" href="https://github.com/google-gemini/gemini-api-cli/releases" target="_blank" rel="noopener noreferrer">↗ Releases</a></div>
+    <div class="why"><b>怎么读</b>对已有编程 Agent 的团队，它补的是多模态产出和研究 Agent 的现成命令接口；注意默认模型要付费 Key，适合已有 Gemini API 预算的流程。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">③</span><h2>AI Agent</h2></div>
+  <p class="hint">产品设计、记忆、长任务、工具调用、多 Agent 协作与研究报告；区分官方可用性、自报成绩与限制。</p>
+  <article>
+    <h3>OpenAI 在 ChatGPT 与 Codex 上线音效生成：文本生成环境声、音乐和语音，付费档可用、暂不进 API</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>OpenAI Help Center《Generating sound in ChatGPT and Codex》（2026-12-31 核）；OpenAI 开发者博客《How to make your 3D worlds sound better》（2026-12-30）</span></div>
+    <p>能力与可用性：用户可在 ChatGPT 或 Codex 里用文字描述想要的声音、何时播放以及如何调整，生成并叠加高保真立体声音效、环境声、器乐与语音，用于视频、动画、游戏和 3D 场景。该能力面向<b>所有付费 ChatGPT 档位</b>，网页端与桌面端全球可用，符合条件者默认开启；在 ChatGPT 中需使用 Work 并开启更高推理，<b>Instant 不支持</b>，且有使用额度限制。官方明确该能力目前<b>不对 API 开放</b>。</p>
+    <p>Agent 工作流：OpenAI 博客介绍 GPT-6.3 Astra 可以为每个声音分别写提示词，交给新的音频模型生成高保真立体声片段，再用音频理解能力试听，并依据听到的效果修改提示词、反复生成比较。它把“写提示词 → 生成 → 试听 → 再修”做成 Agent 循环，而不是一次性文本转音频。</p>
+    <p>限制：只支持从文字生成新音频，<b>不能上传音频做参考、编辑已有音频或去除背景噪音</b>；可生成合成对白和旁白，但明确不支持声音克隆。本轮未登录 ChatGPT 或 Codex 实测生成效果与额度消耗。</p>
+    <div class="links"><a class="ext-link" href="https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex" target="_blank" rel="noopener noreferrer">↗ OpenAI 官方帮助文档</a><a class="ext-link" href="https://developers.openai.com/blog/how-to-make-your-3d-worlds-sound-better" target="_blank" rel="noopener noreferrer">↗ OpenAI 开发者博客</a></div>
+    <div class="why"><b>怎么读</b>对做游戏、动画和 3D 场景的人是低门槛草案工具；但它不是音频编辑、降噪或声音克隆工具，先确认账号档位与推理模式。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">④</span><h2>中国经济与化债</h2></div>
+  <p class="hint">按政策信号、数据、市场与外部逐层看；财政支出与新增化债额度分开判断。</p>
+  <article>
+    <h3>【政策信号】发改委下达 2027 年第一批“两新”资金：约 490 亿元支持设备更新，400 亿元支持以旧换新</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>国家发展改革委《2027年第一批设备更新项目清单和消费品以旧换新资金已经下达》（2026-12-30）</span></div>
+    <p>资金安排：国家发展改革委会同有关部门下达 2027 年第一批超长期特别国债资金。其中安排<b>约 490 亿元</b>支持设备更新项目清单，覆盖住宅老旧电梯、工业、交通运输、教育、医疗、检验检测等领域<b>约 2500 个项目</b>；另下达第一批 <b>400 亿元</b>超长期特别国债支持消费品以旧换新，要求地方抓紧启动 2027 年政策，对接元旦、春节消费需求。</p>
+    <p>政策口径：发改委要求强化统筹推进和跟踪调度，加强项目和资金监管，加快设备更新项目建设，合理把握以旧换新节奏，均衡有序使用中央资金。这是既定的 2027 年“两新”资金提前下达，属于扩内需财政支出，<b>不是新增地方政府隐性债务置换额度</b>。</p>
+    <div class="links"><a class="ext-link" href="https://www.ndrc.gov.cn/fggz/202612/t20261230_1410936.html" target="_blank" rel="noopener noreferrer">↗ 发改委：2027 年第一批资金下达</a><a class="ext-link" href="https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261229_1410918.html" target="_blank" rel="noopener noreferrer">↗ 2027 年“两新”政策通知（12-29）</a></div>
+    <div class="why"><b>怎么读</b>资金在元旦春节前提前下达，稳消费和项目开工意图明确；但这是预算内特别国债支出，不应读成给融资平台兜底或新增化债额度。</div>
+  </article>
+  <article>
+    <h3>【数据】9 月末全口径外债 2.5731 万亿美元，较 6 月末增 3%；11 月货物和服务贸易顺差 7062 亿元</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>国家外汇管理局（2026-12-30）：2026 年 9 月末中国全口径外债数据、答记者问、2026 年 11 月国际收支货物和服务贸易数据</span></div>
+    <p>外债：截至 2026 年 9 月末，全口径（含本外币）外债余额 <b>173301 亿元人民币（等值 25731 亿美元）</b>，不含港澳台对外负债，较 6 月末增加 <b>749 亿美元、增幅 3%</b>。其中短期外债 104522 亿元、等值 15519 亿美元，占 <b>60%</b>；中长期外债 68779 亿元、等值 10212 亿美元，占 40%；广义政府外债 25741 亿元、等值 3822 亿美元，占 15%。外汇局答记者问称，增长主要受跨境贸易活跃等因素影响，企业贸易信贷与预付款有所增加；本币外债占 56%。</p>
+    <p>贸易：2026 年 11 月国际收支货物和服务贸易进出口规模 <b>56741 亿元</b>，其中出口 31901 亿元、进口 24840 亿元，顺差 <b>7062 亿元</b>；按美元计出口 4752 亿美元、进口 3700 亿美元、顺差 1052 亿美元。分项看货物贸易顺差 8276 亿元，服务贸易逆差 1215 亿元。</p>
+    <p>辨边界：这是对外负债与国际贸易流量数据，不是地方政府隐性债务统计，也不能把外债规模上升直接等同于地方债风险。</p>
+    <div class="links"><a class="ext-link" href="https://www.safe.gov.cn/safe/2026/1230/28306.html" target="_blank" rel="noopener noreferrer">↗ 外汇局：9 月末全口径外债数据</a><a class="ext-link" href="https://www.safe.gov.cn/safe/2026/1230/28308.html" target="_blank" rel="noopener noreferrer">↗ 外汇局：外债答记者问</a><a class="ext-link" href="https://www.safe.gov.cn/safe/2026/1230/28313.html" target="_blank" rel="noopener noreferrer">↗ 外汇局：11 月货物和服务贸易数据</a></div>
+    <div class="why"><b>怎么读</b>外债规模微升、期限结构稳定，短期占六成但贸易相关占比较高；11 月货物顺差仍强、服务逆差延续，是观察跨境资金与汇率压力的高频线索。</div>
+  </article>
+  <article>
+    <h3>【市场与外部】美联储 12 月会议纪要：全员支持加息 25 个基点至 4.00–4.25%，通胀风险偏上行</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>美联储 FOMC 2026-12-08/09 会议纪要（2026-12-30 公布）与经济预测摘要（SEP）</span></div>
+    <p>会议内容：12 月 30 日公布的美联储 12 月 8–9 日会议纪要显示，<b>所有与会者都支持</b>将联邦基金利率目标区间上调 25 个基点至 <b>4.00–4.25%</b>，以帮助通胀及时回到 2% 目标。多数与会者认为，在基准情景下进一步加息可能是合适的；有少数（a couple）认为本次会议加息 50 个基点也有道理，但仍决定加息 25 个基点。</p>
+    <p>预测与风险：12 月 SEP 中位数显示，2026 年 PCE 通胀 3.7%、2027 年 2.4%、2028 年 2.2%；联邦基金利率中位数 2026 年 4.1%、<b>2027 年 4.6%</b>（9 月预测为 4.1%）。多数与会者认为通胀风险偏向上行，纪要提到关税、能源、地缘政治和数据中心建设等上行风险。</p>
+    <p>时间与影响：这是 12 月 30 日公开的会议纪要，描述的是 12 月 8–9 日的决定，<b>并非 12 月 30 日新增加息</b>。对国内债市和汇率而言，它意味着海外高利率维持更久、美元利率回落路径偏慢，但纪要本身不改变中国国内货币政策框架。</p>
+    <div class="links"><a class="ext-link" href="https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm" target="_blank" rel="noopener noreferrer">↗ 美联储 12 月会议纪要</a><a class="ext-link" href="https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm" target="_blank" rel="noopener noreferrer">↗ 美联储 12 月经济预测摘要</a></div>
+    <div class="why"><b>怎么读</b>关注“更高更久”而非单次决议：2027 年中位数利率上调至 4.6% 且通胀风险偏上行，外部约束仍在；对国内资产，重点是中美利差和汇率弹性。</div>
+  </article>
+  <article>
+    <h3>【化债专栏小结】审计整改披露融资平台“假退出”与违规新增隐性债务：6 县 9 家平台退出不实，4 县 7 家退出后仍欠 21.47 亿元</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>审计署《关于2025年度中央预算执行和其他财政收支审计查出问题整改情况的报告》（2026-12-29 公开）及相关答记者问（2026-12-31 核）</span></div>
+    <p>审计查出什么：报告称财政部开展融资平台退出“回头看”。50 个审计县共撤销融资平台 142 家，但其中 <b>6 县有 9 家平台退出不规范</b>；2 县 2 家平台违规举借新贷款或挪用专项债“偿还”隐性债务 1.49 亿元；<b>4 县 7 家平台</b>在退出时仍有违规新增隐性债务 <b>21.47 亿元</b>未化解。另有 15 县通过所属国企绕道举债新增隐性债务 41.97 亿元；4 省在 2023—2025 年违规使用国企贷款或直接删除等方式减少债务余额 66.82 亿元，实际化债金额 56.87 亿元。</p>
+    <p>整改情况：6 县安排财政资金 <b>22.53 亿元</b>偿还 8 家融资平台隐性债务，5 家隐性债务已清零，4 名责任人被追责；15 县安排财政资金 21.33 亿元偿还绕道国企违规新增隐性债务，18 名责任人被追责。审计署建议加快融资平台改革转型和退出，妥善化解存量隐性债务，强化新增隐性债务监管；央行提出加强融资平台退出备案审核，对新增隐性债务“零容忍”。</p>
+    <p>市场含义：上述披露属于 2025 年度审计整改结果，核心是指向“假退出、假化债、违规新增”并追责，应理解为化债监管收紧和存量整改推进；<b>本轮未见新增置换额度、特殊再融资债或调整化债目标</b>，不能把它当成增量刺激政策。</p>
+    <div class="links"><a class="ext-link" href="https://www.audit.gov.cn/n5/n26/c10842541/part/10842562.pdf" target="_blank" rel="noopener noreferrer">↗ 审计署整改报告 PDF</a><a class="ext-link" href="https://www.audit.gov.cn/n5/n26/c10842421/content.html" target="_blank" rel="noopener noreferrer">↗ 审计署答记者问</a></div>
+    <div class="why"><b>怎么读</b>对城投债与银行风险判断，关键不是听平台宣布“退出”，而是看退出时隐性债务是否真正清零、存量是否由财政或经营性收入真实化解；审计整改说明监管正在补这一漏洞。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">⑤</span><h2>其他值得留的</h2></div>
+  <p class="hint">经济管理、商业科技与官方通报；安全与争议事件注明未证实边界。</p>
+  <article>
+    <h3>加州 AB 1609 明年 1 月 1 日生效：大型企业须给现有客服渠道提供转人工路径并披露聊天机器人</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>加州立法机关 AB 1609（Right to Human Customer Service Act）法案页与状态页、议员办公室新闻稿（2026-09-29）</span></div>
+    <p>要求：AB 1609 要求服务加州消费者的大型企业在正常营业时间为现有客服渠道提供转人工的简便路径，并善意努力在消费者提出请求后 <b>15 分钟内</b>接通人工；无法接通时应安排预约。企业还必须披露消费者正在与 AI 或聊天机器人而非人工对话，大型企业需显著提供客服联系方式。</p>
+    <p>边界：法案不要求企业新建原本没有的客服渠道；邮件、网页表单和语音留言等不必满足 15 分钟接通时限。公用事业、医院医疗通信、消费者征信机构和 B2B 专线等有豁免，由公共检察官执行，未设私人诉权。具体条文以加州立法机关官方页面为准。</p>
+    <div class="links"><a class="ext-link" href="https://zbur.asmdc.org/press-releases/20260929-californians-gain-right-human-customer-service-under-new-zbur-law" target="_blank" rel="noopener noreferrer">↗ 议员办公室新闻稿</a><a class="ext-link" href="https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1609" target="_blank" rel="noopener noreferrer">↗ AB 1609 法案页</a><a class="ext-link" href="https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB1609" target="_blank" rel="noopener noreferrer">↗ AB 1609 状态页</a></div>
+    <div class="why"><b>怎么读</b>这是一条客服 AI 的合规信号：AI 可以继续用，但要明示、要留人工兜底，并对“无限排队”设时限；面向加州消费者的客服产品应检查提示与转接链路。</div>
+  </article>
+  <article>
+    <h3>Ladybird 发布首个原生 Windows alpha：独立引擎，2026.53.0 仅支持 x64</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Ladybird 官方博客（2026-12-30）与官网</span></div>
+    <p>发布内容：独立浏览器引擎 Ladybird 发布 Windows 原生 alpha 版本 <b>2026.53.0</b>，与 macOS、Linux 共用同一引擎，支持 Direct3D 渲染、GPU 视频解码、网页沙箱，并接入 Windows 拼写检查、媒体控制和自动更新；目前仅支持 <b>x64 PC</b>。</p>
+    <p>边界：官方称 Windows 是最年轻的平台，会出现 macOS、Linux 没有的 bug，并明确不承诺 alpha 阶段的安全性，也不建议用它替代日常浏览器；项目欢迎用户报告崩溃与不兼容站点。Ladybird 不是 Chromium、Gecko 或 WebKit 的分支，而是自研引擎与浏览器，开源免费。本轮未下载安装或跑分。</p>
+    <div class="links"><a class="ext-link" href="https://ladybird.org/posts/windows-alpha/" target="_blank" rel="noopener noreferrer">↗ Ladybird 官方博客</a><a class="ext-link" href="https://ladybird.org/" target="_blank" rel="noopener noreferrer">↗ Ladybird 官网</a></div>
+    <div class="why"><b>怎么读</b>浏览器引擎多一个非 Chromium 分支有长期价值，但 alpha 适合开发者和愿意报 bug 的测试者，不适合当主力或登录敏感账号。</div>
+  </article>
+  <article>
+    <h3>Withings 撤回限制安卓替代系统的改动：27.01 版明年 1 月 4 日恢复访问</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Withings 官方支持社区公告（2026-12-30）</span></div>
+    <p>事件：Withings 在官方支持社区表示，近期 Android App 一项旨在加强安全的改动导致不在 Google Play 商店渠道或使用替代 Android 系统的用户受影响。公司称“从不是为了让用户无法使用 Withings 设备”，在听取反馈后决定撤回该改动。</p>
+    <p>安排：版本 <b>27.01</b> 计划于 <b>2027 年 1 月 4 日</b>发布，恢复此前的访问方式；更新会分批推送，若当天未收到需再等几天。官方未在帖中给出更多兼容机型清单或长期支持承诺。</p>
+    <div class="links"><a class="ext-link" href="https://support.withings.com/hc/en-us/community/posts/54581480694033" target="_blank" rel="noopener noreferrer">↗ Withings 官方公告</a></div>
+    <div class="why"><b>怎么读</b>对用去 Google 化 ROM 或第三方应用商店的智能硬件用户，这是厂商在反篡改与可用性之间退一步的案例；依赖云服务的设备仍要看后续是否再改。</div>
+  </article>
+  <article>
+    <h3>NYT 报道 SpaceX 用 Anthropic 模型训练 Grok，Musk 称只是“极少量代码示例”并已恢复访问</h3>
+    <div class="src"><span class="tag t-one">单一来源</span><span>纽约时报报道（2026-12-30，经 Reuters 转述）；Musk 在 X 的公开回应（Reuters/AOL 转述，2026-12-30）</span></div>
+    <p>报道指控：NYT 援引消息称，SpaceX 工程师在一年多时间里使用 Anthropic 的模型来改进自家 Grok，在访问被切断后还寻找过其他变通方式。Anthropic 方面提出投诉后，SpaceX 暂停了员工对 Claude 的访问，Tesla 员工也在相近时间失去访问权限。Reuters 称 Anthropic 未立即回应置评。</p>
+    <p>Musk 的回应：Musk 在 X 上称双方争端已“迅速以常识方式解决”，他在几天内恢复了访问，并称 Tesla 上周已与 Anthropic 签署长期协议、双方关系“非常积极”。他把争议描述为“受污染数据”问题，称 Grok 训练约 130 万亿 tokens，Anthropic 代码示例只占“极微小数量”，并使用 AI 工具处理自家数据不应让工具商获得知识产权。</p>
+    <p>核实边界：这是 NYT 基于匿名信源的报道与 Musk 的公开反驳，双方说法冲突；Reuters 未独立确认训练细节，Anthropic 未公开回应，不能把“蒸馏”或“窃取”当作已被证实的事实。</p>
+    <div class="links"><a class="ext-link" href="https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/" target="_blank" rel="noopener noreferrer">↗ Reuters 报道</a><a class="ext-link" href="https://www.aol.com/articles/spacex-covertly-used-anthropic-ai-165400000.html" target="_blank" rel="noopener noreferrer">↗ Reuters 转述与 Musk 回应（AOL）</a><a class="ext-link" href="https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html" target="_blank" rel="noopener noreferrer">↗ NYT 原报道（可能有付费墙）</a></div>
+    <div class="why"><b>怎么读</b>AI 供应链里的“用竞品模型提效”和“数据归属”冲突会越来越常见；把报道指控、公司回应与已确认合同事实分开看，等更多证据而不是站队。</div>
+  </article>
+</section>
+
+<footer>
+  <p><b>来源</b>：官方与一手来源：Steel 官方文档 Pricing、Limits、FAQ；Qwen 官方博客与 QwenCloud 模型文档；PyTorch 官方博客（Muse Spark Open + AMD MI350X 官方基准）；GitHub google-gemini/gemini-api-cli README 与 Apache-2.0 许可；OpenAI Help Center 与 OpenAI 开发者博客；国家发展改革委 2026-12-30 资金下达公告与 12-29“两新”通知；国家外汇管理局 2026-12-30 外债数据、答记者问与 11 月国际收支货物和服务贸易数据；美联储 12 月 FOMC 会议纪要与 SEP；审计署 2025 年度审计整改报告及答记者问；加州议员办公室新闻稿与 AB 1609 法案页；Ladybird 官方博客；Withings 官方支持社区公告；NYT 报道与 Reuters/AOL 转述。说明：本轮 X 只读巡检已完成，未点赞、回复、关注、转发或修改 Topic，无新增已核实关注候选；Reuters 原文页面对脚本返回 401，公开摘要经 Reuters 在 AOL 的转载核对；所有官方自报性能、条款与争议说法均按来源标注，未做独立复测或注册领取。</p>
+  <p class="note">标签含义：<span class="tag t-ok">已核实</span> 官方或多源一致；<span class="tag t-one">单一来源</span> 只有一家或一位作者；<span class="tag t-unk">未独立核实</span> 仅为社交平台说法。本简报为公开信息整理，不构成投资建议。生成于 2026-12-31 08:30（北京时间）。</p>
+</footer>
+
+</div>
+</body>
+</html>
