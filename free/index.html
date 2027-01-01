@@ -19,6 +19,20 @@ article h2{margin:6px 0}article p{margin:6px 0;color:var(--mut)}.warn{color:var(
 <h1>待领候选</h1>
 <p class="sub">每天核实后值得领或试的免费资源候选放这里。仅在本人明确确认领到后，再移到<a href="../claimed/">已确认</a>。</p>
 
+<article><span class="tag">Articul8 Bivia · 决策模型 API · 免绑卡 · 10 亿 token（折约 $42） · 尚未领取</span>
+<h2>Articul8 Bivia API：送 10 亿免费 token、免绑卡，实折约 $42 决策调用且单次最低 1,000 token</h2>
+<p>怎么用：在 <code>articul8.ai/bivia</code> 申请 API Key，配合 <code>docs.articul8.ai/bivia</code> 文档与 GitHub Apache-2.0 SDK（Python/Node/Go/Rust）调用。它不是聊天大模型，而是多模态决策模型，输入文本/图片/PDF/音频/视频/数值信号，返回结构化判断（<code>boolean</code>、<code>choice</code>、<code>score</code>、<code>extract</code> 等 11 类原语）并在证据不足时拒答。</p>
+<p class="warn"><b>免费策略（2027-01-02 实读官方页与 Usage &amp; Billing 文档）：</b>免费多久：未公布固定期限（不知道）；是否付费：赠送 <b>10 亿 token</b>，标准价输入 <b>$0.042 / 百万 token</b>、输出 <b>$0</b>，故 10 亿 token 折合标价约 <b>$42</b>；续费多少：无订阅自动续费；绑卡与自动续费：官网明写无需信用卡、无订阅；到期日：未公布（不知道）。</p>
+<p class="warn"><b>最关键限制：</b>文档明确<b>每次请求最低计费 1,000 token</b>（<code>billable_tokens = max(1000, input_tokens)</code>），故 10 亿 token 最多约 <b>100 万次</b>短调用。不能用来聊天或写文章；开源的是 SDK，模型为闭源托管 API。本轮未注册或调用。</p>
+<p><a href="https://www.articul8.ai/bivia">Bivia 官方页 →</a> · <a href="https://docs.articul8.ai/bivia/guides/usage-and-billing/">用量与计费文档 →</a> · <a href="https://github.com/articul8/bivia">GitHub SDK →</a> · <a href="https://x.com/Miduowa/status/2138995845445935499">X 原帖 →</a></p></article>
+
+<article><span class="tag">Hoody · 共享 Linux 主机 · 免绑卡 · 限 38 国 · 尚未领取</span>
+<h2>Hoody Free 免费档：实为 1 台共享 2 核/3 GB/20 GB 主机内最多 3 个容器（非 3 台独立云电脑）</h2>
+<p>怎么领：在 <code>hoody.com/pricing/</code> 查看并注册，合资格账户最多获得 <b>1 台 Free Machine</b>，在共享硬件的 2 vCPU / 3 GB RAM / 20 GB 存储 / 最高 10 Mbit/s 带宽内最多开 3 个 Debian 13 Computers（含已停止容器）。</p>
+<p class="warn"><b>免费策略（2027-01-02 实读官方 Pricing 与 Terms §1.1(f)）：</b>免费多久：无固定试用期、无固定到期日，但受定期复审约束（尤其满一年后可能被收回以腾出名额，EEA/英国/瑞士至少提前 30 天通知）；是否付费：Free 档 <b>$0</b>；续费多少：无自动扣费或自动升级（Paid Plus $10/月起）；绑卡与自动续费：免绑卡；到期日：无固定日历到期日，名额与持续性不保证。</p>
+<p class="warn"><b>最关键限制：</b>Pricing 页写 <b>Available in 38 countries</b>（未在所读页展开完整清单），Free 档不可自选机房区域，且条款允许排队/邀请码门槛，禁止多账号。X 帖称“送 3 台 2 核/3 GB/20 GB 独立云电脑”不准确，勿放重要数据。本轮未注册。</p>
+<p><a href="https://hoody.com/pricing/">官方定价 →</a> · <a href="https://hoody.com/terms">服务条款 →</a> · <a href="https://x.com/Hoody_AI/status/2139028076424253932">官方回复（X） →</a></p></article>
+
 <article><span class="tag">Google Gemini API · 新用户 Express Mode · 免绑卡 · 最长 90 天 · 尚未领取</span>
 <h2>Google Gemini API Express Mode：合资格新用户免绑卡、免计费使用 90 天，仅限指定 8 个模型与低速率</h2>
 <p>怎么用：合资格的新 Google Cloud 用户用个人 Gmail 账号打开 <code>console.cloud.google.com/expressmode</code> 注册 Express Mode，无需事先创建项目，直接获取 API Key。调用走 global endpoint，例如 <code>https://aiplatform.googleapis.com/v1/publishers/google/models/MODEL_ID:streamGenerateContent</code>，用 <code>x-goog-api-key</code> 请求头或 query 参数认证；注册前先按下文模型清单确认所需模型在列。</p>

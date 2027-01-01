@@ -19,6 +19,30 @@ article h2{margin:6px 0}article p{margin:6px 0;color:var(--mut)}.warn{color:var(
 <h1>AI</h1>
 <p class="sub">收录核实过的 AI 产品与开源、AI Agent（产品设计、记忆、长任务、工具调用、多 Agent 协作、研究报告），以及已确认工具的简洁使用说明。完整免费策略与领取记录见<a href="../claimed/">已确认</a>。</p>
 
+<article><span class="tag">AI Agent · 云端工作空间 · MIT · 约 10,943★ · 2027-01-02</span>
+<h2>Cloudflare 开源 cloudflare/computer：把持久化虚拟文件系统放进 Durable Object SQLite</h2>
+<p>项目是什么：<code>cloudflare/computer</code>（npm 包 <code>@cloudflare/computer</code>），MIT 许可，GitHub 核验时约 <b>10,943★、657 forks</b>，2026-06-05 建库，2026-12-30 推送。它将 Agent 的权威文件状态存放在 Durable Object 的 SQLite 中，并通过统一接口 <code>workspace.runtime.exec()</code> 挂载三类执行后端：<b>Isolate shell</b>（Dynamic Worker 里跑 <code>just-bash</code>，无容器）、<b>Codemode</b>（运行 ECMAScript 模块并挂载 <code>node:fs/promises</code> 与 <code>codemode:git/artifacts</code>）和 <b>Container</b>（通过 FUSE 守护进程 <code>computerd</code> 暴露完整 Linux 文件系统）。</p>
+<p class="warn"><b>成熟度与费用边界：</b>实读包文档状态表，主包、Isolate shell、Codemode、只读挂载、Git/Artifacts 与可观测性标为 <b>Stable</b>；而 <b>ContainerBackend、onInterrupt/recover 与 detachExec 均标 Experimental</b>，官方提醒不适合生产使用。运行依赖 Cloudflare Workers 与 Durable Objects（免费档限额外需 Workers Paid $5/月起），模型与 API Key 需自备；它不是桌面操控工具。本轮未部署或实跑。</p>
+<p><a href="https://github.com/cloudflare/computer">GitHub →</a> · <a href="https://github.com/cloudflare/computer/blob/main/packages/computer/README.md">包文档与状态表 →</a> · <a href="https://x.com/lwssfxhj/status/2138963020252315736">X 原帖 →</a></p></article>
+
+<article><span class="tag">AI 评测治理 · Skill 包 · MIT · 约 189★ · 2027-01-02</span>
+<h2>BenchAuditor：给 AI 评测基准做“体检”的开源技能包，双向核对题目、环境与评分代码</h2>
+<p>项目是什么：<code>Benchmarks-Last-Exam/BenchAuditor</code>，MIT 许可，核验时约 <b>189★、6 forks</b>，2026-12-26 建库、12-30 更新。配套 Benchmarks’ Last Exam 研究报告，可通过 <code>npx skills add Benchmarks-Last-Exam/BenchAuditor</code> 装入 Claude Code、Cursor、Codex、Gemini CLI、Qwen Code 等 Agent，脚本仅依赖 Python 3.10+ 标准库。</p>
+<p class="warn"><b>机制与边界：</b>通过双向核查（题目/环境/评分代码一致性）、分数追踪（聚合前对齐分项得分）与反证复核（confirmed / dismissed / left open）审计“尺子本身准不准”。目前社区样本仍小，README 建议使用擅长长任务与子代理委派的强模型执行；本轮未实跑离线 demo。</p>
+<p><a href="https://github.com/Benchmarks-Last-Exam/BenchAuditor">GitHub →</a> · <a href="https://benchmarks-last-exam.com/blog/benchmarks-last-exam/">研究报告 →</a> · <a href="https://x.com/JamesZhu1102/status/2138979750005608640">X 原帖 →</a></p></article>
+
+<article><span class="tag">音频 DSP · 无神经网络 · MIT · 约 21★ · 2027-01-02</span>
+<h2>code-vad：纯 C99 流式语音活动检测，stripped 动态库仅 18–21 KiB</h2>
+<p>项目是什么：<code>cnbeining/code-vad</code>，MIT 许可，2026-12-30 建库、12-31 推送（21★），配套论文 <code>arXiv:2612.49265</code>。面向 16 kHz 单声道 PCM16 音频、10 ms 因果帧处理，不依赖神经网络与外部推理框架，仅用纯 C99 DSP 和 <code>libm</code>；857 个闭式高斯参数仅 1.29 KiB，README 实测 Linux x86_64 gcc 编译 stripped 动态库约 21.2 KiB（论文报告 17.9 KiB）。</p>
+<p class="warn"><b>边界与社区反证：</b>论文自报在冻结开发集上 FA@5% miss 为 0.0777（Silero v5 为 0.0887），但明确存在 dev selection exposure 且<b>sealed holdout 尚未公布</b>；HN 讨论（87 分）一边认可去依赖小体积潜力，一边批评摘要像 AI 生成未经润色。极早期项目，上线前须用自有噪声集盲测。</p>
+<p><a href="https://github.com/cnbeining/code-vad">GitHub →</a> · <a href="https://arxiv.org/abs/2612.49265">arXiv:2612.49265 →</a> · <a href="https://news.ycombinator.com/item?id=51152038">HN 讨论 →</a></p></article>
+
+<article><span class="tag">办公套件 · Rust + CLI · MIT · 约 561★ · 开发中 · 2027-01-02</span>
+<h2>Weave Office：Rust 多合一桌面办公套件，支持 AI Agent 经 CLI 直接读写文档</h2>
+<p>项目是什么：<code>Jamailar/Weave-Office</code>，MIT 许可，核验时约 <b>561★、69 forks</b>，2026-11-01 建库、12-30 推送。用 Rust + egui 在同一文件标签栏编辑 DOCX/XLSX/PPTX/PDF/Markdown/代码；同一二进制文件也是 CLI，AI Agent 可免开窗按路径读写并导出文档返回 JSON。</p>
+<p class="warn"><b>纠偏与限制：</b>X 帖夸张称“逆向 WPS、付费功能全能干”；README 并未声称逆向 WPS，而是用自研模块构建，且顶部明确提醒<b>处于活跃开发中、尚不足以替代成熟办公套件</b>，复杂文档保真度与输入法仍在打磨，徽章平台主要标注 macOS（简介提及 macOS 与 Windows）。本轮未编译或运行。</p>
+<p><a href="https://github.com/Jamailar/Weave-Office">GitHub →</a> · <a href="https://github.com/Jamailar/Weave-Office/blob/main/README.zh-CN.md">中文 README →</a> · <a href="https://x.com/Lee_points/status/2138943767734628677">X 原帖 →</a></p></article>
+
 <article><span class="tag">AI 浏览器 · MIT · 约 6,024★ · v0.1.x 早期 · 2027-01-01</span>
 <h2>Blood Browser 开源：约 26 MB 单文件无头浏览器，不打包 Chromium，可经 MCP、CDP 与 WebDriver 接入 Agent</h2>
 <p>项目是什么：<code>context-dot-dev/blood-browser</code>，MIT 许可，GitHub 核验时约 <b>6,024★、491 forks</b>，2026-12-25 建库，2027-01-01 仍更新，最新 release 为 v0.1.14（2026-12-31 UTC）。它是用 Blood 从零编写、<b>不含 Chromium</b> 的单个约 <b>26 MB</b> 无头浏览器二进制，可执行页面 JS 并输出最终 HTML/Markdown/文本/链接/JSON，也能截图、导出 PDF，以及 click、type、login、checkout 等交互。</p>

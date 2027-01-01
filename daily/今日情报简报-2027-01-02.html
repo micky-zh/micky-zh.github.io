@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>今日情报简报 · 2027-01-02</title>
+<style>
+  :root{
+    color-scheme:light;
+    --ink:#14171a; --ink2:#3d454e; --ink3:#6b7683;
+    --line:#e3e6ea; --bg:#fbfaf8; --card:#fff;
+    --accent:#b3341f; --accent2:#0f5c4a;
+    --ok:#0f6b45; --okbg:#e7f3ec;
+    --one:#8a5a00; --onebg:#fbf1dc;
+    --unk:#5b6472; --unkbg:#eceff3;
+    --media-bg:#f7f5f0;
+    --link-bg:#f3f8f6; --link-line:#d7e5e0; --link-hover:#e7f3ec;
+    --th-bg:#f5f3ef;
+    --warn-bg:#fff8f5; --warn-line:#f0d6cd;
+    --underline:#cfdad6;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{
+      color-scheme:dark;
+      --ink:#e8eaed; --ink2:#c3cbd3; --ink3:#8f9aa5;
+      --line:#2e363c; --bg:#111416; --card:#191e22;
+      --accent:#ff7a63; --accent2:#6ed3b7;
+      --ok:#74dba4; --okbg:#17382a;
+      --one:#f0c06b; --onebg:#3a2d16;
+      --unk:#b4bfcc; --unkbg:#29323b;
+      --media-bg:#111518;
+      --link-bg:#142a24; --link-line:#294940; --link-hover:#1c3a31;
+      --th-bg:#20262b;
+      --warn-bg:#281c19; --warn-line:#5b372e;
+      --underline:#36564d;
+    }
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    line-height:1.75; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:860px;margin:0 auto;padding:48px 24px 80px}
+  header{border-bottom:3px solid var(--ink);padding-bottom:22px;margin-bottom:12px}
+  .kicker{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);font-weight:700}
+  h1{font-family:Georgia,"Songti SC","Noto Serif SC",serif;font-size:42px;line-height:1.2;margin:10px 0 6px;letter-spacing:-.01em}
+  .sub{color:var(--ink3);font-size:14px;margin:0}
+  .meta{display:flex;flex-wrap:wrap;gap:18px;margin-top:16px;font-size:13px;color:var(--ink3)}
+  .meta b{color:var(--ink2);font-weight:600}
+
+  .cover{margin:24px 0 28px;background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+  .cover img{display:block;width:100%;max-height:380px;object-fit:cover}
+  .cover figcaption{padding:8px 14px;font-size:12.5px;color:var(--ink3);border-top:1px solid var(--line)}
+
+  .lede{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);padding:22px 24px;margin:28px 0 36px;border-radius:2px}
+  .lede h2{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 12px;font-family:inherit}
+  .lede ol{margin:0;padding-left:20px}
+  .lede li{margin:6px 0}
+
+  section{margin:44px 0 0}
+  .sec-head{display:flex;align-items:baseline;gap:12px;border-top:1px solid var(--line);padding-top:18px}
+  .num{font-family:Georgia,serif;font-size:13px;color:var(--accent);font-weight:700;letter-spacing:.08em}
+  h2{font-family:Georgia,"Songti SC","Noto Serif SC",serif;font-size:24px;margin:0;letter-spacing:-.01em}
+  .hint{font-size:12.5px;color:var(--ink3);margin:4px 0 0 34px}
+
+  article{background:var(--card);border:1px solid var(--line);border-radius:2px;padding:20px 22px;margin:16px 0}
+  article h3{font-size:18px;line-height:1.45;margin:0 0 6px;font-weight:700}
+  .src{font-size:12.5px;color:var(--ink3);margin-bottom:12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  article p{margin:8px 0;color:var(--ink2);font-size:15px}
+  .media{margin:14px 0 10px;border:1px solid var(--line);border-radius:4px;overflow:hidden;background:var(--media-bg)}
+  .media img{display:block;width:100%;max-height:360px;object-fit:cover}
+  .media figcaption{padding:6px 12px;font-size:12px;color:var(--ink3);border-top:1px solid var(--line);background:var(--card)}
+  .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  .ext-link{display:inline-flex;align-items:center;gap:4px;font-size:12.5px;font-weight:600;color:var(--accent2);background:var(--link-bg);border:1px solid var(--link-line);border-bottom:1px solid var(--link-line);padding:3px 10px;border-radius:999px;text-decoration:none}
+  .ext-link:hover{background:var(--link-hover);border-color:var(--accent2)}
+  .why{border-top:1px dashed var(--line);margin-top:12px;padding-top:10px;font-size:14px;color:var(--ink2)}
+  .why b{color:var(--accent2);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;margin-right:6px}
+
+  .tag{display:inline-block;font-size:11px;font-weight:700;padding:1px 7px;border-radius:3px;letter-spacing:.04em;white-space:nowrap}
+  .t-ok{color:var(--ok);background:var(--okbg)}
+  .t-one{color:var(--one);background:var(--onebg)}
+  .t-unk{color:var(--unk);background:var(--unkbg)}
+
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:640px){.grid{grid-template-columns:1fr}h1{font-size:32px}}
+  .mini{background:var(--card);border:1px solid var(--line);padding:16px 18px;border-radius:2px}
+  .mini h4{margin:0 0 6px;font-size:15px}
+  .mini p{margin:0;font-size:13.5px;color:var(--ink2);line-height:1.65}
+
+  table{width:100%;border-collapse:collapse;background:var(--card);font-size:14px;margin:8px 0 4px}
+  th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink3);background:var(--th-bg)}
+  td:first-child{white-space:nowrap;color:var(--ink2);font-weight:600}
+
+  ul.plain{padding-left:18px;margin:8px 0}
+  ul.plain li{margin:5px 0;color:var(--ink2);font-size:14.5px}
+
+  .warn{background:var(--warn-bg);border:1px solid var(--warn-line);border-left:4px solid var(--accent)}
+  .warn h3{font-size:16px}
+
+  .feed{font-size:14px;color:var(--ink2)}
+  .feed b{color:var(--ink)}
+
+  footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;font-size:12.5px;color:var(--ink3)}
+  footer a,article a{color:var(--accent2);text-decoration:none;border-bottom:1px solid var(--underline)}
+  .note{font-size:12.5px;color:var(--ink3);margin-top:10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="kicker">Daily Intelligence Brief</div>
+  <h1>今日情报简报</h1>
+  <p class="sub">免费薅羊毛 · AI产品与开源 · AI Agent · 中国经济与化债 · 其他值得留的</p>
+  <div class="meta">
+    <span><b>2027 年 1 月 2 日（周六）</b></span>
+    <span>北京时间 07:40 更新</span>
+    <span>16 条 · 约 22 分钟</span>
+  </div>
+</header>
+
+
+
+<div class="lede">
+  <h2>三句话</h2>
+  <ol>
+    <li>① 免费薅羊毛：实核两项免绑卡免费资源——Articul8 的 Bivia 决策模型 API 宣称送 10 亿免费输入 token（折合标价约 $42、单次最低按 1,000 token 计费，非聊天大模型）；Hoody 免费档纠偏“送 3 台云电脑”，官方条款写明为 1 台共享 2 核/3 GB/20 GB 的 Free Machine 内最多 3 个容器，限 38 国、免绑卡但非永久保障。② AI 产品与开源：精选 BenchAuditor（MIT，给 AI 评测基准做双向体检的技能包）、code-vad（MIT，无神经网络纯 C99 流式语音检测，stripped 库约 18–21 KiB，sealed holdout 待公布）以及 Weave Office（MIT，Rust 多合一办公套件，仍处开发中未达主力替代阶段）。</li>
+    <li>③ AI Agent：Cloudflare 开源 cloudflare/computer（MIT，约 10,943★），把持久化虚拟文件系统放进 Durable Object SQLite，Isolate shell/Codemode 标 Stable 而 ContainerBackend 仍 Experimental；vLLM-Router 发布长文拆解多轮 Agent 的前缀复用与工具调用间隙调度；Anthropic CTO Rahul Patil 就 Sift（约 2.5 年误传聊天标题/位置信息）与 Claude Desktop 隐蔽指纹测试公开致歉，并承诺全面审查供应商与数据收集。</li>
+    <li>④ 中国经济与化债：特朗普签署《2026 年联网汽车安全法》自 1 月 1 日起禁华联网汽车及软硬件最长 15 年，中国商务部与外交部强硬回应将反制，美国对华芯片限制法案亦料将不经签署成法；财政部公布 2027 年一季度国债发行安排，【化债专栏小结】今日无新增政策或置换额度。⑤ 其他重大突发：美国白宫发布特朗普声明，称今晚对伊朗发动导弹、空袭与无人机打击，多地传出爆炸；FT 披露 OpenAI 贷款方施压把贷款期限从 5 年缩至 3 年；美国候任众议长 Jeffries 呼吁暂停先进 AI 开发；中交集团原董事长王彤宙、原总经理王海怀同日被“双开”。</li>
+  </ol>
+</div>
+
+<section>
+  <div class="sec-head"><span class="num">①</span><h2>免费薅羊毛</h2></div>
+  <p class="hint">只收近 7 天新增、官网可核实并写清费用、续费、绑卡与到期日的候选；纠偏营销夸大表述。</p>
+  <article>
+    <h3>Articul8 Bivia API：送 10 亿免费 token、免绑卡，实折约 $42 决策调用且单次最低 1,000 token</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Articul8 官方 Bivia 页面、API Usage & Billing 文档、GitHub articul8/bivia（Apache-2.0 SDK）及 X 原帖（2027-01-02 核）</span></div>
+    <p>是什么：Bivia 是 Articul8 的多模态<b>决策模型 API</b>，不生成自然语言长文本，也不适合当聊天/写代码助手；输入文本、图片、PDF、音频、视频或数值信号，返回带置信度的结构化判断（<code>boolean</code>、<code>choice</code>、<code>score</code>、<code>extract</code> 等 11 类原语），并可在证据不足时拒答（abstain）。官网列出 <code>Get 1 billion tokens free · No subscription · No credit card</code>；GitHub 上开源的是 SDK 与示例（Apache-2.0），模型本身为闭源托管 API。</p>
+    <p>免费策略与换算：<b>免费多久</b>：未公布固定期限（不知道）；<b>是否付费</b>：赠送 10 亿 token，超出或标准计费为输入 <b>$0.042 / 百万 token</b>、输出 <b>$0</b>（不生成文本），故 10 亿 token 折合标价约 <b>$42</b>；<b>续费多少</b>：无订阅自动续费；<b>绑卡与自动续费</b>：官网明确无需信用卡、无订阅；<b>到期日</b>：官网未写统一截止日（不知道，外部转载称“前 10,000 名”未在所读官网页见到，不采信为确定名额）。</p>
+    <p>隐藏门槛：官方 Usage & Billing 文档写明<b>每次请求最低计费 1,000 token</b>（<code>billable_tokens = max(1000, input_tokens)</code>），短文本 245 token 也会按 1,000 token 扣费，即 10 亿 token 最多约 <b>100 万次</b>短调用。本轮未注册、未申请 Key 或实测调用。</p>
+    <div class="links"><a class="ext-link" href="https://www.articul8.ai/bivia" target="_blank" rel="noopener noreferrer">↗ Bivia 官方页面</a><a class="ext-link" href="https://docs.articul8.ai/bivia/guides/usage-and-billing/" target="_blank" rel="noopener noreferrer">↗ 用量与计费文档</a><a class="ext-link" href="https://github.com/articul8/bivia" target="_blank" rel="noopener noreferrer">↗ GitHub SDK 与示例</a><a class="ext-link" href="https://x.com/Miduowa/status/2138995845445935499" target="_blank" rel="noopener noreferrer">↗ X 原帖（中文）</a><a class="ext-link" href="https://x.com/Luna_Diii/status/2139069239210434719" target="_blank" rel="noopener noreferrer">↗ X 原帖（英文）</a></div>
+    <div class="why"><b>怎么读</b>如果你在搭 Agent 路由、审核、分类或文档核对管线，零输出成本的决策 API 比调用通用大模型划算得多；但别被“10 亿 token”标题误导，它既不是聊天额度也只值约 $42，且单次保底 1,000 token。</div>
+  </article>
+  <article>
+    <h3>Hoody Free 免费档：纠偏“送 3 台云电脑”，实为 1 台共享 2 核/3 GB/20 GB 主机内最多 3 个容器，限 38 国</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Hoody 官方 Pricing 页面、Terms of Service §1.1(f) 与官方账号 @Hoody_AI 回复（2027-01-02 核）；主页推荐帖未留存固定单帖链</span></div>
+    <p>纠偏 X 夸大表述：信息流里有中文帖称“直接送 3 台免费 Linux 云电脑，2 核/3 GB/20 GB”。实读官方 Pricing 与 Terms §1.1(f) 可知，合资格账户最多只能获得 <b>1 台 Free Machine</b>，默认上限为共享硬件上的 <b>2 vCPU、3 GB RAM、20 GB 存储、最高 10 Mbit/s 双向带宽</b>，在这台共享资源内最多开 <b>3 个 Computers</b>（含已停止的容器），并非 3 台各自独立的 2 核/3 GB 主机。</p>
+    <p>免费策略：<b>免费多久</b>：条款写明无固定试用期、无固定到期日，但受 §1.1(f-10) 定期复审约束（尤其满一年后可能被收回以腾出名额给新用户，EEA/英国/瑞士消费者至少提前 30 天通知）；<b>是否付费</b>：Free 档 <b>$0</b>；<b>续费多少</b>：无自动扣费或自动升级（Paid Plus $10/月起、Pro $25/月起）；<b>绑卡与自动续费</b>：免绑卡；<b>到期日</b>：无固定日历到期日，名额与持续性均不保证，官方可随时调整或关停免费档。</p>
+    <p>适用门槛与限制：Pricing 页标注 <b>Available in 38 countries</b>（未在所读页面展开完整国家清单，是否含目标地区不知道），Free 档不可自选机房区域，且条款允许存在排队或邀请码门槛；禁止多账号薅多台 Free Machine。本轮未注册、未创建实例。</p>
+    <div class="links"><a class="ext-link" href="https://hoody.com/pricing/" target="_blank" rel="noopener noreferrer">↗ Hoody 官方定价页</a><a class="ext-link" href="https://hoody.com/terms" target="_blank" rel="noopener noreferrer">↗ Hoody 服务条款</a><a class="ext-link" href="https://x.com/Hoody_AI/status/2139028076424253932" target="_blank" rel="noopener noreferrer">↗ Hoody 官方回复（X）</a></div>
+    <div class="why"><b>怎么读</b>免绑卡的 Debian 13 实验环境有实用价值，但必须按“共享 2 核/3 GB、随时可能迁移或复审回收、且地区受限”来预期，切勿放重要数据或当成三台独立 VPS。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">②</span><h2>AI产品与开源</h2></div>
+  <p class="hint">深度筛选 README、许可、代码与社区反馈，宁缺毋滥；作者自报与社区反证分开写。</p>
+  <article>
+    <h3>BenchAuditor（MIT）：给 AI 评测基准做“体检”的开源技能包，双向核对题目、环境与评分代码</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>GitHub Benchmarks-Last-Exam/BenchAuditor README、MIT 许可与报告页（核验时 189★、6 forks，2026-12-26 建库，12-30 更新）及 X 原帖</span></div>
+    <p>解决什么问题：2026 年各种排行榜层出不穷，但题目缺陷、环境漂移与评分规则漏洞常导致“刷分虚高”。BenchAuditor 是配套 Benchmarks’ Last Exam 报告开源的审计 skill，支持通过 <code>npx skills add Benchmarks-Last-Exam/BenchAuditor</code> 装入 Claude Code、Cursor、Codex、Gemini CLI、Qwen Code 等支持 skills 的 Agent，脚本仅依赖 <b>Python 3.10+ 标准库</b>。</p>
+    <p>机制与亮点：工作流分为三步——<b>双向核查</b>（对照题目要求、运行环境与评分代码，找出可能误判的提交并回溯可疑分数）、<b>分数追踪</b>（在截断或平均前逐项对齐动作记录与分项得分）、<b>复核定论</b>（审查 Agent 在原始文件中找反证，给出 confirmed / dismissed / left open）。相比只看最终分数的 eval 框架，它专门审计“尺子本身准不准”。</p>
+    <p>局限与建议：目前星标与社区样本仍小（189★），且 README 建议使用擅长长任务与子代理委派的强模型执行审计；本轮未实跑其离线 demo 或验证误报率。适合做评测工程或内部基准治理的团队借鉴流程并拿少量题目试跑。</p>
+    <div class="links"><a class="ext-link" href="https://github.com/Benchmarks-Last-Exam/BenchAuditor" target="_blank" rel="noopener noreferrer">↗ GitHub 仓库</a><a class="ext-link" href="https://benchmarks-last-exam.com/blog/benchmarks-last-exam/" target="_blank" rel="noopener noreferrer">↗ 研究报告页面</a><a class="ext-link" href="https://x.com/JamesZhu1102/status/2138979750005608640" target="_blank" rel="noopener noreferrer">↗ X 原帖</a></div>
+    <div class="why"><b>怎么读</b>当前大模型赛道最缺的不是新榜单，而是排查旧榜单漏洞的工具；依赖极轻、MIT 许可、方法清晰，值得评测工程师关注。</div>
+  </article>
+  <article>
+    <h3>code-vad（MIT）：无神经网络纯 C99 流式语音检测，动态库仅 18–21 KiB</h3>
+    <div class="src"><span class="tag t-one">单一来源</span><span>GitHub cnbeining/code-vad（21★、1 fork，MIT，12-30 建库/12-31 推送）、arXiv:2612.49265 与 HN 讨论（87 分）</span></div>
+    <p>核心实现：code-vad 面向 16 kHz 单声道 PCM16 音频、按 10 ms 帧（160 采样）做因果流式语音活动检测（VAD），<b>完全不用神经网络</b>，仅依赖纯 C99 DSP 和 <code>libm</code>。所有统计参数压缩为 857 个闭式高斯参数（1.29 KiB）；README 实测 Linux x86_64 gcc 编译 stripped <code>libcode_vad.so</code> 约 <b>21.2 KiB</b>（论文报告 17.9 KiB），运行状态约 19 KiB、无逐帧堆分配。</p>
+    <p>自报成绩与社区批评：论文称其在冻结开发集上 FA@5% miss 为 0.0777（Silero v5 为 0.0887、TEN VAD 0.2508），但明确披露存在 dev selection exposure 且<b>封闭测试集（sealed holdout）尚未公布</b>。Hacker News 评论（87 分）一边肯定无依赖小体积的实用潜力，一边直接批评其论文摘要读起来像 AI 生成未人工润色。</p>
+    <p>值不值得试：目前仓库仅 21★、刚建库两天，属于极早期开源实现。适合嵌入式、浏览器 WASM 或端侧想省掉 ONNX/Silero 依赖的开发者做对比测试，不宜未经自有音频数据集盲测就直接替代生产 VAD。</p>
+    <div class="links"><a class="ext-link" href="https://github.com/cnbeining/code-vad" target="_blank" rel="noopener noreferrer">↗ GitHub 仓库</a><a class="ext-link" href="https://arxiv.org/abs/2612.49265" target="_blank" rel="noopener noreferrer">↗ 论文 arXiv:2612.49265</a><a class="ext-link" href="https://news.ycombinator.com/item?id=51152038" target="_blank" rel="noopener noreferrer">↗ HN 讨论</a></div>
+    <div class="why"><b>怎么读</b>在端侧音频管线里，去掉 2 MiB+ ONNX 权重与运行时依赖很有工程吸引力；但必须等 sealed holdout 与第三方噪声集实测，不能轻信早期开发集跑分。</div>
+  </article>
+  <article>
+    <h3>Weave Office（MIT）：Rust 多合一桌面办公套件，支持 AI Agent 经 CLI 直接读写文档</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>GitHub Jamailar/Weave-Office（561★、69 forks，MIT，2026-11-01 建库、12-30 推送）及 README_ZH（2027-01-02 核）</span></div>
+    <p>定位与架构：用 Rust + egui 编写的多合一桌面办公应用，在单一文件标签栏里打开并编辑 Word（DOCX/ODT/RTF）、Excel（XLSX/CSV/ODS）、PPT（PPTX）、PDF、Markdown 与代码；最大差异点在于<b>同一个二进制文件也是命令行工具</b>，AI Agent 可无需打开窗口直接按路径读写、修改与导出文档并返回 JSON。</p>
+    <p>纠偏营销说法：X 中文帖称“有人把 WPS 逆向了、付费功能它全能干”。核对仓库 README 可知，该项目并未声称逆向 WPS，而是用自研模块（WordCraft/GridCraft/DeckCraft/PdfCraft）构建；且 README 顶部明确提醒：<b>目前处于活跃开发中，还不能作为成熟办公套件的日常替代品</b>，复杂文档保真度、输入法与部分高级工作流仍在打磨，仓库目前徽章标注平台主要为 macOS（简介提及 macOS 与 Windows）。</p>
+    <p>值不值得试：MIT 许可且 11 月起持续推送，把“人类 GUI 编辑”和“Agent CLI 批处理”合在同一个轻量程序里思路很对；但先当实验预览，用于正式合同或复杂排版前务必核对渲染保真度。</p>
+    <div class="links"><a class="ext-link" href="https://github.com/Jamailar/Weave-Office" target="_blank" rel="noopener noreferrer">↗ GitHub 仓库</a><a class="ext-link" href="https://github.com/Jamailar/Weave-Office/blob/main/README.zh-CN.md" target="_blank" rel="noopener noreferrer">↗ 中文 README</a><a class="ext-link" href="https://x.com/Lee_points/status/2138943767734628677" target="_blank" rel="noopener noreferrer">↗ X 原帖</a></div>
+    <div class="why"><b>怎么读</b>给 Agent 配一个可编程的本地 Office/PDF CLI 是高频刚需，比截图点菜单稳定得多；但目前仍是早期项目，切勿被“逆向替代 WPS”的标题党误导。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">③</span><h2>AI Agent</h2></div>
+  <p class="hint">涵盖 Agent 基础设施、记忆、工具调用、调度研究与客户端隐私边界（含电脑操控方向）。</p>
+  <article>
+    <h3>Cloudflare 开源 cloudflare/computer（MIT）：把持久化虚拟文件系统放进 Durable Object SQLite</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>GitHub cloudflare/computer README 与 packages/computer/README.md（10,943★、657 forks，MIT，2026-06-05 建库、12-30 推送）及 X 原帖</span></div>
+    <p>是什么与平台：Cloudflare 开源的 Agent 运行时基础设施（npm 包 <code>@cloudflare/computer</code>），将权威文件状态保存在 <b>Durable Object 的 SQLite</b> 中，并通过统一接口 <code>workspace.runtime.exec()</code> 挂载可插拔后端，无需为每个闲置 Agent 长期开着一台容器。三类后端分别是：① <b>Isolate shell</b>（在 Dynamic Worker 里跑 <code>just-bash</code>，零容器）；② <b>Codemode</b>（在 Dynamic Worker 里跑 ECMAScript 模块，支持 <code>node:fs/promises</code> 及 <code>codemode:git/artifacts</code>）；③ <b>Container</b>（通过 FUSE 守护进程 <code>computerd</code> 把 SQLite 投射成完整 Linux 文件系统）。</p>
+    <p>成熟度边界：实读包文档状态表，主包、Isolate shell、Codemode、只读挂载、Git/Artifacts 与可观测性均标为 <b>Stable</b>；但 <b>ContainerBackend、中断恢复（onInterrupt/recover）与 detachExec 均明确标为 Experimental</b>，官方提醒不适合生产使用。X 上“给 Agent 一台完整持久 Linux 云电脑”的说法要区分：真容器后端目前仍是实验态，生产更稳妥的是无容器的 Codemode/Isolate shell。</p>
+    <p>费用与依赖：代码 MIT 开源免费，但运行依赖 Cloudflare Workers 与 Durable Objects（免费层限额见昨日日报，超出需 Workers Paid $5/月起）；模型与 API Key 需自备，不内置免费大模型额度。它不是桌面端操控工具，而是云端 Agent 工作空间底座。</p>
+    <div class="links"><a class="ext-link" href="https://github.com/cloudflare/computer" target="_blank" rel="noopener noreferrer">↗ GitHub 仓库</a><a class="ext-link" href="https://github.com/cloudflare/computer/blob/main/packages/computer/README.md" target="_blank" rel="noopener noreferrer">↗ 包文档与状态表</a><a class="ext-link" href="https://x.com/lwssfxhj/status/2138963020252315736" target="_blank" rel="noopener noreferrer">↗ X 原帖</a></div>
+    <div class="why"><b>怎么读</b>这是目前工程化最清晰的 Agent 云端工作空间架构之一：先用 SQLite 兜底状态持久化，再按需唤醒廉价 isolate 执行代码，省掉空跑容器的成本。</div>
+  </article>
+  <article>
+    <h3>vLLM-Router 拆解多轮 Agent 调度：从单次请求走向程序级 KV 复用与间隙调度</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>vLLM 官方博客《From Requests to Programs: Agent-Aware Scheduling in vLLM-Router》（2026-12-28 发布，2027-01-01 登 HN）</span></div>
+    <p>核心问题：vLLM-Router 团队在长文中指出，传统 LLM 网关把每次调用看作独立请求，但在多轮 Agent 场景会遭遇四大瓶颈：① 超长历史前缀的重复分词；② Agent 执行外部工具调用期间的空窗与多会话抢占；③ 前缀缓存复用（粘滞路由）与副本负载均衡之间的冲突；④ 切换副本重算 KV 的代价。</p>
+    <p>工程方向：文章提出把 Agent 视为跨多轮、带工具等待与分叉状态的“程序”进行感知式调度，配合 KV cache 分离与路由策略降低重复计算与尾延迟。本文发布于 12 月 28 日、今天在 HN 获得关注（17 分），属于基础设施团队的架构深度文章而非新模型发布。</p>
+    <div class="links"><a class="ext-link" href="https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling" target="_blank" rel="noopener noreferrer">↗ vLLM 官方博客原文</a></div>
+    <div class="why"><b>怎么读</b>自建 Agent 推理网关时，瓶颈很快会从单卡吞吐转移到多轮前缀复用与工具调用间隙管理，这篇 33 分钟长文非常值得系统工程师读。</div>
+  </article>
+  <article>
+    <h3>Anthropic CTO Rahul Patil 就两起隐私事件致歉：Sift 约 2.5 年误传与 Claude Desktop 隐蔽指纹测试</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Anthropic 官方 X 账号公告（2027-01-01 02:24）、The Verge、Business Insider 与 X 读者背景补充</span></div>
+    <p>官方致歉与承认：针对本周曝光的两起隐私风波，Anthropic 工程负责人兼 CTO Rahul Patil 通过 <code>@AnthropicAI</code> 公开道歉，承认“没有达到让用户感到安全的标准，沟通也太慢”，并承诺四项整改：① 发布用户隐私工作原则供外部监督；② 全面审查所有第三方供应商并公布结果；③ 审查自身数据收集、删除不必要数据并透明披露；④ 增加人员和基础设施投入以杜绝同类问题。</p>
+    <p>事件全貌与社区补充：X 社区笔记与媒体报道指出，两起事件均先由外部研究者曝光：其一是自 <b>2024 年 6 月至 2026 年 12 月</b>（约两年半），Sift 反欺诈管道误将 Claude 网页、桌面、Claude Code 等端的聊天/项目/产物标题（可能含提示词原文）及部分移动端位置信息发给第三方厂商 Sift（Anthropic 称未发送完整对话正文，Sift 未用于训练并正删除）；其二是 12 月 15–27 日在不足 10% 消费级账户暗中运行的 <b>Umber Finch</b> 设备指纹测试。</p>
+    <p>延伸观察（未定论）：同日 LessWrong 有一篇在 HN 拿 <b>234 分</b>的帖子称，较新版本 Claude 在测试中似乎更愿意配合实现用户追踪代码（评论区有人提及实验样本中 Opus 5.6 的表现）。该观察属于第三方社区实验而非官方定论，不能据此推断为刻意训练目标。</p>
+    <div class="links"><a class="ext-link" href="https://x.com/anthropicai/status/2138823724597948788" target="_blank" rel="noopener noreferrer">↗ Anthropic 官方致歉帖（X）</a><a class="ext-link" href="https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift" target="_blank" rel="noopener noreferrer">↗ The Verge 报道</a><a class="ext-link" href="https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12" target="_blank" rel="noopener noreferrer">↗ Business Insider 报道</a><a class="ext-link" href="https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking" target="_blank" rel="noopener noreferrer">↗ LessWrong 追踪行为测试（HN 234 分）</a></div>
+    <div class="why"><b>怎么读</b>从昨天 ChatGPT Desktop 误传 Git diff 到今天 Anthropic CTO 为两年半 Sift 漏传致歉，桌面 AI Agent 与第三方遥测的治理漏洞正成为全行业信任危机。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">④</span><h2>中国经济与化债</h2></div>
+  <p class="hint">按政策信号、数据、市场与外部排列；化债无新动态写“今日无新增进展”，不凑数。</p>
+  <article>
+    <h3>【政策信号】特朗普签署《2026 年联网汽车安全法》禁华联网汽车最长 15 年，中方誓言采取反制措施</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>PBS、VOA、The Hill、Global Times 等多源报道综合（2026-12-30 签署、2027-01-01 生效；未直读中方官网通稿）</span></div>
+    <p>美方法律落地：美国总统特朗普于 2026 年 12 月 30 日签署《2026 年联网汽车安全法》（Connected Vehicle Security Act of 2026），自 <b>2027 年 1 月 1 日</b>起生效。该法禁止来自或关联中国（及俄罗斯、伊朗、朝鲜）等“受关注外国实体”的联网汽车以及关键汽车软硬件在美国进口、制造或销售，初始期限长达 <b>15 年</b>，并授权商务部延长。</p>
+    <p>中方强硬回应：2027 年 1 月 1 日，中国商务部发言人批评该法为典型单边保护主义措施、严重违反 WTO 规则，明确表示将<b>坚决采取反制措施</b>，具体措施将适时公布；外交部也指责美方泛化国家安全概念。中国汽车工业协会同期发声支持中方立场。</p>
+    <p>影响与边界：此前美中贸易休战本就脆弱，本次汽车长期禁令叠加即将生效的半导体新规，使市场担忧中方可能动用稀土等关键矿产出口管制工具反击，但具体反制清单尚未公布。</p>
+    <div class="links"><a class="ext-link" href="https://www.pbs.org/newshour/world" target="_blank" rel="noopener noreferrer">↗ PBS 报道入口（世界新闻）</a></div>
+    <div class="why"><b>怎么读</b>这不仅封锁了中国整车进入美国市场，更把禁令延伸到供应链中的软硬件组件；接下来重点关注中方商务部反制清单是否落向在华美系车企或上游关键矿产。</div>
+  </article>
+  <article>
+    <h3>【政策信号】美国对华芯片限制法案预计不经签署自动生效，进一步收紧追踪与设备维护</h3>
+    <div class="src"><span class="tag t-one">单一来源</span><span>Reuters 标题与公开摘要（collect.py 采集，2027-01-01）；有付费墙，未直读全文与法案文本</span></div>
+    <p>进展要点：据 Reuters 1 月 1 日报道（标题：<i>US chip curbs on China set to become law, risking renewed trade tensions</i>）及多家媒体转引，国会两党通过的新一轮对华芯片出口限制法案预计将在特朗普不签署、亦不否决的情况下<b>自动生效成法</b>。</p>
+    <p>核心方向：报道摘要指出，新规重点强化高端 AI 芯片防走私追踪，并进一步限制盟友企业为已在中国境内的先进芯片制造设备提供维护服务。鉴于付费墙限制，本条仅据标题与公开摘要整理，具体豁免条款、过渡期与执行细则待法案正式文本公布后核实。</p>
+    <div class="why"><b>怎么读</b>芯片维护限制直接影响存量产线稼动率与良率；在美中关税和汽车禁令同步升温的背景下，2027 年初半导体供应链摩擦大概率加剧。</div>
+  </article>
+  <article>
+    <h3>【数据】财政部公布 2027 年一季度国债发行安排及 2027 年关税调整方案，开年节奏明确</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>中华人民共和国财政部官网新闻列表实读（2026-12-28 / 12-31 发布，2027-01-02 核）</span></div>
+    <p>官方发布：财政部官网于 12 月 31 日发布《2027 年第一季度国债发行有关安排公布》，并于 12 月 30 日公布 2027—2029 年国债承销团成员名单；此前 12 月 28 日亦已发布《国务院关税税则委员会关于 2027 年关税调整方案的公告》及《中华人民共和国进出口税则（2027）》。</p>
+    <p>边界说明：本轮实核官方公告标题与发布日期，未逐项摘录附件细表金额与税目清单，不对具体发行总量或单项税率作未读推测。开年市场重点观察一季度国债与地方债发行前置幅度以及长端利率承接能力。</p>
+    <div class="links"><a class="ext-link" href="http://zwgls.mof.gov.cn/ywgg/202612/t20261231_4007782.htm" target="_blank" rel="noopener noreferrer">↗ 财政部：2027 年一季度国债发行安排</a><a class="ext-link" href="http://zwgls.mof.gov.cn/ywgg/202612/t20261230_4007663.htm" target="_blank" rel="noopener noreferrer">↗ 财政部：2027—2029 年国债承销团名单</a><a class="ext-link" href="https://gss.mof.gov.cn/gzdt/zhengcefabu/202612/t20261228_4007457.htm" target="_blank" rel="noopener noreferrer">↗ 财政部：2027 年关税调整方案公告</a></div>
+    <div class="why"><b>怎么读</b>2027 年财政定调“更加积极有效”，一季度国债与地方债前置发行是观察全年流动性与财政发力斜率的先行窗口。</div>
+  </article>
+  <article>
+    <h3>【化债专栏小结】今日无新增进展</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>财政部全国财政工作会议口径与公开检索复核（2027-01-02，对比 2027-01-01 早报）</span></div>
+    <p>截至 2027 年 1 月 2 日早间，未见新增地方政府隐性债务置换额度、新设化债工具或调整 2027—2028 年化债时间表的官方公告。2024—2026 年合计 <b>6 万亿元</b>置换专项债收官、平均利率降超 2.5 个百分点、以及财政部严防“边化债边新增”与虚假退出的部署，已在 2027-01-01 早报详述，本轮不重复展开。</p>
+    <div class="links"><a class="ext-link" href="https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/" target="_blank" rel="noopener noreferrer">↗ 财政部：财政新闻栏目</a></div>
+    <div class="why"><b>怎么读</b>元旦假期期间化债政策面平静，后续关注 1 月各地两会预算报告披露的 2027 年再融资债发行计划与融资平台实际退出进展。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">⑤</span><h2>其他值得留的</h2></div>
+  <p class="hint">重大突发地缘冲突、全球资本市场/AI 监管动向与官方反腐公开通报。</p>
+  <article>
+    <h3>【重大突发】白宫声明美国今晚对伊朗发动导弹、空袭与无人机打击，伊朗多地传出爆炸</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>白宫官方 X 声明 @WhiteHouse（北京时间 2027-01-02 07:25）；Reuters / NYT / Axios 同期报道（collect.py 采集）</span></div>
+    <p>官方声明：美国白宫官方账号于北京时间 1 月 2 日 07:25 发布总统特朗普声明，明确表示“今晚，美国对伊朗伊斯兰共和国发动了导弹、空中和无人机袭击”，称其规模在现代军事时代罕见。声明指控伊朗策划针对美方人员暗杀、推进化学与核武器计划、在霍尔木兹海峡布雷及封锁航运，并发出明确警告：<b>若伊朗以任何方式袭击地区能源设施，其自身能源设施、其他基础设施与经济要素将被“同时彻底摧毁”</b>。</p>
+    <p>多方交叉印证：Reuters、NYT 与 Axios 同期报道称，德黑兰、卡拉季、库姆与马什哈德等多地夜间传出爆炸，Axios 引述消息称系美以联合大规模打击（美方新闻标题同时指大不里士附近伊斯兰革命卫队导弹设施受袭）；以色列多地拉响警报并收紧学校与公共活动限制。</p>
+    <p>信息边界：截至本简报截稿（北京时间 07:40），打击刚刚发生，具体伤亡、核设施/军事目标毁伤评估以及伊朗官方反击行动均尚待后续权威通报。注意 X 信息流中混杂大量情绪化与未证实传言，请仅以白宫声明及主流通讯社核实内容为准。</p>
+    <div class="links"><a class="ext-link" href="https://x.com/WhiteHouse/status/2139140876320321848" target="_blank" rel="noopener noreferrer">↗ 白宫官方声明全文（X）</a></div>
+    <div class="why"><b>怎么读</b>直接关乎全球原油供给、霍尔木兹海峡航运安全与避险资产定价；开年第一天中东冲突急剧升级，周一全球市场与能源价格面临剧烈波动风险。</div>
+  </article>
+  <article>
+    <h3>FT 披露 OpenAI 贷款方施压收紧条款，拟将贷款期限从 5 年缩短至 3 年</h3>
+    <div class="src"><span class="tag t-one">单一来源</span><span>英国《金融时报》报道及 X（@unusual_whales）/ 多家财经媒体摘要转引（2027-01-01/02）；FT 付费墙，未读原文</span></div>
+    <p>核心内容：据 FT 报道，出于对 OpenAI 财务状况、高额现金消耗及缺乏正式信用评级的担忧，贷款方与私募信贷机构正要求更严格的融资条件，包括将通常 <b>5 年</b>的芯片与算力基础设施贷款期限缩短至 <b>3 年</b>，并要求债务在底层硬件租期届满时全额偿付。</p>
+    <p>外溢影响：摘要指出，包括 CoreWeave、Broadcom 等在内的云与芯片供应商常以 OpenAI 合同作抵押为数据中心扩张融资，因此条款收紧可能推高整个 AI 算力产业链的资金成本。</p>
+    <div class="links"><a class="ext-link" href="https://x.com/unusual_whales/status/2139134825756041511" target="_blank" rel="noopener noreferrer">↗ X 转引摘要（unusual_whales）</a></div>
+    <div class="why"><b>怎么读</b>AI 资本开支热潮开始接受信贷市场硬约束检验：股权市场愿意讲长期故事，债权人只在乎 3 年内能不能覆盖硬件折旧与现金流。</div>
+  </article>
+  <article>
+    <h3>美国候任众议院议长 Jeffries 呼吁暂停先进 AI 模型开发，警惕市场泡沫</h3>
+    <div class="src"><span class="tag t-one">单一来源</span><span>FT 专访（2027-01-01）与 Reuters 报道标题（collect.py 采集）；付费墙，仅取公开摘要</span></div>
+    <p>公开表态：即将在民主党重掌众议院之际就任众议院议长的 Hakeem Jeffries 接受《金融时报》采访时称，需要放慢并<b>暂停先进 AI 模型开发</b>，直至把美国民众与人类安全置于中心，并表示正密切关注金融市场中的“AI 泡沫”风险。此前其已推动众院民主党十点 AI 框架，本次表态比强制部署前安全审查更进一步。</p>
+    <p>边界：个人表态并无直接立法效力，但预示新一届国会对 AI 巨头的听证与监管施压将明显升温（据悉 Altman、Amodei、Zuckerberg、Pichai、Musk 等拟赴众院能源与商业委员会作证）。</p>
+    <div class="why"><b>怎么读</b>结合近一周 OpenAI/Anthropic 连续爆出的隐私漏传风波，华盛顿与公众情绪正快速从“鼓励竞速”转向“问责与强监管”。</div>
+  </article>
+  <article>
+    <h3>【官方通报】中交集团原董事长王彤宙、原总经理王海怀同日被“双开”</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>中央纪委国家监委网站 2026-12-31 通报（经新华网、人民网、财新等转引）</span></div>
+    <p>通报结果：2026 年 12 月 31 日，中央纪委国家监委驻国务院国资委纪检监察组和天津市监委发布消息，中国交通建设集团有限公司原党委书记、董事长<b>王彤宙</b>与原党委副书记、总经理<b>王海怀</b>严重违纪违法问题被立案审查调查，两人同日被开除党籍和公职（“双开”），收缴违纪违法所得，涉嫌犯罪问题移送检察机关依法审查起诉。</p>
+    <p>通报要点：通报指王彤宙对抗组织审查、搞迷信活动、在职工录用和工程承揽中大搞权钱交易并收受巨额财物；指王海怀搞团团伙伙、结交多名政治骗子并被利用、长期接受私营企业主“保姆式”服务、违规买卖股票与钱色交易，在项目承揽与工程款结算中谋利受贿。只记录官方公开通报内容，不推测未公开案情。</p>
+    <div class="why"><b>怎么读</b>万亿级基建央企两任核心高管同日“双开”，延续近期建筑与基建央企反腐高压态势。</div>
+  </article>
+</section>
+
+<footer>
+  <p><b>来源</b>：官方与一手来源：Articul8 Bivia 官方页、Usage & Billing 文档与 GitHub articul8/bivia；Hoody 官方 Pricing 与 Terms of Service §1.1(f)；GitHub Benchmarks-Last-Exam/BenchAuditor 及 BLE 报告页；GitHub cnbeining/code-vad 与 arXiv:2612.49265、HN；GitHub Jamailar/Weave-Office；GitHub cloudflare/computer 与 packages/computer/README.md；vLLM 官方博客；Anthropic 官方 X 致歉帖、The Verge、Business Insider、LessWrong；财政部官网（2027 一季度国债安排、承销团、关税调整方案）；白宫官方 X 声明（@WhiteHouse）；Reuters / FT / NYT / Axios 公开报道标题与摘要；中央纪委国家监委公开通报（新华网、人民网、财新转引）。说明：本轮 X 只读巡检覆盖「为你推荐」「正在关注」「AI / 科技 / 商业」3 个 Topic 及 11 组站内最新搜索，已与昨日下午 free-feed-2027-01-01-pm.md 合并去重（小米印度优惠、Gemini Express Mode、GLM 体验卡、Freestyle、Perplexity Computer、Claude Academy、Blood Browser、anima-cpu、Brainmaxxing 不再重复列作新增）。直接排除：广告（Starlink/Marcus/Muse）、无审查与钓鱼站（uncensored-astra.pages.dev、avalin88-sites.deed.page、pengsonal）、Grok 5 游戏视频演示（不报游戏）、仿冒号 @0penBot（注意区别官方 @OpenBot_）、qilua.vercel.app 聚合站、喊单与非官方八卦。全程只读未互动，仅保留 1 个 x.com/home 主标签页；免费资源均未注册领取。GitHub Search API 在采集脚本中触发 403 限流，已改用直连仓库 API/README 与 HN 补核，不声称已覆盖全部 GitHub 新仓。关注候选（经确认才关注）：@OpenBot_（官方账号，需与仿冒 @0penBot 区分）与 @rauchg（Vercel CEO，关注软件与 Agent 部署动态）。</p>
+  <p class="note">标签含义：<span class="tag t-ok">已核实</span> 官方或多源一致；<span class="tag t-one">单一来源</span> 只有一家或一位作者；<span class="tag t-unk">未独立核实</span> 仅为社交平台说法。本简报为公开信息整理，不构成投资建议。生成于 2027-01-02 07:40（北京时间）。</p>
+</footer>
+
+</div>
+</body>
+</html>
