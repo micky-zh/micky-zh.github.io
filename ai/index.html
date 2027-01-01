@@ -19,6 +19,27 @@ article h2{margin:6px 0}article p{margin:6px 0;color:var(--mut)}.warn{color:var(
 <h1>AI</h1>
 <p class="sub">收录核实过的 AI 产品与开源、AI Agent（产品设计、记忆、长任务、工具调用、多 Agent 协作、研究报告），以及已确认工具的简洁使用说明。完整免费策略与领取记录见<a href="../claimed/">已确认</a>。</p>
 
+<article><span class="tag">AI 浏览器 · MIT · 约 6,024★ · v0.1.x 早期 · 2027-01-01</span>
+<h2>Blood Browser 开源：约 26 MB 单文件无头浏览器，不打包 Chromium，可经 MCP、CDP 与 WebDriver 接入 Agent</h2>
+<p>项目是什么：<code>context-dot-dev/blood-browser</code>，MIT 许可，GitHub 核验时约 <b>6,024★、491 forks</b>，2026-12-25 建库，2027-01-01 仍更新，最新 release 为 v0.1.14（2026-12-31 UTC）。它是用 Blood 从零编写、<b>不含 Chromium</b> 的单个约 <b>26 MB</b> 无头浏览器二进制，可执行页面 JS 并输出最终 HTML/Markdown/文本/链接/JSON，也能截图、导出 PDF，以及 click、type、login、checkout 等交互。</p>
+<p>怎么接：可用 <code>npx -y @context-dot-dev/blood-browser@latest html example.com</code> 或 GitHub 安装指引；<code>serve --cdp</code> 对接 Playwright/Puppeteer，<code>serve --webdriver</code> 对接 Selenium，内置 <code>mcp</code> 子命令供 Claude Code、Codex、Cursor 等 Agent 工具调用。适合轻量抓取、页面渲染和给 Agent 提供浏览器工具。</p>
+<p class="warn"><b>边界与平台限制：</b>官方预编译二进制 Linux x64 需 AVX2，Arm64 需 Armv8.2 dot-product，glibc≥2.28；Windows x64 需 AVX2；Armv8.0/8.1（含 Raspberry Pi 4）不在已发布二进制支持范围，源码自编未验证。本机为 aarch64，未核对 CPU 特性也未运行。README 自报基准（如 933 页 29 MB 对比 Headless Chromium 1,011 MB）为项目方测试，未独立复测，README 自己也承认重站差距缩小、Chrome 在部分场景更优；X 原帖的“1.88G→56M”和“5,675★”是个人实测与过时数据，不当作事实。项目仍处 v0.1.x 早期，不建议直接替换成熟生产浏览器。</p>
+<p><a href="https://github.com/context-dot-dev/blood-browser">GitHub →</a> · <a href="https://github.com/context-dot-dev/blood-browser/releases">Releases →</a> · <a href="https://x.com/zhanx888/status/2138568153928011882">X 原帖 →</a></p></article>
+
+<article><span class="tag">Claude Code 记忆 · MIT · 约 2,474★ · 2026-02 后无代码更新</span>
+<h2>Brainmaxxing：给 Claude Code 的 MIT 极简记忆技能包，记忆存本地 Markdown，6 个 skills + 2 个 hooks</h2>
+<p>项目是什么：<code>poteto/brainmaxxing</code>，MIT 许可，GitHub 核验时约 <b>2,474★、186 forks</b>；建库与最后推送均为 <b>2026-02-27</b>，近 10 个月没有代码更新（4 个 open issues、无 release）。今天被 X 热传不等于发了新版本。它是一套为 Claude Code 设计的轻量持久记忆工作法：记忆保存在本地 Markdown vault（可直接用 Obsidian 翻查、修改），会话开始自动注入索引。</p>
+<p>怎么用：包含 6 个 skills——<code>brain</code>（读取与维护记忆）、<code>reflect</code>（会话后写入记忆）、<code>ruminate</code>（翻查历史会话）、<code>meditate</code>（审查、修剪记忆并改写 skills）、<code>plan</code>、<code>review</code>；另有 2 个 hooks 负责自动索引。安装方式是让 Claude Code 按仓库指引复制 <code>brain/</code>、<code>.agents/skills/</code>、<code>.claude/hooks/</code> 并合并 settings 与 CLAUDE.md，不是通用插件。</p>
+<p class="warn"><b>边界：</b>只面向 Claude Code；作者仅按自己的工作流自用测试，仓库没有独立评测或效果数据。X 帖“越用越聪明、自己改技能”属体验描述——机制上 <code>meditate</code> 确实会修改本地记忆与技能文件，启用前应审阅 hooks 与工具权限。代码 MIT、免费，但底层模型仍按 Claude 订阅或 API 计费；项目长期未更新，更适合借鉴其记忆流程，而非当作维护活跃的依赖。本轮未安装或运行。</p>
+<p><a href="https://github.com/poteto/brainmaxxing">GitHub →</a> · <a href="https://x.com/Huahuazo/status/2138887193812746674">X 原帖 →</a></p></article>
+
+<article><span class="tag">本地生图 · CPU 推理 · 代码 MIT · 模型非商用 · x86_64 · v1.5</span>
+<h2>anima-cpu v1.5：无 GPU 的 Linux x86_64 用 CPU 跑 Anima 生图，Q4 模型约 2.1 GB，新增 --fast 模式</h2>
+<p>项目是什么：<code>sepiablue-ai/anima-cpu</code>，MIT，核验时约 <b>326★、27 forks</b>，2026-12-13 建库、2027-01-01 仍更新；最新 release <b>v1.5</b> 发布于 2026-12-31 08:50 UTC。它是非官方项目，与 CircleStone Labs、stable-diffusion.cpp、SnapRef 无关：用 stable-diffusion.cpp 加 Q4 低配模型，在<b>无 GPU、约 1.1 GB 空闲内存</b>的 Linux x86_64 上生成 Anima 插画；提供 WebUI，支持 LoRA 转换与 SnapRef 单图参考。</p>
+<p>v1.5 变化：新增 <code>--fast</code> 快速模式。作者实测 832×1216 文生图从 127.6 秒降至 77.7 秒（约 -39%），LoRA 从 126.6 秒降至 79.6 秒（约 -37%），SnapRef 从 154.7 秒降至 95.8 秒（约 -38%）；快速模式细节少于常规模式，全身小脸会自动重绘因而更耗时。常规模式不变，低于 98 万像素会自动走普通模式。</p>
+<p class="warn"><b>许可与平台边界：</b>仅支持 Linux x86_64（glibc≥2.38），模型下载约 2.1 GB；ARM64/aarch64（本机）不支持或未验证。仓库脚本与文档为 MIT，但下载的 <b>Anima 模型与 SnapRef v3 是 CircleStone Labs Non-Commercial License（非商用）</b>，README 称生成输出可商用；<code>anima-q4.gguf</code> 为第三方量化改版、非官方。免费指本地运行不耗 API 额度，不是零成本（需 CPU 时间与磁盘）；X 的“NSFW”等卖点不展开，本轮未下载或运行。</p>
+<p><a href="https://github.com/sepiablue-ai/anima-cpu">GitHub →</a> · <a href="https://github.com/sepiablue-ai/anima-cpu/releases">Releases →</a> · <a href="https://x.com/ojigineko_tips/status/2138576623503061018">X 原帖 →</a> · <a href="https://x.com/sep_is_heim/status/2138568537803551024">作者原帖 →</a></p></article>
+
 <article><span class="tag">AI 开源 · 2027-01-01 · 285B MoE · Apache-2.0 · 国产算力训练</span>
 <h2>中国电信开源 Xing4.1-Flash：285B 总参、17B 激活，官方称用 8,192 张昇腾 910C 训练并支持原生 1M 上下文</h2>
 <p>中国电信人工智能技术有限公司开源 <b>Xing4.1-Flash</b>，采用稀疏 MoE、MLA、DSA 与 IndexShare，总参数 <b>285B</b>、每 token 激活约 <b>17B</b>，原生支持 <b>1M 上下文</b>。模型卡标注 <b>Apache-2.0</b>（GitHub 仓库元数据未显示许可证）；原生权重为 MindSpore 格式，同时提供转换后的 PyTorch safetensors，可用 Transformers、SGLang、vLLM 加载，并非只能在昇腾上推理。</p>
