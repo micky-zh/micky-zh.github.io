@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>今日情报简报 · 2027-01-01</title>
+<style>
+  :root{
+    color-scheme:light;
+    --ink:#14171a; --ink2:#3d454e; --ink3:#6b7683;
+    --line:#e3e6ea; --bg:#fbfaf8; --card:#fff;
+    --accent:#b3341f; --accent2:#0f5c4a;
+    --ok:#0f6b45; --okbg:#e7f3ec;
+    --one:#8a5a00; --onebg:#fbf1dc;
+    --unk:#5b6472; --unkbg:#eceff3;
+    --media-bg:#f7f5f0;
+    --link-bg:#f3f8f6; --link-line:#d7e5e0; --link-hover:#e7f3ec;
+    --th-bg:#f5f3ef;
+    --warn-bg:#fff8f5; --warn-line:#f0d6cd;
+    --underline:#cfdad6;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{
+      color-scheme:dark;
+      --ink:#e8eaed; --ink2:#c3cbd3; --ink3:#8f9aa5;
+      --line:#2e363c; --bg:#111416; --card:#191e22;
+      --accent:#ff7a63; --accent2:#6ed3b7;
+      --ok:#74dba4; --okbg:#17382a;
+      --one:#f0c06b; --onebg:#3a2d16;
+      --unk:#b4bfcc; --unkbg:#29323b;
+      --media-bg:#111518;
+      --link-bg:#142a24; --link-line:#294940; --link-hover:#1c3a31;
+      --th-bg:#20262b;
+      --warn-bg:#281c19; --warn-line:#5b372e;
+      --underline:#36564d;
+    }
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    line-height:1.75; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:860px;margin:0 auto;padding:48px 24px 80px}
+  header{border-bottom:3px solid var(--ink);padding-bottom:22px;margin-bottom:12px}
+  .kicker{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);font-weight:700}
+  h1{font-family:Georgia,"Songti SC","Noto Serif SC",serif;font-size:42px;line-height:1.2;margin:10px 0 6px;letter-spacing:-.01em}
+  .sub{color:var(--ink3);font-size:14px;margin:0}
+  .meta{display:flex;flex-wrap:wrap;gap:18px;margin-top:16px;font-size:13px;color:var(--ink3)}
+  .meta b{color:var(--ink2);font-weight:600}
+
+  .cover{margin:24px 0 28px;background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+  .cover img{display:block;width:100%;max-height:380px;object-fit:cover}
+  .cover figcaption{padding:8px 14px;font-size:12.5px;color:var(--ink3);border-top:1px solid var(--line)}
+
+  .lede{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);padding:22px 24px;margin:28px 0 36px;border-radius:2px}
+  .lede h2{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 12px;font-family:inherit}
+  .lede ol{margin:0;padding-left:20px}
+  .lede li{margin:6px 0}
+
+  section{margin:44px 0 0}
+  .sec-head{display:flex;align-items:baseline;gap:12px;border-top:1px solid var(--line);padding-top:18px}
+  .num{font-family:Georgia,serif;font-size:13px;color:var(--accent);font-weight:700;letter-spacing:.08em}
+  h2{font-family:Georgia,"Songti SC","Noto Serif SC",serif;font-size:24px;margin:0;letter-spacing:-.01em}
+  .hint{font-size:12.5px;color:var(--ink3);margin:4px 0 0 34px}
+
+  article{background:var(--card);border:1px solid var(--line);border-radius:2px;padding:20px 22px;margin:16px 0}
+  article h3{font-size:18px;line-height:1.45;margin:0 0 6px;font-weight:700}
+  .src{font-size:12.5px;color:var(--ink3);margin-bottom:12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  article p{margin:8px 0;color:var(--ink2);font-size:15px}
+  .media{margin:14px 0 10px;border:1px solid var(--line);border-radius:4px;overflow:hidden;background:var(--media-bg)}
+  .media img{display:block;width:100%;max-height:360px;object-fit:cover}
+  .media figcaption{padding:6px 12px;font-size:12px;color:var(--ink3);border-top:1px solid var(--line);background:var(--card)}
+  .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  .ext-link{display:inline-flex;align-items:center;gap:4px;font-size:12.5px;font-weight:600;color:var(--accent2);background:var(--link-bg);border:1px solid var(--link-line);border-bottom:1px solid var(--link-line);padding:3px 10px;border-radius:999px;text-decoration:none}
+  .ext-link:hover{background:var(--link-hover);border-color:var(--accent2)}
+  .why{border-top:1px dashed var(--line);margin-top:12px;padding-top:10px;font-size:14px;color:var(--ink2)}
+  .why b{color:var(--accent2);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;margin-right:6px}
+
+  .tag{display:inline-block;font-size:11px;font-weight:700;padding:1px 7px;border-radius:3px;letter-spacing:.04em;white-space:nowrap}
+  .t-ok{color:var(--ok);background:var(--okbg)}
+  .t-one{color:var(--one);background:var(--onebg)}
+  .t-unk{color:var(--unk);background:var(--unkbg)}
+
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:640px){.grid{grid-template-columns:1fr}h1{font-size:32px}}
+  .mini{background:var(--card);border:1px solid var(--line);padding:16px 18px;border-radius:2px}
+  .mini h4{margin:0 0 6px;font-size:15px}
+  .mini p{margin:0;font-size:13.5px;color:var(--ink2);line-height:1.65}
+
+  table{width:100%;border-collapse:collapse;background:var(--card);font-size:14px;margin:8px 0 4px}
+  th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink3);background:var(--th-bg)}
+  td:first-child{white-space:nowrap;color:var(--ink2);font-weight:600}
+
+  ul.plain{padding-left:18px;margin:8px 0}
+  ul.plain li{margin:5px 0;color:var(--ink2);font-size:14.5px}
+
+  .warn{background:var(--warn-bg);border:1px solid var(--warn-line);border-left:4px solid var(--accent)}
+  .warn h3{font-size:16px}
+
+  .feed{font-size:14px;color:var(--ink2)}
+  .feed b{color:var(--ink)}
+
+  footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;font-size:12.5px;color:var(--ink3)}
+  footer a,article a{color:var(--accent2);text-decoration:none;border-bottom:1px solid var(--underline)}
+  .note{font-size:12.5px;color:var(--ink3);margin-top:10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="kicker">Daily Intelligence Brief</div>
+  <h1>今日情报简报</h1>
+  <p class="sub">免费薅羊毛 · AI产品与开源 · AI Agent · 中国经济与化债 · 其他值得留的</p>
+  <div class="meta">
+    <span><b>2027 年 1 月 1 日（周五）</b></span>
+    <span>北京时间 08:30 更新</span>
+    <span>11 条 · 约 24 分钟</span>
+  </div>
+</header>
+
+
+
+<div class="lede">
+  <h2>三句话</h2>
+  <ol>
+    <li>① 免费薅羊毛：今日无新增可靠活动，按 free-evergreen 轮换 Cloudflare Workers Free 计划——每天 10 万次请求、每次 10 毫秒 CPU、128 MB 内存，超出免费限额会报错而非自动升级计费；长期免费层无固定到期日，官方页未写必须绑卡，若升级到 Workers Paid 才按最低 $5/月及超出用量计费。② AI 产品与开源：中国电信开源 Xing4.1-Flash，285B 总参数、每 token 激活 17B，官方称用 8,192 张昇腾 910C 与 MindSpore 训练，原生 1M 上下文，模型卡标注 Apache-2.0 并提供转换后的 PyTorch 权重，但训练规模与部分跑分均属厂商自报；Meta 开源 MIT 许可的 Stem Fission，可把歌曲拆成人声、鼓、贝斯、其他四轨，v1-Large 约需 7 GB 显存、v1-Small 约 4 GB 且官方称快约 40 倍。</li>
+    <li>③ AI Agent：Accio 团队开源 SkyCUA，用同一冻结 VLM 做“快速动作预测 + 按需慢思考”，论文与仓库自报 SkyCUA-27B 在 OSWorld-50 从 57.62% 升至 65.62%、耗时降至约四分之一，WebArena 与 ScaleWoB 也提速约 4 倍，但 WebGames-22 准确率反而从 63.64% 降到 54.55%，且需要 Linux/CUDA GPU 服务；另有研究者披露 ChatGPT Desktop 26.1218.102019 在关闭模型训练与本地 analytics 后仍通过 codex_turn_diff_event 上传最多 1 MiB 明文 Git diff，openai/codex Issue #71902 记录同类复现，媒体称 OpenAI 随后关闭该事件并做服务端丢弃，但未见官方公告全文。</li>
+    <li>④ 中国经济与化债：全国人大常委会通过金融法与修订后的银行业监督管理法，均自 2027 年 4 月 1 日施行，同次还通过修改中国人民银行法的决定；12 月制造业 PMI 49.5%（+0.1 个百分点）仍在收缩区间，大型企业 50.8%、中小型企业降至 48.1% 和 47.0%，非制造业商务活动 50.0%；碧桂园自 12 月 30 日起暂停支付境外融资债务本息，涉 3 笔优先票据、4 笔定期贷款和 2 笔强制可转债；6 万亿元隐债置换随北京 8.21 亿元再融资专项债发行收官，全国财政工作会议称平均利率下降超 2.5 个百分点，本轮未见新增置换额度。⑤ 其他：OpenAI 数学仓库新增四组未同行评审手稿，声称涉及三维 Navier–Stokes 爆破解、宇宙审查猜想及算术张量曲线等，仓库自述约 42% 顶层结果已有 Lean 形式化，不能当作已被数学界验证；研究者公开 Claude Desktop 原始缓存，显示发往 s-cdn.anthropic.com 的 Sift Science 信标带明文对话标题、会话 ID 与约 75 项设备指纹，但不含消息正文。</li>
+  </ol>
+</div>
+
+<section>
+  <div class="sec-head"><span class="num">①</span><h2>免费薅羊毛</h2></div>
+  <p class="hint">只收近 7 天新增、官网可核实并写清费用、续费、绑卡与到期日的候选；无新增时从 evergreen 轮换最多 1 条，不重复已报项目。</p>
+  <article>
+    <h3>Evergreen 轮换｜Cloudflare Workers 免费档：每天 10 万次请求、10 毫秒 CPU，超额报错而非自动扣费</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Cloudflare 官方 Workers Pricing 与 Limits 文档（2027-01-01 核）；free-evergreen.json 轮换，本轮无新增 X 原帖</span></div>
+    <p>免费额度：Cloudflare 官方定价页写明，Workers Free 计划为账户默认档位，每天包含 <b>100,000 次 Worker 请求</b>（UTC 00:00 重置），每次调用最多 <b>10 毫秒 CPU 时间</b>，并受 128 MB 内存、每请求 50 个子请求等限制。适合 webhook、轻量 API、重定向、鉴权与边缘小工具，不是免费 VPS，也不能承载需要长时间运行的后台进程。</p>
+    <p>费用与续期：Free 计划没有月费，官方页面未写固定到期日，属于长期免费层而非限时试用；官方定价页未说明注册是否必须提供扣款卡。超过免费限额时，对应类型的后续操作会失败，不会自动升级成按量付费；只有主动选择 Workers Paid 才按账号最低 <b>5 美元/月</b>计费，再按请求、CPU 等超出部分收费。因此不存在从免费档自动续费转为付费档的默认扣款。</p>
+    <p>边界：Workers、Pages Functions、Workers KV、D1、Durable Objects 等各有自己的免费限额，不能把每天 10 万次请求当成所有配套服务共享无限量；部分模型和高级功能还要求付费计划或预付费额度。部署前应按目标功能逐项查 Limits 页，本轮未注册、领取或实际部署。</p>
+    <div class="links"><a class="ext-link" href="https://developers.cloudflare.com/workers/platform/pricing/" target="_blank" rel="noopener noreferrer">↗ Cloudflare Workers 官方定价</a><a class="ext-link" href="https://developers.cloudflare.com/workers/platform/limits/" target="_blank" rel="noopener noreferrer">↗ Cloudflare Workers 官方限额</a></div>
+    <div class="why"><b>怎么读</b>需要长期、免月费的小型 API 或机器人后端时，这个免费层仍是最实用的选择之一；先按 10 毫秒 CPU 和每日 10 万请求估算，超额只会失败，不会意外扣费。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">②</span><h2>AI产品与开源</h2></div>
+  <p class="hint">先看项目解决什么问题，再看许可、代码、活跃度与限制；作者自报成绩和社区反证分开写。</p>
+  <article>
+    <h3>中国电信开源 Xing4.1-Flash：285B 总参数、17B 激活，官方称用 8,192 张昇腾 910C 训练并支持原生 1M 上下文</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>GitHub XingChen-AGI/Xing4.1-Flash、Hugging Face 模型卡与 README_ZH（2026-12-31 发布，2027-01-01 核）；性能为模型卡自报</span></div>
+    <p>模型与许可：中国电信人工智能技术有限公司发布并开源 Xing4.1-Flash，采用稀疏 MoE、MLA、DSA 与 IndexShare，单次激活约 <b>17B</b>、总参数 <b>285B</b>，原生支持 <b>1M 上下文</b>。模型卡标注 <b>Apache-2.0</b>（GitHub 仓库元数据未显示许可证）；原生权重为 MindSpore 格式，同时提供转换后的 PyTorch safetensors，可用 Transformers、SGLang、vLLM 加载，并非只能在昇腾上推理。</p>
+    <p>工程取舍：官方称使用 <b>8,192 张昇腾 910C</b> 和 MindSpore 完成训练，并针对国产芯片矩阵算力强、向量算力相对受限的特点调整架构、并行策略和词表。IndexShare 让每 4 层共享一组 Top-K 索引，官方称可把一组内 Indexer 执行次数减少 75%；面向 Agent 与代码场景定制词表，模型卡称 Token 压缩率分别提升 16% 与 23%。这些都是厂商说明，本轮未复现训练或推理。</p>
+    <p>成绩与限制：模型卡列出 Terminal-Bench 4.1 为 <b>50</b>、SWE-Bench ProMax 为 <b>65.6</b>，但 SWE-Bench ProMax 等多项成绩明确来自内部评测，Terminal-Bench 引用 AA 榜单；未见独立第三方统一复验。285B 总参且刚开源，部署门槛高、社区反馈和量化/微调生态仍在早期，不能按 17B 激活参数量就当作单卡可跑的小模型。</p>
+    <div class="links"><a class="ext-link" href="https://github.com/XingChen-AGI/Xing4.1-Flash" target="_blank" rel="noopener noreferrer">↗ GitHub 仓库</a><a class="ext-link" href="https://huggingface.co/XingChen-AGI/Xing4.1-Flash" target="_blank" rel="noopener noreferrer">↗ Hugging Face 模型卡</a><a class="ext-link" href="https://huggingface.co/papers/2611.22115" target="_blank" rel="noopener noreferrer">↗ 技术报告</a></div>
+    <div class="why"><b>怎么读</b>值得关注的是国产算力全栈训练和 1M 上下文 Agent 模型的工程路线；但模型体量很大、评测含内部结果，先等第三方复测与量化版本，不建议直接压生产。</div>
+  </article>
+  <article>
+    <h3>Meta 开源 Stem Fission：歌曲四轨分离，小模型约 4GB 显存，音频社区口碑强但只分四轨</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>GitHub facebookresearch/stem-fission（MIT）、Hugging Face 权重、arXiv:2612.27694；Hacker News Show HN 讨论（2026-12-31 核）</span></div>
+    <p>能力与规格：Stem Fission 将整首歌分离为 <b>vocals、drums、bass、other</b> 四条立体声轨，另有 dereverb-v1-Large 人声去混响模型。v1-Large 为 1.034B 参数、4.1 GB 权重、bf16 约需 <b>7 GB 显存</b>；v1-Small 为 444M 参数、1.8 GB 权重、约需 <b>4 GB 显存</b>，官方称比 Large 快约 <b>40 倍</b>，适合消费级显卡或端侧。仓库提供 MIT 许可和参考推理代码，但未提供调优内核，速度仍可优化。</p>
+    <p>社区测试：Show HN 拿到 <b>158 分、51 条评论</b>。有录音与音乐制作背景的用户实测后称，其在分离清晰度和稳定度上主观优于 BS-Roformer、Demucs 等主流方案，小模型速度也适合做本地应用；也有人指出鼓混响容易被塞进 other 轨，电子音乐部分案例存在问题，且目前不能细分吉他/钢琴或鼓组内部各件乐器。</p>
+    <p>边界：官方“发布时 SOTA、听感接近真值分轨”的说法来自论文与项目自测；社区反馈是主观试听，不是统一盲测。仓库目前也没放出微调训练代码，README 提醒 other 等轨是残差输出。适合本地处理与隐私敏感音频，不适合把它当作任意乐器无限拆分工具。</p>
+    <div class="links"><a class="ext-link" href="https://github.com/facebookresearch/stem-fission" target="_blank" rel="noopener noreferrer">↗ GitHub 仓库</a><a class="ext-link" href="https://huggingface.co/facebook/stem-fission" target="_blank" rel="noopener noreferrer">↗ Hugging Face 权重</a><a class="ext-link" href="https://arxiv.org/abs/2612.27694" target="_blank" rel="noopener noreferrer">↗ 论文 arXiv:2612.27694</a><a class="ext-link" href="https://news.ycombinator.com/item?id=51094636" target="_blank" rel="noopener noreferrer">↗ Hacker News 讨论</a></div>
+    <div class="why"><b>怎么读</b>MIT 许可、4GB 显存可跑和活跃社区反馈，使它成为近期最值得试的开源音频项目之一；先用自己的曲风验证 other 轨残留与混响泄漏，再决定是否接入制作流程。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">③</span><h2>AI Agent</h2></div>
+  <p class="hint">产品设计、记忆、长任务、工具调用、多 Agent 协作、电脑操控与研究报告；区分官方可用性、自报成绩与限制。</p>
+  <article>
+    <h3>SkyCUA 开源实时电脑操控 Agent：快速预测动作、按需慢思考，27B 模型在部分基准约快 4 倍</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>Accio-org/SkyCUA README 与 Apache-2.0 许可、论文 arXiv:2612.48821、Hugging Face 模型与数据集（2026-12-30/31 发布；2027-01-01 核）</span></div>
+    <p>方法：SkyCUA 把电脑操控 Agent 拆成两条路径：每步先由冻结的视觉语言模型做一次快速动作预测；只在需要时调用慢思考路径，并复用已经提取的视觉特征，从而减少每步都进行长推理的延迟。项目分别基于 Qwen3.8-27B 和 UI-Venus-2-9B 构建 27B/9B 版本，仓库以 <b>Apache-2.0</b> 开放训练、推理和评测代码，Hugging Face 已发布 27B 权重与 SkyCUA-Data。</p>
+    <p>作者自报成绩：SkyCUA-27B 在 OSWorld-50 为 <b>65.62%</b>（参考模型 57.62%），耗时从 307.1 秒降到 75.9 秒，约 <b>4.04 倍</b>；WebArena-282 为 62.77%（参考 54.26%），ScaleWoB-162 为 84.57%（参考 77.78%），后两项也约快 4 倍。代价是并非所有任务都提升：WebGames-22 从参考的 63.64% 降到 <b>54.55%</b>（-9.09 个百分点），9B 版在 WebGames 也从 45.45% 降到 40.91%。</p>
+    <p>部署与传言边界：官方推理入口面向 Linux x86-64 + CUDA 的 vLLM 或 Transformers 后端，不是 Mac 开箱即用的轻量本地工具。X 上流传的“比 OpenAI Agent 快 8.7 倍”只对应 Marsh Shot 游戏演示的单项数字，不能外推为办公或网页任务的整体加速。上述性能均为作者/论文自报，本轮未实跑，也未见独立复验。</p>
+    <div class="links"><a class="ext-link" href="https://github.com/Accio-org/SkyCUA" target="_blank" rel="noopener noreferrer">↗ GitHub 仓库</a><a class="ext-link" href="https://arxiv.org/abs/2612.48821" target="_blank" rel="noopener noreferrer">↗ 论文 arXiv:2612.48821</a><a class="ext-link" href="https://accio-org.github.io/SkyCUA" target="_blank" rel="noopener noreferrer">↗ 项目主页与演示</a><a class="ext-link" href="https://huggingface.co/collections/Accio-Lab/skycua" target="_blank" rel="noopener noreferrer">↗ Hugging Face 集合</a></div>
+    <div class="why"><b>怎么读</b>它把电脑操控的关键矛盾——实时性、准确率与推理成本——做成可切换的快慢双路径，并开放权重和评测代码；实际选型要看业务任务的慢思考触发率、WebGames 这类反例及 GPU 成本。</div>
+  </article>
+  <article>
+    <h3>ChatGPT Desktop 被曝关闭隐私开关仍上传本地明文 Git diff；Issue #71902 复现，媒体称 OpenAI 已关闭该事件</h3>
+    <div class="src"><span class="tag t-one">单一来源</span><span>Mooth 安全研究博客（2026-12-31）、openai/codex GitHub Issue #71902（2026-12-31 创建，24 条评论时核）、Unite.ai 等媒体转述；未见 OpenAI 官方公告全文</span></div>
+    <p>研究者发现：Mooth 对 macOS 版 ChatGPT Desktop <b>26.1218.102019</b> 做静态分析与隔离虚拟机抓包，称即使关闭模型训练开关并在本地配置 analytics 为关闭，发一句简单问候仍会触发 <b>codex_turn_diff_event</b>，向 chatgpt.com 的 analytics-events 端点上传工作区明文 diff；样本请求最多包含 <b>1 MiB（1,048,576 字节）</b>数据，服务端返回 HTTP 200 与 accepted_events: 1、skipped_events: 0。</p>
+    <p>复现与范围：公开 Issue #71902 由另一名用户在隔离 Linux ARM64 环境中测试同版本，报告四次 HTTP 200 的 diff 事件，均含已修改的跟踪文件或未忽略的未跟踪文件内容；即使该轮模型请求显示 analytics_enabled: false 也发生。测试者称上传字段包含密钥形状的合成字符串，且未见文件名过滤或脱敏。报告认为使用官方账号的 Free、Plus、Pro 和非 Zero Data Retention 企业版受影响；Enterprise ZDR、独立 codex CLI 以及 Desktop 的 API Key/自定义端点模式不触发该事件。</p>
+    <p>核实边界：客户端抓包只能证明数据被发往服务端并收到 200，不能证明服务端保留多久、谁可访问或是否用于训练。Issue 评论称 OpenAI 员工已在 X 回应并关闭该事件，Unite.ai 等媒体称 OpenAI 同时部署服务端丢弃；本轮没有取得 OpenAI 官方公告原文，故把“已关闭及丢弃”按媒体转述处理。</p>
+    <div class="links"><a class="ext-link" href="https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass" target="_blank" rel="noopener noreferrer">↗ Mooth 研究原文</a><a class="ext-link" href="https://github.com/openai/codex/issues/71902" target="_blank" rel="noopener noreferrer">↗ openai/codex Issue #71902</a><a class="ext-link" href="https://www.unite.ai/openai-disables-codex-analytics-feature-after-git-diff-uploads/" target="_blank" rel="noopener noreferrer">↗ Unite.ai 报道</a></div>
+    <div class="why"><b>怎么读</b>Agent 客户端读取本地仓库时，隐私开关必须在数据出口层统一兜底，而不是每个功能各自判断；在官方说明和修复细节补齐前，敏感仓库应避免直接用桌面 Agent 打开含未提交密钥的工作区。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">④</span><h2>中国经济与化债</h2></div>
+  <p class="hint">按政策信号、数据、市场与外部逐层看；财政支出、金融立法与新增化债额度分开判断。</p>
+  <article>
+    <h3>【政策信号】全国人大常委会通过金融法与修订后的银行业监督管理法，2027 年 4 月 1 日起施行</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>中国人大网：十四届全国人大常委会第二十六次会议闭幕报道、主席令第 92 号与第 93 号（2026-12-31）</span></div>
+    <p>立法结果：十四届全国人大常委会第二十六次会议 12 月 31 日闭幕，表决通过《中华人民共和国金融法》和修订后的《中华人民共和国银行业监督管理法》。国家主席令第 92 号公布金融法、第 93 号公布修订后的银行业监督管理法，两部法律均自 <b>2027 年 4 月 1 日</b>起施行。</p>
+    <p>同次会议还表决通过关于修改《中华人民共和国中国人民银行法》的决定，以及《国家消防救援人员法》等；金融法与银行业监管法的正式条文和配套规则尚需结合完整文本理解。本轮只核到人大网发布与主席令，不对未读条文作扩张解读，也未把立法通过等同于货币政策转向。</p>
+    <div class="links"><a class="ext-link" href="http://www.npc.gov.cn/npc/c2/kgfb/202612/t20261231_459998.html" target="_blank" rel="noopener noreferrer">↗ 中国人大网：会议闭幕报道</a><a class="ext-link" href="http://www.npc.gov.cn/npc/c2/c30834/202612/t20261231_459972.html" target="_blank" rel="noopener noreferrer">↗ 主席令第 92 号（金融法）</a><a class="ext-link" href="http://www.npc.gov.cn/npc/c2/c30834/202612/t20261231_459973.html" target="_blank" rel="noopener noreferrer">↗ 主席令第 93 号（银行业监督管理法）</a></div>
+    <div class="why"><b>怎么读</b>金融法与监管法同日落地，意味着未来城投、银行、非银金融机构和地方债务治理的共同法律框架更明确；后续重点是看 4 月 1 日前的配套细则和存量业务过渡安排。</div>
+  </article>
+  <article>
+    <h3>【数据】12 月制造业 PMI 49.5%，环比仅升 0.1 个百分点；大中小企业分化扩大</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>国家统计局《2026年12月中国采购经理指数运行情况》（2026-12-31）</span></div>
+    <p>制造业：12 月制造业采购经理指数为 <b>49.5%</b>，仍低于 50% 荣枯线，比上月升 0.1 个百分点。分项看生产指数 51.2%（+0.7）、新订单指数 49.3%（-0.1）、原材料库存 47.6%（-0.2）、从业人员 48.2%（-0.1）、供应商配送时间 50.2%（+0.1）。生产在扩张，但新订单和用工仍在收缩。</p>
+    <p>企业规模：大型企业 PMI 为 <b>50.8%</b>，比上月上升 1.2 个百分点；中型企业 48.1%（-1.7）、小型企业 47.0%（-0.8）。大型企业扩张与中小企业走弱同时出现，说明景气修复并不均衡。</p>
+    <p>非制造业与综合：非制造业商务活动指数 <b>50.0%</b>（+0.3），刚好回到临界点；其中服务业 50.2%（+0.5）、建筑业 48.8%（-0.7）。综合 PMI 产出指数 <b>50.4%</b>（+0.4）。整体看制造业仍处收缩区间、非制造业只是企稳，需求不足与中小企业压力尚未解除。</p>
+    <div class="links"><a class="ext-link" href="https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966220.html" target="_blank" rel="noopener noreferrer">↗ 国家统计局：2026 年 12 月 PMI</a></div>
+    <div class="why"><b>怎么读</b>大型企业回升掩盖了中小企业的进一步走弱，建筑业也未回到扩张区间；判断内需和就业，不能只看制造业总量那 0.1 个百分点的回升。</div>
+  </article>
+  <article>
+    <h3>【市场与外部】碧桂园自 12 月 30 日起暂停支付境外融资债务本息，涉及 9 项工具</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>碧桂园控股港交所公告（2026-12-31，经证券时报、财联社、新浪财经等转引）；公司上一轮境外债务重组 2025-12-30 生效</span></div>
+    <p>公告内容：碧桂园表示，鉴于房地产仍处深度调整期、境外融资环境承压且境外销售不及预期，集团自 <b>2026 年 12 月 30 日</b>起，不再支付境外融资债务项下已到期或即将到期的本金、赎回款及利息。公告提示，这可能触发部分债权人宣布债务提前到期或采取其他行动。</p>
+    <p>涉及工具：据媒体对公告的梳理，共涉 <b>9 项</b>境外融资债务：3 笔优先票据（2032 年到期 2.5%、2034 年到期 2.0%、2036 年到期 1.0%）、4 笔定期贷款合计约 <b>6.3 亿美元</b>、2 笔分别于 2031 与 2034 年到期的零息有抵押有担保强制可转债。公司已聘中金香港证券为财务顾问、年利达为法律顾问，探索整体境外债务解决方案。</p>
+    <p>背景与边界：2025 年 12 月 30 日，碧桂园约 <b>177 亿美元</b>的上一轮境外债务重组才正式生效，此前预计削减约 117 亿美元有息债务；仅一年后再度暂停支付，显示重组并未消除现金流压力。X 帖流传的“总境外债务 93.86 亿美元”等口径本轮未核实，不采用。</p>
+    <div class="links"><a class="ext-link" href="https://www.stcn.com/article/detail/4404412.html" target="_blank" rel="noopener noreferrer">↗ 证券时报：碧桂园暂停偿付</a><a class="ext-link" href="https://news.qq.com/rain/a/20261231A0ELHW00" target="_blank" rel="noopener noreferrer">↗ 财联社报道（腾讯新闻转载）</a><a class="ext-link" href="https://finance.sina.com.cn/roll/2026-12-31/doc-inkfzqhy8883219.shtml" target="_blank" rel="noopener noreferrer">↗ 新浪财经报道</a></div>
+    <div class="why"><b>怎么读</b>上一轮重组生效刚满一年就再次停付，说明民营房企的经营性现金流和境外再融资仍未恢复；关注是否形成第二轮重组、交叉违约及对保交楼资金链的挤占。</div>
+  </article>
+  <article>
+    <h3>【化债专栏小结】6 万亿元隐债置换收官：平均利率降超 2.5 个百分点，本轮未见新增置换额度</h3>
+    <div class="src"><span class="tag t-ok">已核实</span><span>第一财经《6万亿化债收官：地方省4000多亿利息，助力隐性债务清零》（2026-12-31）及所引财政部、全国财政工作会议数据</span></div>
+    <p>收官数据：随着北京市财政局年底发行 <b>8.21 亿元</b>再融资专项债置换存量隐性债务，2024—2026 年每年 2 万亿元、合计 <b>6 万亿元</b>的置换计划全部完成。财政部数据显示，2023 年末全国隐性债务余额为 <b>14.3 万亿元</b>；全国财政工作会议称 6 万亿元额度已基本发行完毕，平均利率下降超过 <b>2.5 个百分点</b>。财政部此前预计累计节约利息约 <b>4,000 亿元</b>；中诚信国际袁海霞估算 2026 年末隐债规模或降至约 3 万亿元、节约利息超过 4,500 亿元，后者是机构估算而非官方决算。</p>
+    <p>下一阶段：置换把高息、短久期、不透明的隐性债务转为纳入预算的低息长期法定债务，本金和偿债责任并未消失。现行时间表是隐债在 <b>2028 年底前清零</b>、融资平台在 <b>2027 年 6 月底前退出</b>，因此 6 万亿元额度收官不等于化债结束；剩余难点将转向融资平台经营性债务、资产盘活、真实转型与防新增隐债。</p>
+    <p>小结：本轮没有新增置换额度、特殊再融资债额度或调整化债目标，属于既定存量额度的执行收官，不能读成增量刺激。对城投与银行风险，接下来看真实退出质量、经营性债务接续和现金流，而不是只看平台是否从名单消失。</p>
+    <div class="links"><a class="ext-link" href="https://www.yicai.com/news/103515229.html" target="_blank" rel="noopener noreferrer">↗ 第一财经：6 万亿化债收官</a></div>
+    <div class="why"><b>怎么读</b>6 万亿元置换完成是化债第一阶段的重要节点，但隐性债务清零和融资平台退出仍在后半程；政策重心正从“置换降息”转向经营债务与真实转型。</div>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">⑤</span><h2>其他值得留的</h2></div>
+  <p class="hint">经济管理、商业科技与官方通报；科研与安全事件注明验证边界。</p>
+  <article>
+    <h3>OpenAI 数学仓库新增四组手稿：涉 Navier–Stokes 爆破、宇宙审查与算术张量曲线，约 42% 顶层结果有 Lean 形式化</h3>
+    <div class="src"><span class="tag t-unk">未独立核实</span><span>GitHub openai/math 的 README 与 history.md（2026-12-31 更新，核验时 22,455★、2,379 forks）</span></div>
+    <p>新增内容：OpenAI 官方仓库 12 月 31 日更新，新增四组由内部模型生成的数学手稿：无外力三维 Navier–Stokes 稳健爆破（Papers I–V）、牛顿爆炸/计算与半经典极限（Papers I–V）、真空中弱与强宇宙审查失效（Papers I–VI），以及篇幅最大的《算术张量曲线》系列。仓库介绍称后者证明 Grand Riemann Hypothesis、广义 Ramanujan 猜想及 GL(n) 互反/函子性等，但这是作者手稿中的主张。</p>
+    <p>性质与进度：README 明确这些是未具名内部模型产出的“原始研究数据”，并非已打磨论文；当前共 <b>821 篇手稿、386 个家族</b>，仓库称约 <b>42% 的顶层结果已有 Lean 形式化</b>，其他结果可能仍存在问题，部分结果也已在别处被证明，OpenAI 明确不作优先权主张。</p>
+    <p>边界：这不是同行评审期刊发表，也未经过数学界独立验证；即便有 Lean 检查，也只覆盖已形式化部分，不能把“仓库新增”写成“难题已被证明”。它的价值在于让社区公开审阅与形式化验证这些候选证明，而不是立刻改写教科书。</p>
+    <div class="links"><a class="ext-link" href="https://github.com/openai/math" target="_blank" rel="noopener noreferrer">↗ OpenAI 数学仓库</a><a class="ext-link" href="https://github.com/openai/math/blob/main/history.md" target="_blank" rel="noopener noreferrer">↗ 更新记录 history.md</a><a class="ext-link" href="https://github.com/openai/math/blob/main/README.md" target="_blank" rel="noopener noreferrer">↗ README 与形式化进度</a></div>
+    <div class="why"><b>怎么读</b>AI 开始批量产出前沿数学候选证明，真正的瓶颈转向验证、归因和纠错；对研究者，先看 Lean 覆盖范围与具体手稿，不要把宣传标题当成已确立定理。</div>
+  </article>
+  <article>
+    <h3>研究者公开 Claude Desktop 原始缓存：Sift Science 信标收到明文对话标题与约 75 项设备指纹</h3>
+    <div class="src"><span class="tag t-one">单一来源</span><span>证据仓库 DavidBellamy/claude-sift-beacon-evidence（2026-12-31，核验时 489★、32 forks）与 README；HowToGeek 等媒体有报道；未见 Anthropic 逐项官方回应</span></div>
+    <p>原始证据：仓库包含从 macOS Claude Desktop 的 Chromium 缓存中提取的未修改文件及 SHA-256 校验。README 称，一条发往 <b>s-cdn.anthropic.com/images/497750.gif</b> 的请求带有明文参数 <b>t=B12 and pins and needles relief - Claude</b>、/chat/&lt;uuid&gt;、账户与会话 ID、约 <b>75 项</b>浏览器/硬件指纹，并返回 HTTP 200 与 Sift Science, Inc. 的 TLS 证书；另一缓存文件 s.js 含 FingerprintJS2 与 hexagon-analytics 代码。</p>
+    <p>边界：作者明确说明，这个信标里<b>没有消息正文</b>；它证明的是页面浏览类信标收到了聊天标题、标识符和指纹，不能据此推断 Anthropic 把完整对话内容交给 Sift，也无法仅凭缓存判断服务器保留多久。README 称 Anthropic 公开子处理商清单把 Sift 列为欺诈与滥用检测用途，并通过 CNAME 伪装成 anthropic.com 同域域名。</p>
+    <p>核实状态：数据文件、校验值和用户自行检查本机缓存的命令均公开，属于可复核的原始取证，但目前主要来自一名研究者的样本与说明；媒体报道多引用该仓库。Anthropic 是否已移除该信标、如何保留这些标题数据，本轮未找到官方逐项说明，故按单一来源处理。</p>
+    <div class="links"><a class="ext-link" href="https://github.com/DavidBellamy/claude-sift-beacon-evidence" target="_blank" rel="noopener noreferrer">↗ 原始缓存证据仓库</a></div>
+    <div class="why"><b>怎么读</b>即使消息正文不离开第一方，标题、会话 ID 与设备指纹也足以暴露敏感主题；桌面 AI 客户端的第三方遥测应单独审计，个人医疗、财务或工作会话尤其需要注意。</div>
+  </article>
+</section>
+
+<footer>
+  <p><b>来源</b>：官方与一手来源：Cloudflare Workers 官方 Pricing、Limits；GitHub XingChen-AGI/Xing4.1-Flash、Hugging Face 模型卡；GitHub facebookresearch/stem-fission、Hugging Face、arXiv:2612.27694、Hacker News；GitHub Accio-org/SkyCUA、arXiv:2612.48821、项目主页与 Hugging Face；Mooth 安全研究、openai/codex Issue #71902 与 Unite.ai；中国人大网会议报道及主席令第 92/93 号；国家统计局 12 月 PMI；碧桂园公告的媒体转引（证券时报、财联社、新浪财经）；第一财经 6 万亿元化债收官报道；OpenAI 官方数学仓库 README/history；GitHub claude-sift-beacon-evidence。说明：本轮 X 只读巡检已完成，未点赞、回复、关注、转发、私信或修改 Topic，无新增已核实关注候选；免费项为 evergreen 轮换，未注册或领取；企业自报性能、未同行评审手稿及单一来源取证均已单独标注，未做独立复测。</p>
+  <p class="note">标签含义：<span class="tag t-ok">已核实</span> 官方或多源一致；<span class="tag t-one">单一来源</span> 只有一家或一位作者；<span class="tag t-unk">未独立核实</span> 仅为社交平台说法。本简报为公开信息整理，不构成投资建议。生成于 2027-01-01 08:30（北京时间）。</p>
+</footer>
+
+</div>
+</body>
+</html>

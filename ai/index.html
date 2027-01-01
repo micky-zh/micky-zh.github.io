@@ -19,6 +19,18 @@ article h2{margin:6px 0}article p{margin:6px 0;color:var(--mut)}.warn{color:var(
 <h1>AI</h1>
 <p class="sub">收录核实过的 AI 产品与开源、AI Agent（产品设计、记忆、长任务、工具调用、多 Agent 协作、研究报告），以及已确认工具的简洁使用说明。完整免费策略与领取记录见<a href="../claimed/">已确认</a>。</p>
 
+<article><span class="tag">AI 开源 · 2027-01-01 · 285B MoE · Apache-2.0 · 国产算力训练</span>
+<h2>中国电信开源 Xing4.1-Flash：285B 总参、17B 激活，官方称用 8,192 张昇腾 910C 训练并支持原生 1M 上下文</h2>
+<p>中国电信人工智能技术有限公司开源 <b>Xing4.1-Flash</b>，采用稀疏 MoE、MLA、DSA 与 IndexShare，总参数 <b>285B</b>、每 token 激活约 <b>17B</b>，原生支持 <b>1M 上下文</b>。模型卡标注 <b>Apache-2.0</b>（GitHub 仓库元数据未显示许可证）；原生权重为 MindSpore 格式，同时提供转换后的 PyTorch safetensors，可用 Transformers、SGLang、vLLM 加载，并非只能在昇腾上推理。</p>
+<p class="warn"><b>工程与成绩边界：</b>官方称使用 <b>8,192 张昇腾 910C</b> 与 MindSpore 训练，采用每 4 层共享一组 Top-K 索引的 IndexShare（官方称组内 Indexer 执行次数减少 75%），并针对 Agent/Coding 定制词表，Token 压缩率官方称分别提升 16% 与 23%。模型卡列 Terminal-Bench 4.1 为 50、SWE-Bench ProMax 为 65.6，但其中多项为内部评测，未见独立第三方统一复验。285B 模型即使只激活 17B，部署门槛与量化/微调生态仍在早期；本轮未实跑。</p>
+<p><a href="https://github.com/XingChen-AGI/Xing4.1-Flash">GitHub →</a> · <a href="https://huggingface.co/XingChen-AGI/Xing4.1-Flash">Hugging Face 模型卡 →</a> · <a href="https://huggingface.co/papers/2611.22115">技术报告 →</a></p></article>
+
+<article><span class="tag">AI Agent · 2027-01-01 · 电脑操控 · Apache-2.0 · 作者自报</span>
+<h2>SkyCUA 开源实时电脑操控 Agent：快速预测动作、按需慢思考，27B 模型在部分基准约快 4 倍</h2>
+<p>Accio 团队开源 <b>SkyCUA</b>，Apache-2.0，代码、推理与评测均已公开，Hugging Face 已发布 27B 权重与 SkyCUA-Data。它用同一冻结视觉语言模型走快慢两条路径：每步先做一次快速动作预测，需要时再调用慢思考并复用视觉特征，基座为 Qwen3.8-27B 或 UI-Venus-2-9B。</p>
+<p class="warn"><b>作者自报成绩与反例：</b>SkyCUA-27B 在 OSWorld-50 为 <b>65.62%</b>（参考模型 57.62%），耗时从 307.1 秒降至 75.9 秒（<b>4.04×</b>）；WebArena-282 为 62.77%（参考 54.26%）、ScaleWoB-162 为 84.57%（参考 77.78%），约快 4 倍。但 WebGames-22 从 63.64% 降至 <b>54.55%</b>，9B 版也从 45.45% 降至 40.91%。X 上“比 OpenAI Agent 快 8.7 倍”只是 Marsh Shot 游戏演示的单项数据，不是办公任务平均加速；部署需 Linux x86-64 + CUDA 的 vLLM/Transformers 后端，本轮未实跑，也未见独立复验。</p>
+<p><a href="https://github.com/Accio-org/SkyCUA">GitHub →</a> · <a href="https://arxiv.org/abs/2612.48821">arXiv →</a> · <a href="https://accio-org.github.io/SkyCUA">项目主页 →</a> · <a href="https://huggingface.co/collections/Accio-Lab/skycua">Hugging Face →</a></p></article>
+
 <article><span class="tag">AI Agent · 2026-12-31 下午 · 多 Agent 监控 · Apache-2.0 · Remote 收费</span>
 <h2>Agent HUD：本地免费的多 Agent 状态面板，集中看额度、Token 与会话，跨网络 Remote 收费</h2>
 <p>Agent HUD 是 Rust/Tauri 的本地 Agent 监控面板，GitHub 项目为 <b>Apache-2.0</b>，核验时约 2,411★、236 forks，最新正式版 <b>v0.7.25</b>（2026-12-30）。它可统一查看 Claude Code、Codex 等 <b>27 种 Agent</b> 的额度、Token、会话状态，支持 macOS、iPhone/Apple Watch、Android Beta 与 Chrome 扩展；同一局域网内用 iPhone 查看额度、Token 与会话免费。</p>
@@ -119,10 +131,10 @@ article h2{margin:6px 0}article p{margin:6px 0;color:var(--mut)}.warn{color:var(
 <p class="warn"><b>关键安全提醒：</b>官方教程明确警告，默认任何能访问 MCP 服务器的人都能调用工具；FastAPI 的依赖注入，包括全局依赖与原本保护 REST 接口的登录校验，<b>不会自动应用到 MCP 工具</b>，只写 <code>Depends()</code> 还可能被 FastMCP 当成客户端可填写的参数。必须用 <code>app.mcp(auth=...)</code> 传入 FastMCP 认证提供程序，或使用 FastMCP 自己的依赖机制。Hacker News 讨论指出它主要是把 FastMCP 打包并统一版本，已经在用两者的人未必获得新能力；价值在于降低现有后端接入 Agent 的门槛，上线前仍应测试未授权调用。</p>
 <p><a href="https://fastapi.tiangolo.com/tutorial/mcp/">官方 MCP 教程 →</a> · <a href="https://github.com/fastapi/fastapi/releases/tag/0.170.1">v0.170.1 →</a> · <a href="https://gofastmcp.com/docs/servers/auth/authentication">FastMCP 认证 →</a> · <a href="https://news.ycombinator.com/item?id=51086720">HN 讨论 →</a></p></article>
 
-<article><span class="tag">AI 开源 · 2026-12-29 · 音乐分轨 · MIT · 研究代码</span>
+<article><span class="tag">AI 开源 · 2026-12-29；2027-01-01 更新 · 音乐分轨 · MIT · 社区实测</span>
 <h2>Meta 开源 Stem Fission：MIT 音乐分轨模型，Large 与 Small 两档，支持四轨分离和人声去混响</h2>
-<p>Facebook Research 开源 <b>Stem Fission</b>，MIT 许可，核验时 57 星、4 forks。默认把歌曲分成 <code>vocals</code>、<code>drums</code>、<code>bass</code>、<code>other</code> 四轨，另有去混响模型把人声拆成 vocals 与 reverb。<b>v1-Large</b> 为 1.034B 参数、权重 4.1GB、bf16 约需 7GB 显存；<b>v1-Small</b> 为 444M 参数、权重 1.8GB、约需 4GB 显存，作者称约快 40 倍。需要 Python 3.11+，推荐 GPU；WAV 开箱可用，MP3、FLAC 要另装系统库。</p>
-<p class="warn"><b>成熟度与边界：</b>公开的是参考推理代码，未提供调优内核，作者称推理速度未优化；歌曲按重叠的 8 秒片段分离，只有 Large 支持多轮精修。作者表示平均而言人类听众把输出评为与真值音轨一样好，但这是作者自报评测，没有独立复验。Hacker News 用户追问与 MUSDB18-HQ、Demucs 的对比，以及管弦乐、电子乐、爵士与冷门乐器效果，讨论中未见清晰独立盲测。适合本地小样本试听，不宜把作者结论外推到所有曲风。</p>
+<p>Facebook Research 开源 <b>Stem Fission</b>，MIT 许可，2027-01-01 核验时 <b>1,058★、87 forks</b>。默认把歌曲分成 <code>vocals</code>、<code>drums</code>、<code>bass</code>、<code>other</code> 四轨，另有去混响模型把人声拆成 vocals 与 reverb。<b>v1-Large</b> 为 1.034B 参数、权重 4.1GB、bf16 约需 7GB 显存；<b>v1-Small</b> 为 444M 参数、权重 1.8GB、约需 4GB 显存，作者称约快 40 倍。需要 Python 3.11+，推荐 GPU；WAV 开箱可用，MP3、FLAC 要另装系统库。</p>
+<p class="warn"><b>成熟度与社区反馈：</b>公开的是参考推理代码，未提供调优内核，作者称推理速度未优化；歌曲按重叠的 8 秒片段分离，只有 Large 支持多轮精修。Hacker News Show HN 已累积 <b>158 分、51 条评论</b>：有录音与音乐制作背景的用户实测称，其分离清晰度和稳定度主观优于 BS-Roformer、Demucs，小模型速度也适合本地应用；同时有人指出鼓混响容易混入 other 轨，电子音乐部分案例存在问题，且当前只分四轨、不能细拆吉他/钢琴或鼓组各件乐器。作者在讨论中称暂未放出微调训练代码。上述均为作者自测与社区主观反馈，不是统一盲测；适合本地小样本试听，不宜直接外推到所有曲风。</p>
 <p><a href="https://github.com/facebookresearch/stem-fission">GitHub →</a> · <a href="https://github.com/facebookresearch/stem-fission/blob/main/README.md">官方 README →</a> · <a href="https://news.ycombinator.com/item?id=51094636">Show HN →</a></p></article>
 
 <article><span class="tag">AI Agent · 2026-12-28 · 机器人操控 · 官方自报成绩 · 待独立复验</span>
