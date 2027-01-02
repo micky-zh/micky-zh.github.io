@@ -19,6 +19,31 @@ article h2{margin:6px 0}article p{margin:6px 0;color:var(--mut)}.warn{color:var(
 <h1>AI</h1>
 <p class="sub">收录核实过的 AI 产品与开源、AI Agent（产品设计、记忆、长任务、工具调用、多 Agent 协作、研究报告），以及已确认工具的简洁使用说明。完整免费策略与领取记录见<a href="../claimed/">已确认</a>。</p>
 
+<article><span class="tag">AI Agent · 官方 Skill · Apache-2.0 · 约 375★ · 2027-01-02 下午</span>
+<h2>腾讯开源 WeChatReading Skill：官方微信读书 AI Agent 技能包，支持搜书、笔记与文档导入</h2>
+<p>项目是什么：<code>Tencent/WeChatReading</code>，Apache-2.0 许可，核验时约 <b>375★、22 forks</b>，当前版本 <b>v1.0.7</b>（2026-05-19 建库、12-21 推送）。<code>skills/</code> 下含 11 个技能文档，覆盖搜书、书籍与有声书进度、书架管理、导出划线笔记、阅读统计、点评、推荐发现、朋友在读，以及将本地 <code>.html</code> / <code>.md</code> 导入微信读书书架。</p>
+<p class="warn"><b>安装与边界：</b><code>npx skills add Tencent/WeChatReading -g</code>；需用户自行前往 <code>weread.qq.com/r/weread-skills</code> 申请个人 <code>WEREAD_API_KEY</code>（绑定身份，须妥善保管）。开源免费但不含会员权益，Agent/模型调用费用另计。本轮未安装。</p>
+<p><a href="https://github.com/Tencent/WeChatReading">GitHub →</a> · <a href="https://x.com/asi5201/status/2138948832067043777">X 原帖 →</a></p></article>
+
+<article><span class="tag">AI Agent · 多 Agent 客户端 · Apache-2.0 · 约 134★ · 2027-01-02 下午</span>
+<h2>River Pilot：River AI 开源的多 Agent 编程客户端与并行编排框架</h2>
+<p>项目是什么：<code>riverai-org/river-pilot</code>，Apache-2.0 许可，核验时约 <b>134★、23 forks</b>（2026-12-04 建库、2027-01-02 更新）。提供 macOS（Apple Silicon）、Windows x86_64、Linux（x86_64/aarch64）桌面端与 iOS/Android 配对，以“Chief of Staff → Lead → 并行线程（独立 git worktree）”组织 Agent，合并、部署与花钱默认待人工审批；支持自备模型 Key 或连自有服务器。</p>
+<p class="warn"><b>成熟度与隐私边界：</b>项目极新、星标较小，属早期开源工具。使用官方免费启动模型（Kimi 3.1 Pro / DeepSeek V4.1 Flash）须共享模型轨迹，敏感仓库建议自带 Key。本轮未安装。</p>
+<p><a href="https://github.com/riverai-org/river-pilot">GitHub →</a> · <a href="https://river.ai/pilot">官方页面 →</a> · <a href="https://x.com/gaoyy9/status/2139240403295727771">线索原帖（X） →</a></p></article>
+
+<article><span class="tag">AI 产品与开源 · 视频生成 Skill · MIT · 约 16,223★ · 2027-01-02 下午</span>
+<h2>Stickman Video Director：面向 Claude Code / Codex 的火柴人动画视频生成技能包</h2>
+<p>项目是什么：<code>doorlessai/stickman-video-director</code>，MIT 许可，核验时约 <b>16,223★、2,647 forks</b>（2026-08-03 建库、12-31 推送）。支持两套模式：<b>Model Engine</b>（调用 Google Flow 等视频生成平台）与 <b>Code Engine</b>（由 Codex 内置 <code>gpt-image-2</code> 生成素材再用代码驱动分层动画本地渲染），覆盖脚本、分镜、配音、字幕与音效流水线。</p>
+<p class="warn"><b>成本与推广提示：</b>Skill 代码 MIT 免费，但依赖用户自有 Agent 订阅及第三方图像/配音/视频 API（如 Gemini、ElevenLabs、Google Flow 等）；README 顶部含多条第三方赞助/返利链接，本站不引用也不推荐赞助项。成片质量与实际耗时未独立复测。本轮未安装。</p>
+<p><a href="https://github.com/doorlessai/stickman-video-director">GitHub →</a> · <a href="https://x.com/Linwzot/status/2138949606293598703">X 原帖 →</a></p></article>
+
+<article><span class="tag">AI Agent · 内测扩量与学习站 · 2027-01-02 下午</span>
+<h2>Grok 5 Beta 扩量至 10,000 人 + 官方学习站 learn.grok.com 开放免费课程</h2>
+<p>动态要点：Elon Musk 在 X 宣布 Grok 5 Beta 正从 <b>1,000 人扩大至 10,000 人</b>，每日多次推送修复补丁（<code>grok.com/grok-5-beta</code> 标题核实为 <i>Grok 5 closed beta</i>；原帖顺带提及游戏画面改进，按规则不展开）。同时官方学习站 <code>learn.grok.com</code>（<i>Home - SpaceXSI</i>）免费开放 Grok Bot 与 Grok Build 课程、文章与录播（含 <i>Grok Bot Best Practices</i>、<i>Directing Agents</i>、<i>Model Selection and Token Efficiency</i> 等）。</p>
+<p class="warn"><b>边界说明：</b>X 帖中关于 Max 档费用对比（$6.97 vs $2.98）属个人实测，未获官方定价独立核实。本轮未申请内测、未登录。</p>
+<p><a href="https://grok.com/grok-5-beta">Grok 5 Beta 入口 →</a> · <a href="https://learn.grok.com">learn.grok.com →</a> · <a href="https://x.com/elonmusk/status/2139127433043341772">Elon Musk 原帖 →</a></p></article>
+
+
 <article><span class="tag">AI Agent · 云端工作空间 · MIT · 约 10,943★ · 2027-01-02</span>
 <h2>Cloudflare 开源 cloudflare/computer：把持久化虚拟文件系统放进 Durable Object SQLite</h2>
 <p>项目是什么：<code>cloudflare/computer</code>（npm 包 <code>@cloudflare/computer</code>），MIT 许可，GitHub 核验时约 <b>10,943★、657 forks</b>，2026-06-05 建库，2026-12-30 推送。它将 Agent 的权威文件状态存放在 Durable Object 的 SQLite 中，并通过统一接口 <code>workspace.runtime.exec()</code> 挂载三类执行后端：<b>Isolate shell</b>（Dynamic Worker 里跑 <code>just-bash</code>，无容器）、<b>Codemode</b>（运行 ECMAScript 模块并挂载 <code>node:fs/promises</code> 与 <code>codemode:git/artifacts</code>）和 <b>Container</b>（通过 FUSE 守护进程 <code>computerd</code> 暴露完整 Linux 文件系统）。</p>
